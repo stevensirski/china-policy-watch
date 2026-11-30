@@ -1,0 +1,67 @@
+Basic Conditions of National Fixed-Asset Investment from January to November 2026
+2026-12-15 · 国家统计局 NBS data
+https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html
+
+2026/12/15 10:00
+From January to November, national fixed-asset investment (excluding rural households) reached 39,510.7 billion yuan, a year-on-year decrease of 8.9% (calculated on a comparable basis, see Note 7 for details). Among them, investment in intellectual property products increased by 9.4% year-on-year.
+By industry, investment in the primary industry was 757.5 billion yuan, down by 7.8% year-on-year; investment in the secondary industry was 15,520.3 billion yuan, down by 4.4%; investment in the tertiary industry was 23,232.9 billion yuan, down by 11.7%.
+Industrial investment decreased by 4.3% year-on-year. Among them, investment in mining increased by 2.4%, manufacturing investment decreased by 3.7%, and investment in the production and supply of electricity, heat power, gas and water decreased by 8.5%.
+Infrastructure investment (see Note 1 for statistical scope) fell by 6.0% year-on-year. Among them, investment in information transmission increased by 32.0%, investment in air transport increased by 11.2%, and investment in water transport increased by 9.3%.
+By region, investment in the eastern region fell by 12.8% year-on-year, investment in the central region fell by 14.1%, investment in the western region fell by 9.5%, and investment in the northeastern region fell by 25.2%.
+By registration type, fixed-asset investment by domestic-funded enterprises fell by 8.7% year-on-year, fixed-asset investment by enterprises with funds from Hong Kong, Macao and Taiwan fell by 9.9%, and fixed-asset investment by foreign-funded enterprises fell by 5.7%.
+From January to November, private fixed-asset investment decreased by 12.1% year-on-year. On a month-on-month basis, fixed-asset investment (excluding rural households) fell by 0.57% in November.
+Main Data on Fixed-Asset Investment (Excluding Rural Households) from January to November 2026
+Manufacture of railway, ship, aerospace and other transport equipment
+Manufacture of computers, communication and other electronic equipment
+Production and supply of electricity, heat power, gas and water
+Management of water conservancy, environment and public facilities
+Note: The growth rates in this table are not adjusted for price factors.
+Fixed-asset investment (excluding rural households): is a comprehensive term for the workload of constructing and purchasing fixed assets and related costs completed within a specific period, expressed in monetary terms.
+Infrastructure investment: According to current statistical regulations, infrastructure investment includes fixed-asset investment in production and supply of electricity and heat power, gas production and supply, water production and supply, railway transport, road transport, water transport, air transport, pipeline transport, multimodal transport and transport agency, loading, unloading and handling, postal services, telecommunications, radio, television and satellite transmission services, internet and related services, water conservancy management, ecological protection and environmental governance, and public facilities management. The growth rate of infrastructure investment is calculated on a comparable basis.
+State-holding: Absolute state-holding refers to cases where the paid-in capital (equity) held by investors of state-owned economic components accounts for more than 50% of the enterprise's total paid-in capital (equity).
+Relative state-holding refers to cases where the proportion of paid-in capital (equity) held by investors of state-owned economic components does not exceed 50%, but is relatively greater than that of investors of any other economic component; or contractual state-holding where it is not greater than other economic components, but actual control over the enterprise is exercised according to agreement provisions.
+Where each of two investing parties holds 50% and it is not explicitly specified who has absolute control, if one party is of a state-owned economic component, it is treated as state-holding without exception.
+Investment projects of administrative and public institutions all belong to state-holding.
+Registration statistical categories: Implemented in accordance with the "Provisions on the Classification of Market Entity Statistics" (Guo Tong Zi [2023] No. 14) jointly issued by the National Bureau of Statistics and the State Administration for Market Regulation.
+Fixed-asset project investments with a planned total investment of 5 million yuan or more and all real estate development project investments.
+Fixed-asset investment statistical reports are investigated comprehensively on a monthly basis (data for January is exempt from reporting).
+4. Division of Eastern, Central, Western and Northeastern Regions
+The eastern region includes 10 provinces (municipalities): Beijing, Tianjin, Hebei, Shanghai, Jiangsu, Zhejiang, Fujian, Shandong, Guangdong, and Hainan; the central region includes 6 provinces: Shanxi, Anhui, Jiangxi, Henan, Hubei, and Hunan; the western region includes 12 provinces (municipalities, autonomous regions): Inner Mongolia, Guangxi, Chongqing, Sichuan, Guizhou, Yunnan, Tibet, Shaanxi, Gansu, Qinghai, Ningxia, and Xinjiang; the northeastern region includes 3 provinces: Liaoning, Jilin, and Heilongjiang.
+The Industrial Classification for National Economic Activities standard (GB/T 4754-2017) is implemented.
+Based on the automatic revision results of the seasonal adjustment model, the month-on-month growth rates of fixed-asset investment (excluding rural households) since November 2025 have been revised. The revision results and month-on-month data for November 2026 are as follows:
+In accordance with provisions including the reform of investment statistical systems and methods, as well as statistical law enforcement inspections, the fixed-asset investment data for the same period of the previous year have been revised, and the fixed-asset investment growth rates are calculated on a comparable basis.
+Due to the existence of cross-regional investments, there are incomparable factors between the investment growth rates of regions and the national investment growth rate.
+From January to November, national fixed-asset investment (excluding rural households) reached 39,510.7 billion yuan, a year-on-year decrease of 8.9% (calculated on a comparable basis, see Note 7 for details). Among them, investment in intellectual property products increased by 9.4% year-on-year.
+By industry, investment in the primary industry was 757.5 billion yuan, down by 7.8% year-on-year; investment in the secondary industry was 15,520.3 billion yuan, down by 4.4%; investment in the tertiary industry was 23,232.9 billion yuan, down by 11.7%.
+Industrial investment decreased by 4.3% year-on-year. Among them, investment in mining increased by 2.4%, manufacturing investment decreased by 3.7%, and investment in the production and supply of electricity, heat power, gas and water decreased by 8.5%.
+Infrastructure investment (see Note 1 for statistical scope) fell by 6.0% year-on-year. Among them, investment in information transmission increased by 32.0%, investment in air transport increased by 11.2%, and investment in water transport increased by 9.3%.
+By region, investment in the eastern region fell by 12.8% year-on-year, investment in the central region fell by 14.1%, investment in the western region fell by 9.5%, and investment in the northeastern region fell by 25.2%.
+By registration type, fixed-asset investment by domestic-funded enterprises fell by 8.7% year-on-year, fixed-asset investment by enterprises with funds from Hong Kong, Macao and Taiwan fell by 9.9%, and fixed-asset investment by foreign-funded enterprises fell by 5.7%.
+From January to November, private fixed-asset investment decreased by 12.1% year-on-year. On a month-on-month basis, fixed-asset investment (excluding rural households) fell by 0.57% in November.
+Main Data on Fixed-Asset Investment (Excluding Rural Households) from January to November 2026
+Manufacture of railway, ship, aerospace and other transport equipment
+Manufacture of computers, communication and other electronic equipment
+Production and supply of electricity, heat power, gas and water
+Management of water conservancy, environment and public facilities
+Note: The growth rates in this table are not adjusted for price factors.
+Fixed-asset investment (excluding rural households): is a comprehensive term for the workload of constructing and purchasing fixed assets and related costs completed within a specific period, expressed in monetary terms.
+Infrastructure investment: According to current statistical regulations, infrastructure investment includes fixed-asset investment in production and supply of electricity and heat power, gas production and supply, water production and supply, railway transport, road transport, water transport, air transport, pipeline transport, multimodal transport and transport agency, loading, unloading and handling, postal services, telecommunications, radio, television and satellite transmission services, internet and related services, water conservancy management, ecological protection and environmental governance, and public facilities management. The growth rate of infrastructure investment is calculated on a comparable basis.
+State-holding: Absolute state-holding refers to cases where the paid-in capital (equity) held by investors of state-owned economic components accounts for more than 50% of the enterprise's total paid-in capital (equity).
+Relative state-holding refers to cases where the proportion of paid-in capital (equity) held by investors of state-owned economic components does not exceed 50%, but is relatively greater than that of investors of any other economic component; or contractual state-holding where it is not greater than other economic components, but actual control over the enterprise is exercised according to agreement provisions.
+Where each of two investing parties holds 50% and it is not explicitly specified who has absolute control, if one party is of a state-owned economic component, it is treated as state-holding without exception.
+Investment projects of administrative and public institutions all belong to state-holding.
+Registration statistical categories: Implemented in accordance with the "Provisions on the Classification of Market Entity Statistics" (Guo Tong Zi [2023] No. 14) jointly issued by the National Bureau of Statistics and the State Administration for Market Regulation.
+Fixed-asset project investments with a planned total investment of 5 million yuan or more and all real estate development project investments.
+Fixed-asset investment statistical reports are investigated comprehensively on a monthly basis (data for January is exempt from reporting).
+4. Division of Eastern, Central, Western and Northeastern Regions
+The eastern region includes 10 provinces (municipalities): Beijing, Tianjin, Hebei, Shanghai, Jiangsu, Zhejiang, Fujian, Shandong, Guangdong, and Hainan; the central region includes 6 provinces: Shanxi, Anhui, Jiangxi, Henan, Hubei, and Hunan; the western region includes 12 provinces (municipalities, autonomous regions): Inner Mongolia, Guangxi, Chongqing, Sichuan, Guizhou, Yunnan, Tibet, Shaanxi, Gansu, Qinghai, Ningxia, and Xinjiang; the northeastern region includes 3 provinces: Liaoning, Jilin, and Heilongjiang.
+The Industrial Classification for National Economic Activities standard (GB/T 4754-2017) is implemented.
+Based on the automatic revision results of the seasonal adjustment model, the month-on-month growth rates of fixed-asset investment (excluding rural households) since November 2025 have been revised. The revision results and month-on-month data for November 2026 are as follows:
+In accordance with provisions including the reform of investment statistical systems and methods, as well as statistical law enforcement inspections, the fixed-asset investment data for the same period of the previous year have been revised, and the fixed-asset investment growth rates are calculated on a comparable basis.
+Due to the existence of cross-regional investments, there are incomparable factors between the investment growth rates of regions and the national investment growth rate.
+Copyright: National Bureau of Statistics  Contact Us  Terms of Service  Site Map
+Address: No. 57 Yuetan Nanjie, Xicheng District, Beijing (100826)
+Jing ICP Filing No. 05034670-2
+Jing Public Network Security No. 11040102700142
+Website Identification Code bm36000002
+Contact: 010-68783311-->

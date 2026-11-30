@@ -1,0 +1,4841 @@
+{
+ "title": "政策观察周报：全国人大常委会审议多项重磅法律草案，央行重申适度宽松货币政策",
+ "sections": [
+  {
+   "heading": "开场",
+   "paragraphs": [
+    "各位听众朋友，大家好。欢迎收听政策观察周报，本期节目的时间范围是2026年12月21日至12月27日。",
+    "本周中国政策层面的重点，集中在全国人大常委会对多项重要法律草案的集中审议，以及金融监管部门对资本市场稳定和流动性支持的最新表态。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "各位听众朋友，大家好。",
+      "en": "Hello everyone, and welcome listeners.",
+      "segments": [
+       {
+        "zh": "各位",
+        "py": "gèwèi",
+        "gl": "everyone"
+       },
+       {
+        "zh": "听众",
+        "py": "tīngzhòng",
+        "gl": "listeners"
+       },
+       {
+        "zh": "朋友",
+        "py": "péngyou",
+        "gl": "friends"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "大家",
+        "py": "dàjiā",
+        "gl": "everyone"
+       },
+       {
+        "zh": "好",
+        "py": "hǎo",
+        "gl": "good / hello"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.44
+     },
+     {
+      "zh": "欢迎收听政策观察周报，本期节目的时间范围是2026年12月21日至12月27日。",
+      "en": "Welcome to Policy Watch Weekly; this episode covers the period from December 21 to December 27, 2026.",
+      "segments": [
+       {
+        "zh": "欢迎",
+        "py": "huānyíng",
+        "gl": "welcome"
+       },
+       {
+        "zh": "收听",
+        "py": "shōutīng",
+        "gl": "listen to"
+       },
+       {
+        "zh": "政策观察周报",
+        "py": "Zhèngcè Guānchá Zhōubào",
+        "gl": "Policy Watch Weekly (program name)"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "本期",
+        "py": "běnqī",
+        "gl": "current edition"
+       },
+       {
+        "zh": "节目",
+        "py": "jiémù",
+        "gl": "program"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "时间",
+        "py": "shíjiān",
+        "gl": "time"
+       },
+       {
+        "zh": "范围",
+        "py": "fànwéi",
+        "gl": "range / span"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "2026"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "21"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "至",
+        "py": "zhì",
+        "gl": "to"
+       },
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "27"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 3.2,
+      "end": 12.72
+     }
+    ],
+    [
+     {
+      "zh": "本周中国政策层面的重点，集中在全国人大常委会对多项重要法律草案的集中审议，以及金融监管部门对资本市场稳定和流动性支持的最新表态。",
+      "en": "The focus of Chinese policy this week centered on the NPC Standing Committee's concentrated review of several key draft laws, as well as the latest statements by financial regulators regarding capital market stability and liquidity support.",
+      "segments": [
+       {
+        "zh": "本周",
+        "py": "běnzhōu",
+        "gl": "this week"
+       },
+       {
+        "zh": "中国",
+        "py": "Zhōngguó",
+        "gl": "China"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "层面",
+        "py": "céngmiàn",
+        "gl": "level / aspect"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "重点",
+        "py": "zhòngdiǎn",
+        "gl": "focus / priority"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "集中",
+        "py": "jízhōng",
+        "gl": "concentrate / focus"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "on"
+       },
+       {
+        "zh": "全国人大常委会",
+        "py": "Quánguó Réndà Chángwěihuì",
+        "gl": "NPC Standing Committee"
+       },
+       {
+        "zh": "对",
+        "py": "duì",
+        "gl": "on / regarding"
+       },
+       {
+        "zh": "多项",
+        "py": "duōxiàng",
+        "gl": "multiple / several"
+       },
+       {
+        "zh": "重要",
+        "py": "zhòngyào",
+        "gl": "important"
+       },
+       {
+        "zh": "法律草案",
+        "py": "fǎlǜ cǎo'àn",
+        "gl": "draft laws"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "集中",
+        "py": "jízhōng",
+        "gl": "intensive / concentrated"
+       },
+       {
+        "zh": "审议",
+        "py": "shěnyì",
+        "gl": "deliberation / review"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "以及",
+        "py": "yǐjí",
+        "gl": "as well as"
+       },
+       {
+        "zh": "金融监管",
+        "py": "jīnróng jiānguǎn",
+        "gl": "financial regulatory"
+       },
+       {
+        "zh": "部门",
+        "py": "bùmén",
+        "gl": "departments / authorities"
+       },
+       {
+        "zh": "对",
+        "py": "duì",
+        "gl": "towards / regarding"
+       },
+       {
+        "zh": "资本市场",
+        "py": "zīběn shìchǎng",
+        "gl": "capital market"
+       },
+       {
+        "zh": "稳定",
+        "py": "wěndìng",
+        "gl": "stability"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "流动性",
+        "py": "liúdòngxìng",
+        "gl": "liquidity"
+       },
+       {
+        "zh": "支持",
+        "py": "zhīchí",
+        "gl": "support"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "最新",
+        "py": "zuìxīn",
+        "gl": "latest"
+       },
+       {
+        "zh": "表态",
+        "py": "biǎotài",
+        "gl": "statements / position"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 13.32,
+      "end": 28.38
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "本周要闻",
+   "paragraphs": [
+    "第一项要闻关注国家立法动向。十四届全国人大常委会第二十六次会议于12月28日至31日在北京举行。本次会议审议多部重要法律草案。国务院提出了人工智能法草案，这是该法律草案首次提请全国人大常委会审议，但官方报道尚未公布具体条款内容。在金融领域，金融法草案和银行业监督管理法修订草案进入三审阶段。中国人民银行法也提出了修改决定草案，拟增加宏观审慎管理职责。宏观审慎管理，可以理解为从整体金融系统的角度防范系统性风险，而不只针对单个银行。此外，招标投标法修订草案二审稿提出，严禁对不同所有制企业设置歧视性限制，并纠正单纯最低价中标的现象。这些立法安排涉及人工智能、金融科技、建筑工程以及参与政府采购的各类A股上市公司。",
+    "第二项要闻是金融监管部门的最新沟通。12月24日，中国人民银行行长潘功胜与中国证监会主席吴清举行会谈。根据官方通报，双方讨论了联合推动落实支持资本市场的两项结构性货币政策工具，并提出进一步优化中央汇金公司的类“平准基金”功能。类“平准基金”，指的是政府或官方机构设立的专门资金，用来在股市出现异常波动时买入资产以稳定市场。会谈还涉及为市场提供充足的流动性支持、完善市场稳定机制以及深化资本市场改革。通报显示这次会谈属于政策协调讨论，并未公布具体的资金规模、新设工具或落地时间表。这对证券、基金管理以及金融板块构成了政策层面的关注点。",
+    "第三项要闻是央行货币政策委员会召开2026年第四季度例会。会议表示，中国将继续实施适度宽松的货币政策。适度宽松的货币政策，也就是说央行会保持市场资金充足，降低实体经济的融资成本。会议指出，当前经济运行中仍然存在供给较强、需求较弱以及结构分化的问题。央行提出将用好政策利率、准备金率和公开市场操作等工具。同时，会议特别提醒要密切关注债券市场主要投资者的非理性交易行为。信贷支持的重点将放在科技创新、新型基础设施以及小微企业上。这一表态表明货币政策仍以支持增长为导向，银行和债券市场投资者需要关注后续利率调整与监管节奏。",
+    "第四项要闻是工业企业利润数据。国家统计局12月27日公布数据显示，2026年1至11月份，全国规模以上工业企业利润同比增长14.8%。规模以上工业企业，简单来说就是年主营业务收入达到2000万元及以上的工业企业。虽然前11个月累计利润保持增长，但11月单月利润同比增长仅为4.9%，增速明显放缓。从行业来看，分化非常显著：计算机通信等电子设备制造业利润翻倍增长，煤炭和有色金属冶炼也大幅上升；然而汽车制造业利润下降28.5%，黑色金属冶炼下降25.4%。此外，企业应收账款和产成品存货增速均快于营收增速，显示部分实体企业仍面临回款慢和库存积压的压力。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "第一项要闻关注国家立法动向。",
+      "en": "The first headline focuses on national legislative developments.",
+      "segments": [
+       {
+        "zh": "第一",
+        "py": "dì-yī",
+        "gl": "first"
+       },
+       {
+        "zh": "项",
+        "py": "xiàng",
+        "gl": "item"
+       },
+       {
+        "zh": "要闻",
+        "py": "yàowén",
+        "gl": "headline news"
+       },
+       {
+        "zh": "关注",
+        "py": "guānzhù",
+        "gl": "to pay attention to"
+       },
+       {
+        "zh": "国家",
+        "py": "guójiā",
+        "gl": "national"
+       },
+       {
+        "zh": "立法",
+        "py": "lìfǎ",
+        "gl": "legislative"
+       },
+       {
+        "zh": "动向",
+        "py": "dòngxiàng",
+        "gl": "trends"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 29.37,
+      "end": 32.43
+     },
+     {
+      "zh": "十四届全国人大常委会第二十六次会议于12月28日至31日在北京举行。",
+      "en": "The 26th session of the Standing Committee of the 14th National People's Congress was held in Beijing from December 28 to 31.",
+      "segments": [
+       {
+        "zh": "十四",
+        "py": "shísì",
+        "gl": "fourteenth"
+       },
+       {
+        "zh": "届",
+        "py": "jiè",
+        "gl": "session"
+       },
+       {
+        "zh": "全国人大常委会",
+        "py": "Quánguó Réndà Chángwěihuì",
+        "gl": "NPC Standing Committee"
+       },
+       {
+        "zh": "第二十六",
+        "py": "dì-èrshíliù",
+        "gl": "twenty-sixth"
+       },
+       {
+        "zh": "次",
+        "py": "cì",
+        "gl": "session"
+       },
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "于",
+        "py": "yú",
+        "gl": "on"
+       },
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "28"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "至",
+        "py": "zhì",
+        "gl": "to"
+       },
+       {
+        "zh": "31"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "北京",
+        "py": "Běijīng",
+        "gl": "Beijing (capital of China)"
+       },
+       {
+        "zh": "举行",
+        "py": "jǔxíng",
+        "gl": "to hold"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 33.15,
+      "end": 40.93
+     },
+     {
+      "zh": "本次会议审议多部重要法律草案。",
+      "en": "This meeting reviewed several important draft laws.",
+      "segments": [
+       {
+        "zh": "本次",
+        "py": "běncì",
+        "gl": "this"
+       },
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "审议",
+        "py": "shěnyì",
+        "gl": "to review"
+       },
+       {
+        "zh": "多",
+        "py": "duō",
+        "gl": "multiple"
+       },
+       {
+        "zh": "部",
+        "py": "bù",
+        "gl": "classifier for laws"
+       },
+       {
+        "zh": "重要",
+        "py": "zhòngyào",
+        "gl": "important"
+       },
+       {
+        "zh": "法律",
+        "py": "fǎlǜ",
+        "gl": "law"
+       },
+       {
+        "zh": "草案",
+        "py": "cǎo'àn",
+        "gl": "draft"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 41.65,
+      "end": 44.61
+     },
+     {
+      "zh": "国务院提出了人工智能法草案，这是该法律草案首次提请全国人大常委会审议，但官方报道尚未公布具体条款内容。",
+      "en": "The State Council submitted the draft Artificial Intelligence Law, marking the first time the draft has been submitted to the NPC Standing Committee for review, though official reports have not yet released the specific terms.",
+      "segments": [
+       {
+        "zh": "国务院",
+        "py": "Guówùyuàn",
+        "gl": "State Council"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "to propose"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action"
+       },
+       {
+        "zh": "人工智能法",
+        "py": "Réngōng Zhìnéng Fǎ",
+        "gl": "Artificial Intelligence Law"
+       },
+       {
+        "zh": "草案",
+        "py": "cǎo'àn",
+        "gl": "draft"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "this"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "该",
+        "py": "gāi",
+        "gl": "this"
+       },
+       {
+        "zh": "法律",
+        "py": "fǎlǜ",
+        "gl": "law"
+       },
+       {
+        "zh": "草案",
+        "py": "cǎo'àn",
+        "gl": "draft"
+       },
+       {
+        "zh": "首次",
+        "py": "shǒucì",
+        "gl": "for the first time"
+       },
+       {
+        "zh": "提请",
+        "py": "tíqǐng",
+        "gl": "to submit for"
+       },
+       {
+        "zh": "全国人大常委会",
+        "py": "Quánguó Réndà Chángwěihuì",
+        "gl": "NPC Standing Committee"
+       },
+       {
+        "zh": "审议",
+        "py": "shěnyì",
+        "gl": "review"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "但",
+        "py": "dàn",
+        "gl": "but"
+       },
+       {
+        "zh": "官方",
+        "py": "guānfāng",
+        "gl": "official"
+       },
+       {
+        "zh": "报道",
+        "py": "bàodào",
+        "gl": "reports"
+       },
+       {
+        "zh": "尚未",
+        "py": "shàngwèi",
+        "gl": "not yet"
+       },
+       {
+        "zh": "公布",
+        "py": "gōngbù",
+        "gl": "to publish"
+       },
+       {
+        "zh": "具体",
+        "py": "jùtǐ",
+        "gl": "specific"
+       },
+       {
+        "zh": "条款",
+        "py": "tiáokuǎn",
+        "gl": "clauses"
+       },
+       {
+        "zh": "内容",
+        "py": "nèiróng",
+        "gl": "content"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 45.37,
+      "end": 56.51
+     },
+     {
+      "zh": "在金融领域，金融法草案和银行业监督管理法修订草案进入三审阶段。",
+      "en": "In the financial sector, the draft Financial Law and the draft revision of the Banking Supervision and Regulatory Law entered the third reading stage.",
+      "segments": [
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "financial"
+       },
+       {
+        "zh": "领域",
+        "py": "lǐngyù",
+        "gl": "field"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "金融法",
+        "py": "Jīnróng Fǎ",
+        "gl": "Financial Law"
+       },
+       {
+        "zh": "草案",
+        "py": "cǎo'àn",
+        "gl": "draft"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "银行业监督管理法",
+        "py": "Yínhángyè Jiāndū Guǎnlǐ Fǎ",
+        "gl": "Banking Supervision and Regulatory Law"
+       },
+       {
+        "zh": "修订",
+        "py": "xiūdìng",
+        "gl": "revision"
+       },
+       {
+        "zh": "草案",
+        "py": "cǎo'àn",
+        "gl": "draft"
+       },
+       {
+        "zh": "进入",
+        "py": "jìnrù",
+        "gl": "to enter"
+       },
+       {
+        "zh": "三审",
+        "py": "sān shěn",
+        "gl": "third review"
+       },
+       {
+        "zh": "阶段",
+        "py": "jiēduàn",
+        "gl": "stage"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 57.21,
+      "end": 64.13
+     },
+     {
+      "zh": "中国人民银行法也提出了修改决定草案，拟增加宏观审慎管理职责。",
+      "en": "A draft amendment decision to the Law of the People's Bank of China was also proposed, intending to add macroprudential management duties.",
+      "segments": [
+       {
+        "zh": "中国人民银行法",
+        "py": "Zhōngguó Rénmín Yínháng Fǎ",
+        "gl": "Law of the People's Bank of China"
+       },
+       {
+        "zh": "也",
+        "py": "yě",
+        "gl": "also"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "to propose"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action"
+       },
+       {
+        "zh": "修改",
+        "py": "xiūgǎi",
+        "gl": "amendment"
+       },
+       {
+        "zh": "决定",
+        "py": "juédìng",
+        "gl": "decision"
+       },
+       {
+        "zh": "草案",
+        "py": "cǎo'àn",
+        "gl": "draft"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "拟",
+        "py": "nǐ",
+        "gl": "to plan to"
+       },
+       {
+        "zh": "增加",
+        "py": "zēngjiā",
+        "gl": "to add"
+       },
+       {
+        "zh": "宏观审慎管理",
+        "py": "hóngguān shěnshèn guǎnlǐ",
+        "gl": "macroprudential management"
+       },
+       {
+        "zh": "职责",
+        "py": "zhízé",
+        "gl": "responsibilities"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 64.87,
+      "end": 71.27
+     },
+     {
+      "zh": "宏观审慎管理，可以理解为从整体金融系统的角度防范系统性风险，而不只针对单个银行。",
+      "en": "Macroprudential management can be understood as preventing systemic risk from the perspective of the financial system as a whole, rather than focusing solely on individual banks.",
+      "segments": [
+       {
+        "zh": "宏观审慎管理",
+        "py": "hóngguān shěnshèn guǎnlǐ",
+        "gl": "macroprudential management"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "可以",
+        "py": "kěyǐ",
+        "gl": "can"
+       },
+       {
+        "zh": "理解",
+        "py": "lǐjiě",
+        "gl": "to understand"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "as"
+       },
+       {
+        "zh": "从",
+        "py": "cóng",
+        "gl": "from"
+       },
+       {
+        "zh": "整体",
+        "py": "zhěngtǐ",
+        "gl": "overall"
+       },
+       {
+        "zh": "金融系统",
+        "py": "jīnróng xìtǒng",
+        "gl": "financial system"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "角度",
+        "py": "jiǎodù",
+        "gl": "angle"
+       },
+       {
+        "zh": "防范",
+        "py": "fángfàn",
+        "gl": "to prevent"
+       },
+       {
+        "zh": "系统性风险",
+        "py": "xìtǒngxìng fēngxiǎn",
+        "gl": "systemic risk"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "而",
+        "py": "ér",
+        "gl": "and"
+       },
+       {
+        "zh": "不",
+        "py": "bù",
+        "gl": "not"
+       },
+       {
+        "zh": "只",
+        "py": "zhǐ",
+        "gl": "only"
+       },
+       {
+        "zh": "针对",
+        "py": "zhēnduì",
+        "gl": "target"
+       },
+       {
+        "zh": "单个",
+        "py": "dāngè",
+        "gl": "individual"
+       },
+       {
+        "zh": "银行",
+        "py": "yínháng",
+        "gl": "bank"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 72.05,
+      "end": 80.83
+     },
+     {
+      "zh": "此外，招标投标法修订草案二审稿提出，严禁对不同所有制企业设置歧视性限制，并纠正单纯最低价中标的现象。",
+      "en": "In addition, the second draft revision of the Bidding and Tendering Law proposes strictly prohibiting discriminatory restrictions against enterprises under different forms of ownership, and correcting the practice of awarding contracts purely based on the lowest bid.",
+      "segments": [
+       {
+        "zh": "此外",
+        "py": "cǐwài",
+        "gl": "in addition"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "招标投标法",
+        "py": "Zhāobiāo Tóubiāo Fǎ",
+        "gl": "Bidding and Tendering Law"
+       },
+       {
+        "zh": "修订",
+        "py": "xiūdìng",
+        "gl": "revision"
+       },
+       {
+        "zh": "草案",
+        "py": "cǎo'àn",
+        "gl": "draft"
+       },
+       {
+        "zh": "二审",
+        "py": "èr shěn",
+        "gl": "second review"
+       },
+       {
+        "zh": "稿",
+        "py": "gǎo",
+        "gl": "draft version"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "to propose"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "严禁",
+        "py": "yánjìn",
+        "gl": "to strictly prohibit"
+       },
+       {
+        "zh": "对",
+        "py": "duì",
+        "gl": "against"
+       },
+       {
+        "zh": "不同",
+        "py": "bùtóng",
+        "gl": "different"
+       },
+       {
+        "zh": "所有制",
+        "py": "suǒyǒuzhì",
+        "gl": "ownership system"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "设置",
+        "py": "shèzhì",
+        "gl": "to set up"
+       },
+       {
+        "zh": "歧视性",
+        "py": "qíshìxìng",
+        "gl": "discriminatory"
+       },
+       {
+        "zh": "限制",
+        "py": "xiànzhì",
+        "gl": "restrictions"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "并",
+        "py": "bìng",
+        "gl": "and"
+       },
+       {
+        "zh": "纠正",
+        "py": "jiūzhèng",
+        "gl": "to correct"
+       },
+       {
+        "zh": "单纯",
+        "py": "dānchún",
+        "gl": "solely"
+       },
+       {
+        "zh": "最低价",
+        "py": "zuìdījià",
+        "gl": "lowest price"
+       },
+       {
+        "zh": "中标",
+        "py": "zhòngbiāo",
+        "gl": "to win a bid"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "现象",
+        "py": "xiànxiàng",
+        "gl": "phenomenon"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 81.55,
+      "end": 93.09
+     },
+     {
+      "zh": "这些立法安排涉及人工智能、金融科技、建筑工程以及参与政府采购的各类A股上市公司。",
+      "en": "These legislative arrangements involve artificial intelligence, fintech, construction engineering, and various A-share listed companies participating in government procurement.",
+      "segments": [
+       {
+        "zh": "这些",
+        "py": "zhèxiē",
+        "gl": "these"
+       },
+       {
+        "zh": "立法",
+        "py": "lìfǎ",
+        "gl": "legislative"
+       },
+       {
+        "zh": "安排",
+        "py": "ānpái",
+        "gl": "arrangements"
+       },
+       {
+        "zh": "涉及",
+        "py": "shèjí",
+        "gl": "to involve"
+       },
+       {
+        "zh": "人工智能",
+        "py": "réngōng zhìnéng",
+        "gl": "artificial intelligence"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "金融科技",
+        "py": "jīnróng kējì",
+        "gl": "financial technology"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "建筑工程",
+        "py": "jiànzhù gōngchéng",
+        "gl": "construction engineering"
+       },
+       {
+        "zh": "以及",
+        "py": "yǐjí",
+        "gl": "as well as"
+       },
+       {
+        "zh": "参与",
+        "py": "cānyù",
+        "gl": "to participate in"
+       },
+       {
+        "zh": "政府采购",
+        "py": "zhèngfǔ gǎigòu",
+        "gl": "government procurement"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "各类",
+        "py": "gèlèi",
+        "gl": "various"
+       },
+       {
+        "zh": "A"
+       },
+       {
+        "zh": "股",
+        "py": "gǔ",
+        "gl": "shares"
+       },
+       {
+        "zh": "上市公司",
+        "py": "shàngshì gōngsī",
+        "gl": "listed companies"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 93.83,
+      "end": 103.35
+     }
+    ],
+    [
+     {
+      "zh": "第二项要闻是金融监管部门的最新沟通。",
+      "en": "The second headline covers the latest communications between financial regulatory authorities.",
+      "segments": [
+       {
+        "zh": "第二",
+        "py": "dì-èr",
+        "gl": "second"
+       },
+       {
+        "zh": "项",
+        "py": "xiàng",
+        "gl": "item"
+       },
+       {
+        "zh": "要闻",
+        "py": "yàowén",
+        "gl": "headline news"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "financial"
+       },
+       {
+        "zh": "监管",
+        "py": "jiānguǎn",
+        "gl": "regulatory"
+       },
+       {
+        "zh": "部门",
+        "py": "bùmén",
+        "gl": "departments"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "最新",
+        "py": "zuìxīn",
+        "gl": "latest"
+       },
+       {
+        "zh": "沟通",
+        "py": "gōutōng",
+        "gl": "communication"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 103.94,
+      "end": 107.84
+     },
+     {
+      "zh": "12月24日，中国人民银行行长潘功胜与中国证监会主席吴清举行会谈。",
+      "en": "On December 24, Pan Gongsheng, Governor of the People's Bank of China, held talks with Wu Qing, Chairman of the China Securities Regulatory Commission.",
+      "segments": [
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "24"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "中国人民银行",
+        "py": "Zhōngguó Rénmín Yínháng",
+        "gl": "People's Bank of China"
+       },
+       {
+        "zh": "行长",
+        "py": "hángzhǎng",
+        "gl": "governor"
+       },
+       {
+        "zh": "潘功胜",
+        "py": "Pān Gōngshèng",
+        "gl": "Pan Gongsheng (PBOC Governor)"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "with"
+       },
+       {
+        "zh": "中国证监会",
+        "py": "Zhōngguó Zhèngjiānhuì",
+        "gl": "CSRC"
+       },
+       {
+        "zh": "主席",
+        "py": "zhǔxí",
+        "gl": "chairman"
+       },
+       {
+        "zh": "吴清",
+        "py": "Wú Qīng",
+        "gl": "Wu Qing (CSRC Chairman)"
+       },
+       {
+        "zh": "举行",
+        "py": "jǔxíng",
+        "gl": "to hold"
+       },
+       {
+        "zh": "会谈",
+        "py": "huìtán",
+        "gl": "talks"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 108.56,
+      "end": 116.4
+     },
+     {
+      "zh": "根据官方通报，双方讨论了联合推动落实支持资本市场的两项结构性货币政策工具，并提出进一步优化中央汇金公司的类“平准基金”功能。",
+      "en": "According to the official readout, both sides discussed jointly advancing the implementation of two structural monetary policy tools supporting the capital market, and proposed further optimizing Central Huijin's quasi-\"stabilization fund\" function.",
+      "segments": [
+       {
+        "zh": "根据",
+        "py": "gēnjù",
+        "gl": "according to"
+       },
+       {
+        "zh": "官方",
+        "py": "guānfāng",
+        "gl": "official"
+       },
+       {
+        "zh": "通报",
+        "py": "tōngbào",
+        "gl": "circular"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "双方",
+        "py": "shuāngfāng",
+        "gl": "both sides"
+       },
+       {
+        "zh": "讨论",
+        "py": "tǎolùn",
+        "gl": "to discuss"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action"
+       },
+       {
+        "zh": "联合",
+        "py": "liánhé",
+        "gl": "jointly"
+       },
+       {
+        "zh": "推动",
+        "py": "tuīdòng",
+        "gl": "to advance"
+       },
+       {
+        "zh": "落实",
+        "py": "luòshí",
+        "gl": "to implement"
+       },
+       {
+        "zh": "支持",
+        "py": "zhīchí",
+        "gl": "to support"
+       },
+       {
+        "zh": "资本市场",
+        "py": "zīběn shìchǎng",
+        "gl": "capital market"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "两",
+        "py": "liǎng",
+        "gl": "two"
+       },
+       {
+        "zh": "项",
+        "py": "xiàng",
+        "gl": "classifier for items"
+       },
+       {
+        "zh": "结构性货币政策工具",
+        "py": "jiégòuxìng huòbì zhèngcè gōngjù",
+        "gl": "structural monetary policy tools"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "并",
+        "py": "bìng",
+        "gl": "and"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "to propose"
+       },
+       {
+        "zh": "进一步",
+        "py": "jìnyíbù",
+        "gl": "further"
+       },
+       {
+        "zh": "优化",
+        "py": "yōuhuà",
+        "gl": "to optimize"
+       },
+       {
+        "zh": "中央汇金公司",
+        "py": "Zhōngyāng Huìjīn Gōngsī",
+        "gl": "Central Huijin Investment"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "类",
+        "py": "lèi",
+        "gl": "quasi-"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "平准基金",
+        "py": "píngzhǔn jījīn",
+        "gl": "stabilization fund"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "功能",
+        "py": "gōngnéng",
+        "gl": "function"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 117.14,
+      "end": 130.6
+     },
+     {
+      "zh": "类“平准基金”，指的是政府或官方机构设立的专门资金，用来在股市出现异常波动时买入资产以稳定市场。",
+      "en": "A quasi-\"stabilization fund\" refers to dedicated capital set up by the government or official bodies to buy assets to steady the market when stock prices experience abnormal fluctuations.",
+      "segments": [
+       {
+        "zh": "类",
+        "py": "lèi",
+        "gl": "quasi-"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "平准基金",
+        "py": "píngzhǔn jījīn",
+        "gl": "stabilization fund"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "指",
+        "py": "zhǐ",
+        "gl": "refers"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "that which"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "政府",
+        "py": "zhèngfǔ",
+        "gl": "government"
+       },
+       {
+        "zh": "或",
+        "py": "huò",
+        "gl": "or"
+       },
+       {
+        "zh": "官方",
+        "py": "guānfāng",
+        "gl": "official"
+       },
+       {
+        "zh": "机构",
+        "py": "jīgòu",
+        "gl": "institutions"
+       },
+       {
+        "zh": "设立",
+        "py": "shèlì",
+        "gl": "to establish"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "that are"
+       },
+       {
+        "zh": "专门",
+        "py": "zhuānmén",
+        "gl": "dedicated"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "用来",
+        "py": "yònglái",
+        "gl": "used to"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "when"
+       },
+       {
+        "zh": "股市",
+        "py": "gǔshì",
+        "gl": "stock market"
+       },
+       {
+        "zh": "出现",
+        "py": "chūxiàn",
+        "gl": "experiences"
+       },
+       {
+        "zh": "异常",
+        "py": "yìcháng",
+        "gl": "abnormal"
+       },
+       {
+        "zh": "波动",
+        "py": "bōdòng",
+        "gl": "fluctuation"
+       },
+       {
+        "zh": "时",
+        "py": "shí",
+        "gl": "time"
+       },
+       {
+        "zh": "买入",
+        "py": "mǎirù",
+        "gl": "to buy"
+       },
+       {
+        "zh": "资产",
+        "py": "zīchǎn",
+        "gl": "assets"
+       },
+       {
+        "zh": "以",
+        "py": "yǐ",
+        "gl": "in order to"
+       },
+       {
+        "zh": "稳定",
+        "py": "wěndìng",
+        "gl": "stabilize"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "the market"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 131.32,
+      "end": 141.82
+     },
+     {
+      "zh": "会谈还涉及为市场提供充足的流动性支持、完善市场稳定机制以及深化资本市场改革。",
+      "en": "The meeting also covered providing ample liquidity support for the market, improving market stabilization mechanisms, and deepening capital market reforms.",
+      "segments": [
+       {
+        "zh": "会谈",
+        "py": "huìtán",
+        "gl": "talks"
+       },
+       {
+        "zh": "还",
+        "py": "hái",
+        "gl": "also"
+       },
+       {
+        "zh": "涉及",
+        "py": "shèjí",
+        "gl": "to involve"
+       },
+       {
+        "zh": "为",
+        "py": "wèi",
+        "gl": "for"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "the market"
+       },
+       {
+        "zh": "提供",
+        "py": "tígōng",
+        "gl": "to provide"
+       },
+       {
+        "zh": "充足",
+        "py": "chōngzú",
+        "gl": "ample"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "nominalizer"
+       },
+       {
+        "zh": "流动性",
+        "py": "liúdòngxìng",
+        "gl": "liquidity"
+       },
+       {
+        "zh": "支持",
+        "py": "zhīchí",
+        "gl": "support"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "完善",
+        "py": "wánshàn",
+        "gl": "to improve"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "稳定",
+        "py": "wěndìng",
+        "gl": "stability"
+       },
+       {
+        "zh": "机制",
+        "py": "jīzhì",
+        "gl": "mechanism"
+       },
+       {
+        "zh": "以及",
+        "py": "yǐjí",
+        "gl": "and"
+       },
+       {
+        "zh": "深化",
+        "py": "shēnhuà",
+        "gl": "to deepen"
+       },
+       {
+        "zh": "资本市场",
+        "py": "zīběn shìchǎng",
+        "gl": "capital market"
+       },
+       {
+        "zh": "改革",
+        "py": "gǎigé",
+        "gl": "reforms"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 142.62,
+      "end": 151.24
+     },
+     {
+      "zh": "通报显示这次会谈属于政策协调讨论，并未公布具体的资金规模、新设工具或落地时间表。",
+      "en": "The readout indicates this meeting was a policy coordination discussion, and no specific fund size, new tools, or implementation timeline were released.",
+      "segments": [
+       {
+        "zh": "通报",
+        "py": "tōngbào",
+        "gl": "circular"
+       },
+       {
+        "zh": "显示",
+        "py": "xiǎnshì",
+        "gl": "to show"
+       },
+       {
+        "zh": "这次",
+        "py": "zhè cì",
+        "gl": "this"
+       },
+       {
+        "zh": "会谈",
+        "py": "huìtán",
+        "gl": "talks"
+       },
+       {
+        "zh": "属于",
+        "py": "shǔyú",
+        "gl": "to belong to"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "协调",
+        "py": "xiétiáo",
+        "gl": "coordination"
+       },
+       {
+        "zh": "讨论",
+        "py": "tǎolùn",
+        "gl": "discussion"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "并",
+        "py": "bìng",
+        "gl": "and"
+       },
+       {
+        "zh": "未",
+        "py": "wèi",
+        "gl": "not"
+       },
+       {
+        "zh": "公布",
+        "py": "gōngbù",
+        "gl": "to publish"
+       },
+       {
+        "zh": "具体",
+        "py": "jùtǐ",
+        "gl": "specific"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "nominalizer"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "规模",
+        "py": "guīmó",
+        "gl": "scale"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "新设",
+        "py": "xīnshè",
+        "gl": "newly established"
+       },
+       {
+        "zh": "工具",
+        "py": "gōngjù",
+        "gl": "tools"
+       },
+       {
+        "zh": "或",
+        "py": "huò",
+        "gl": "or"
+       },
+       {
+        "zh": "落地",
+        "py": "luòdì",
+        "gl": "rollout"
+       },
+       {
+        "zh": "时间表",
+        "py": "shíjiānbiǎo",
+        "gl": "timetable"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 151.94,
+      "end": 161.26
+     },
+     {
+      "zh": "这对证券、基金管理以及金融板块构成了政策层面的关注点。",
+      "en": "This constitutes a policy focus point for securities, fund management, and financial sectors.",
+      "segments": [
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "this"
+       },
+       {
+        "zh": "对",
+        "py": "duì",
+        "gl": "for"
+       },
+       {
+        "zh": "证券",
+        "py": "zhèngquàn",
+        "gl": "securities"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "基金",
+        "py": "jījīn",
+        "gl": "fund"
+       },
+       {
+        "zh": "管理",
+        "py": "guǎnlǐ",
+        "gl": "management"
+       },
+       {
+        "zh": "以及",
+        "py": "yǐjí",
+        "gl": "as well as"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "financial"
+       },
+       {
+        "zh": "板块",
+        "py": "bǎnkuài",
+        "gl": "sector"
+       },
+       {
+        "zh": "构成",
+        "py": "gòuchéng",
+        "gl": "to constitute"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "层面",
+        "py": "céngmiàn",
+        "gl": "level"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "关注点",
+        "py": "guānzhùdiǎn",
+        "gl": "focus point"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 162.04,
+      "end": 168.56
+     }
+    ],
+    [
+     {
+      "zh": "第三项要闻是央行货币政策委员会召开2026年第四季度例会。",
+      "en": "The third headline is the PBOC Monetary Policy Committee holding its regular meeting for the fourth quarter of 2026.",
+      "segments": [
+       {
+        "zh": "第三",
+        "py": "dì-sān",
+        "gl": "third"
+       },
+       {
+        "zh": "项",
+        "py": "xiàng",
+        "gl": "item"
+       },
+       {
+        "zh": "要闻",
+        "py": "yàowén",
+        "gl": "headline news"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "央行",
+        "py": "yāngháng",
+        "gl": "central bank"
+       },
+       {
+        "zh": "货币政策委员会",
+        "py": "Huòbì Zhèngcè Wěiyuánhuì",
+        "gl": "Monetary Policy Committee"
+       },
+       {
+        "zh": "召开",
+        "py": "zhàokāi",
+        "gl": "to hold"
+       },
+       {
+        "zh": "2026"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "第四",
+        "py": "dì-sì",
+        "gl": "fourth"
+       },
+       {
+        "zh": "季度",
+        "py": "jìdù",
+        "gl": "quarter"
+       },
+       {
+        "zh": "例会",
+        "py": "lìhuì",
+        "gl": "regular meeting"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 169.14,
+      "end": 175.68
+     },
+     {
+      "zh": "会议表示，中国将继续实施适度宽松的货币政策。",
+      "en": "The meeting stated that China will continue to implement a moderately loose monetary policy.",
+      "segments": [
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "表示",
+        "py": "biǎoshì",
+        "gl": "to express"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "中国",
+        "py": "Zhōngguó",
+        "gl": "China"
+       },
+       {
+        "zh": "将",
+        "py": "jiāng",
+        "gl": "will"
+       },
+       {
+        "zh": "继续",
+        "py": "jìxù",
+        "gl": "to continue to"
+       },
+       {
+        "zh": "实施",
+        "py": "shíshī",
+        "gl": "to implement"
+       },
+       {
+        "zh": "适度宽松的货币政策",
+        "py": "shìdù kuānsōng de huòbì zhèngcè",
+        "gl": "moderately loose monetary policy"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 176.44,
+      "end": 181.36
+     },
+     {
+      "zh": "适度宽松的货币政策，也就是说央行会保持市场资金充足，降低实体经济的融资成本。",
+      "en": "A moderately loose monetary policy means the central bank will keep market liquidity ample and lower financing costs for the real economy.",
+      "segments": [
+       {
+        "zh": "适度宽松的货币政策",
+        "py": "shìdù kuānsōng de huòbì zhèngcè",
+        "gl": "moderately loose monetary policy"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "也就是说",
+        "py": "yě jiù shì shuō",
+        "gl": "that is to say"
+       },
+       {
+        "zh": "央行",
+        "py": "yāngháng",
+        "gl": "central bank"
+       },
+       {
+        "zh": "会",
+        "py": "huì",
+        "gl": "will"
+       },
+       {
+        "zh": "保持",
+        "py": "bǎochí",
+        "gl": "to maintain"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "充足",
+        "py": "chōngzú",
+        "gl": "ample"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "降低",
+        "py": "jiàngdī",
+        "gl": "to lower"
+       },
+       {
+        "zh": "实体经济",
+        "py": "shítǐ jīngjì",
+        "gl": "real economy"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "融资",
+        "py": "róngzī",
+        "gl": "financing"
+       },
+       {
+        "zh": "成本",
+        "py": "chéngběn",
+        "gl": "costs"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 182.12,
+      "end": 190.74
+     },
+     {
+      "zh": "会议指出，当前经济运行中仍然存在供给较强、需求较弱以及结构分化的问题。",
+      "en": "The meeting pointed out that in the current economic operations there remain problems of relatively strong supply, relatively weak demand, and structural divergence.",
+      "segments": [
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "指出",
+        "py": "zhǐchū",
+        "gl": "to point out"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "当前",
+        "py": "dāngqián",
+        "gl": "current"
+       },
+       {
+        "zh": "经济",
+        "py": "jīngjì",
+        "gl": "economic"
+       },
+       {
+        "zh": "运行",
+        "py": "yùnxíng",
+        "gl": "operation"
+       },
+       {
+        "zh": "中",
+        "py": "zhōng",
+        "gl": "in"
+       },
+       {
+        "zh": "仍然",
+        "py": "réngrán",
+        "gl": "still"
+       },
+       {
+        "zh": "存在",
+        "py": "cúnzài",
+        "gl": "to exist"
+       },
+       {
+        "zh": "供给",
+        "py": "gōngjǐ",
+        "gl": "supply"
+       },
+       {
+        "zh": "较",
+        "py": "jiào",
+        "gl": "relatively"
+       },
+       {
+        "zh": "强",
+        "py": "qiáng",
+        "gl": "strong"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "需求",
+        "py": "xūqiú",
+        "gl": "demand"
+       },
+       {
+        "zh": "较",
+        "py": "jiào",
+        "gl": "relatively"
+       },
+       {
+        "zh": "弱",
+        "py": "ruò",
+        "gl": "weak"
+       },
+       {
+        "zh": "以及",
+        "py": "yǐjí",
+        "gl": "as well as"
+       },
+       {
+        "zh": "结构",
+        "py": "jiégòu",
+        "gl": "structural"
+       },
+       {
+        "zh": "分化",
+        "py": "fēnhuà",
+        "gl": "divergence"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "nominalizer"
+       },
+       {
+        "zh": "问题",
+        "py": "wèntí",
+        "gl": "issues"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 191.5,
+      "end": 199.44
+     },
+     {
+      "zh": "央行提出将用好政策利率、准备金率和公开市场操作等工具。",
+      "en": "The PBOC stated that it will make good use of tools such as policy rates, reserve requirement ratios, and open market operations.",
+      "segments": [
+       {
+        "zh": "央行",
+        "py": "yāngháng",
+        "gl": "central bank"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "to propose"
+       },
+       {
+        "zh": "将",
+        "py": "jiāng",
+        "gl": "will"
+       },
+       {
+        "zh": "用好",
+        "py": "yònghǎo",
+        "gl": "to make good use of"
+       },
+       {
+        "zh": "政策利率",
+        "py": "zhèngcè lìlǜ",
+        "gl": "policy rate"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "准备金率",
+        "py": "zhǔnbèijīnlǜ",
+        "gl": "reserve requirement ratio"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "公开市场操作",
+        "py": "gōngkāi shìchǎng cāozuò",
+        "gl": "open market operations"
+       },
+       {
+        "zh": "等",
+        "py": "děng",
+        "gl": "etc."
+       },
+       {
+        "zh": "工具",
+        "py": "gōngjù",
+        "gl": "tools"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 200.18,
+      "end": 206.54
+     },
+     {
+      "zh": "同时，会议特别提醒要密切关注债券市场主要投资者的非理性交易行为。",
+      "en": "At the same time, the meeting especially warned to closely monitor the irrational trading behavior of major investors in the bond market.",
+      "segments": [
+       {
+        "zh": "同时",
+        "py": "tóngshí",
+        "gl": "at the same time"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "特别",
+        "py": "tèbié",
+        "gl": "specially"
+       },
+       {
+        "zh": "提醒",
+        "py": "tíxǐng",
+        "gl": "to remind"
+       },
+       {
+        "zh": "要",
+        "py": "yào",
+        "gl": "need to"
+       },
+       {
+        "zh": "密切",
+        "py": "mìqiè",
+        "gl": "closely"
+       },
+       {
+        "zh": "关注",
+        "py": "guānzhù",
+        "gl": "to pay attention to"
+       },
+       {
+        "zh": "债券市场",
+        "py": "zhàiquàn shìchǎng",
+        "gl": "bond market"
+       },
+       {
+        "zh": "主要",
+        "py": "zhǔyào",
+        "gl": "major"
+       },
+       {
+        "zh": "投资者",
+        "py": "tóuzīzhě",
+        "gl": "investors"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "非理性",
+        "py": "fēi lǐxìng",
+        "gl": "irrational"
+       },
+       {
+        "zh": "交易",
+        "py": "jiāoyì",
+        "gl": "trading"
+       },
+       {
+        "zh": "行为",
+        "py": "xíngwéi",
+        "gl": "behavior"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 207.28,
+      "end": 214.4
+     },
+     {
+      "zh": "信贷支持的重点将放在科技创新、新型基础设施以及小微企业上。",
+      "en": "The focus of credit support will be placed on technological innovation, new infrastructure, and micro and small enterprises.",
+      "segments": [
+       {
+        "zh": "信贷",
+        "py": "xìndài",
+        "gl": "credit"
+       },
+       {
+        "zh": "支持",
+        "py": "zhīchí",
+        "gl": "support"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "重点",
+        "py": "zhòngdiǎn",
+        "gl": "focus"
+       },
+       {
+        "zh": "将",
+        "py": "jiāng",
+        "gl": "will"
+       },
+       {
+        "zh": "放",
+        "py": "fàng",
+        "gl": "to place"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "on"
+       },
+       {
+        "zh": "科技",
+        "py": "kējì",
+        "gl": "technology"
+       },
+       {
+        "zh": "创新",
+        "py": "chuàngxīn",
+        "gl": "innovation"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "新型",
+        "py": "xīnxíng",
+        "gl": "new-type"
+       },
+       {
+        "zh": "基础设施",
+        "py": "jīchǔ shèshī",
+        "gl": "infrastructure"
+       },
+       {
+        "zh": "以及",
+        "py": "yǐjí",
+        "gl": "as well as"
+       },
+       {
+        "zh": "小微企业",
+        "py": "xiǎowēi qǐyè",
+        "gl": "micro and small enterprises"
+       },
+       {
+        "zh": "上",
+        "py": "shàng",
+        "gl": "on"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 215.16,
+      "end": 221.8
+     },
+     {
+      "zh": "这一表态表明货币政策仍以支持增长为导向，银行和债券市场投资者需要关注后续利率调整与监管节奏。",
+      "en": "This statement indicates that monetary policy remains oriented toward supporting growth, and bank and bond market investors need to watch the subsequent pace of interest rate adjustments and regulatory oversight.",
+      "segments": [
+       {
+        "zh": "这一",
+        "py": "zhè yī",
+        "gl": "this"
+       },
+       {
+        "zh": "表态",
+        "py": "biǎotài",
+        "gl": "statement"
+       },
+       {
+        "zh": "表明",
+        "py": "biǎomíng",
+        "gl": "to indicate"
+       },
+       {
+        "zh": "货币政策",
+        "py": "huòbì zhèngcè",
+        "gl": "monetary policy"
+       },
+       {
+        "zh": "仍",
+        "py": "réng",
+        "gl": "still"
+       },
+       {
+        "zh": "以",
+        "py": "yǐ",
+        "gl": "with"
+       },
+       {
+        "zh": "支持",
+        "py": "zhīchí",
+        "gl": "supporting"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "growth"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "as"
+       },
+       {
+        "zh": "导向",
+        "py": "dǎoxiàng",
+        "gl": "orientation"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "银行",
+        "py": "yínháng",
+        "gl": "banks"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "债券市场",
+        "py": "zhàiquàn shìchǎng",
+        "gl": "bond market"
+       },
+       {
+        "zh": "投资者",
+        "py": "tóuzīzhě",
+        "gl": "investors"
+       },
+       {
+        "zh": "需要",
+        "py": "xūyào",
+        "gl": "need to"
+       },
+       {
+        "zh": "关注",
+        "py": "guānzhù",
+        "gl": "to monitor"
+       },
+       {
+        "zh": "后续",
+        "py": "hòuxù",
+        "gl": "subsequent"
+       },
+       {
+        "zh": "利率",
+        "py": "lìlǜ",
+        "gl": "interest rate"
+       },
+       {
+        "zh": "调整",
+        "py": "tiáozhěng",
+        "gl": "adjustments"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "监管",
+        "py": "jiānguǎn",
+        "gl": "supervision"
+       },
+       {
+        "zh": "节奏",
+        "py": "jiézòu",
+        "gl": "pace"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 222.56,
+      "end": 233.64
+     }
+    ],
+    [
+     {
+      "zh": "第四项要闻是工业企业利润数据。",
+      "en": "The fourth headline covers industrial enterprise profit data.",
+      "segments": [
+       {
+        "zh": "第四",
+        "py": "dì-sì",
+        "gl": "fourth"
+       },
+       {
+        "zh": "项",
+        "py": "xiàng",
+        "gl": "item"
+       },
+       {
+        "zh": "要闻",
+        "py": "yàowén",
+        "gl": "headline news"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "工业",
+        "py": "gōngyè",
+        "gl": "industrial"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprise"
+       },
+       {
+        "zh": "利润",
+        "py": "lìrùn",
+        "gl": "profit"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 234.23,
+      "end": 237.61
+     },
+     {
+      "zh": "国家统计局12月27日公布数据显示，2026年1至11月份，全国规模以上工业企业利润同比增长14.8%。",
+      "en": "Data released by the National Bureau of Statistics on December 27 showed that from January to November 2026, the profits of industrial enterprises above designated size nationwide grew 14.8% year on year.",
+      "segments": [
+       {
+        "zh": "国家统计局",
+        "py": "Guójiā Tǒngjìjú",
+        "gl": "National Bureau of Statistics"
+       },
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "27"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "公布",
+        "py": "gōngbù",
+        "gl": "to release"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "显示",
+        "py": "xiǎnshì",
+        "gl": "to show"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "2026"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "1"
+       },
+       {
+        "zh": "至",
+        "py": "zhì",
+        "gl": "to"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月份",
+        "py": "yuèfèn",
+        "gl": "month"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "全国",
+        "py": "quánguó",
+        "gl": "nationwide"
+       },
+       {
+        "zh": "规模以上工业企业",
+        "py": "guīmó yǐshàng gōngyè qǐyè",
+        "gl": "enterprises above designated size"
+       },
+       {
+        "zh": "利润",
+        "py": "lìrùn",
+        "gl": "profits"
+       },
+       {
+        "zh": "同比",
+        "py": "tóngbǐ",
+        "gl": "year-on-year"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "to grow"
+       },
+       {
+        "zh": "14.8"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 238.35,
+      "end": 250.65
+     },
+     {
+      "zh": "规模以上工业企业，简单来说就是年主营业务收入达到2000万元及以上的工业企业。",
+      "en": "Industrial enterprises above designated size, simply put, are industrial firms with annual revenue from main business operations of 20 million yuan or more.",
+      "segments": [
+       {
+        "zh": "规模以上工业企业",
+        "py": "guīmó yǐshàng gōngyè qǐyè",
+        "gl": "enterprises above designated size"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "简单来说",
+        "py": "jiǎndān láishuō",
+        "gl": "simply put"
+       },
+       {
+        "zh": "就",
+        "py": "jiù",
+        "gl": "precisely"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "annual"
+       },
+       {
+        "zh": "主营业务",
+        "py": "zhǔyíng yèwù",
+        "gl": "main business"
+       },
+       {
+        "zh": "收入",
+        "py": "shōurù",
+        "gl": "revenue"
+       },
+       {
+        "zh": "达到",
+        "py": "dádào",
+        "gl": "to reach"
+       },
+       {
+        "zh": "2000"
+       },
+       {
+        "zh": "万",
+        "py": "wàn",
+        "gl": "ten thousand"
+       },
+       {
+        "zh": "元",
+        "py": "yuán",
+        "gl": "yuan"
+       },
+       {
+        "zh": "及",
+        "py": "jí",
+        "gl": "and"
+       },
+       {
+        "zh": "以上",
+        "py": "yǐshàng",
+        "gl": "above"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "nominalizer"
+       },
+       {
+        "zh": "工业",
+        "py": "gōngyè",
+        "gl": "industrial"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 251.39,
+      "end": 259.61
+     },
+     {
+      "zh": "虽然前11个月累计利润保持增长，但11月单月利润同比增长仅为4.9%，增速明显放缓。",
+      "en": "Although cumulative profits for the first 11 months maintained growth, profit growth in November alone was only 4.9% year on year, showing a clear slowdown.",
+      "segments": [
+       {
+        "zh": "虽然",
+        "py": "suīrán",
+        "gl": "although"
+       },
+       {
+        "zh": "前",
+        "py": "qián",
+        "gl": "first"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "classifier"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "months"
+       },
+       {
+        "zh": "累计",
+        "py": "lěijì",
+        "gl": "cumulative"
+       },
+       {
+        "zh": "利润",
+        "py": "lìrùn",
+        "gl": "profit"
+       },
+       {
+        "zh": "保持",
+        "py": "bǎochí",
+        "gl": "to maintain"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "growth"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "但",
+        "py": "dàn",
+        "gl": "but"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "单月",
+        "py": "dānyuè",
+        "gl": "single month"
+       },
+       {
+        "zh": "利润",
+        "py": "lìrùn",
+        "gl": "profit"
+       },
+       {
+        "zh": "同比",
+        "py": "tóngbǐ",
+        "gl": "year-on-year"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "growth"
+       },
+       {
+        "zh": "仅",
+        "py": "jǐn",
+        "gl": "only"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "to be"
+       },
+       {
+        "zh": "4.9"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "增速",
+        "py": "zēngsù",
+        "gl": "growth rate"
+       },
+       {
+        "zh": "明显",
+        "py": "míngxiǎn",
+        "gl": "noticeably"
+       },
+       {
+        "zh": "放缓",
+        "py": "fànghuǎn",
+        "gl": "to slow down"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 260.39,
+      "end": 271.95
+     },
+     {
+      "zh": "从行业来看，分化非常显著：计算机通信等电子设备制造业利润翻倍增长，煤炭和有色金属冶炼也大幅上升；然而汽车制造业利润下降28.5%，黑色金属冶炼下降25.4%。",
+      "en": "Looking at individual sectors, divergence is very prominent: profits in manufacturing of computers, communications and other electronic equipment doubled, and coal as well as non-ferrous metal smelting also rose sharply; however, profits in automotive manufacturing fell 28.5%, and ferrous metal smelting dropped 25.4%.",
+      "segments": [
+       {
+        "zh": "从",
+        "py": "cóng",
+        "gl": "from the perspective of"
+       },
+       {
+        "zh": "行业",
+        "py": "hángyè",
+        "gl": "sectors"
+       },
+       {
+        "zh": "来看",
+        "py": "láikàn",
+        "gl": "viewed from"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "分化",
+        "py": "fēnhuà",
+        "gl": "divergence"
+       },
+       {
+        "zh": "非常",
+        "py": "fēicháng",
+        "gl": "very"
+       },
+       {
+        "zh": "显著",
+        "py": "xiǎnzhù",
+        "gl": "prominent"
+       },
+       {
+        "zh": "："
+       },
+       {
+        "zh": "计算机",
+        "py": "jìsuànjī",
+        "gl": "computer"
+       },
+       {
+        "zh": "通信",
+        "py": "tōngxìn",
+        "gl": "communications"
+       },
+       {
+        "zh": "等",
+        "py": "děng",
+        "gl": "and other"
+       },
+       {
+        "zh": "电子设备",
+        "py": "diànzǐ shèbèi",
+        "gl": "electronic equipment"
+       },
+       {
+        "zh": "制造业",
+        "py": "zhìzàoyè",
+        "gl": "manufacturing"
+       },
+       {
+        "zh": "利润",
+        "py": "lìrùn",
+        "gl": "profit"
+       },
+       {
+        "zh": "翻倍",
+        "py": "fānbèi",
+        "gl": "to double"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "to grow"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "煤炭",
+        "py": "méitàn",
+        "gl": "coal"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "有色金属",
+        "py": "yǒusè jīnshǔ",
+        "gl": "non-ferrous metals"
+       },
+       {
+        "zh": "冶炼",
+        "py": "yěliàn",
+        "gl": "smelting"
+       },
+       {
+        "zh": "也",
+        "py": "yě",
+        "gl": "also"
+       },
+       {
+        "zh": "大幅",
+        "py": "dàfú",
+        "gl": "sharply"
+       },
+       {
+        "zh": "上升",
+        "py": "shàngshēng",
+        "gl": "to rise"
+       },
+       {
+        "zh": "；"
+       },
+       {
+        "zh": "然而",
+        "py": "rán'ér",
+        "gl": "however"
+       },
+       {
+        "zh": "汽车制造业",
+        "py": "qìchē zhìzàoyè",
+        "gl": "automotive manufacturing"
+       },
+       {
+        "zh": "利润",
+        "py": "lìrùn",
+        "gl": "profit"
+       },
+       {
+        "zh": "下降",
+        "py": "xiàjiàng",
+        "gl": "to drop"
+       },
+       {
+        "zh": "28.5"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "黑色金属",
+        "py": "hēisè jīnshǔ",
+        "gl": "ferrous metals"
+       },
+       {
+        "zh": "冶炼",
+        "py": "yěliàn",
+        "gl": "smelting"
+       },
+       {
+        "zh": "下降",
+        "py": "xiàjiàng",
+        "gl": "to drop"
+       },
+       {
+        "zh": "25.4"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 272.39,
+      "end": 290.87
+     },
+     {
+      "zh": "此外，企业应收账款和产成品存货增速均快于营收增速，显示部分实体企业仍面临回款慢和库存积压的压力。",
+      "en": "In addition, the growth rates of accounts receivable and finished goods inventories were both faster than revenue growth, showing that some real-economy enterprises still face pressure from slow payment collections and inventory overhang.",
+      "segments": [
+       {
+        "zh": "此外",
+        "py": "cǐwài",
+        "gl": "in addition"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprise"
+       },
+       {
+        "zh": "应收账款",
+        "py": "yìngshōu zhàngkuǎn",
+        "gl": "accounts receivable"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "产成品",
+        "py": "chǎnchéngpǐn",
+        "gl": "finished goods"
+       },
+       {
+        "zh": "存货",
+        "py": "cúnhuò",
+        "gl": "inventory"
+       },
+       {
+        "zh": "增速",
+        "py": "zēngsù",
+        "gl": "growth rate"
+       },
+       {
+        "zh": "均",
+        "py": "jūn",
+        "gl": "both"
+       },
+       {
+        "zh": "快于",
+        "py": "kuàiyú",
+        "gl": "faster than"
+       },
+       {
+        "zh": "营收",
+        "py": "yíngshōu",
+        "gl": "revenue"
+       },
+       {
+        "zh": "增速",
+        "py": "zēngsù",
+        "gl": "growth rate"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "显示",
+        "py": "xiǎnshì",
+        "gl": "to show"
+       },
+       {
+        "zh": "部分",
+        "py": "bùfen",
+        "gl": "some"
+       },
+       {
+        "zh": "实体企业",
+        "py": "shítǐ qǐyè",
+        "gl": "real-economy enterprises"
+       },
+       {
+        "zh": "仍",
+        "py": "réng",
+        "gl": "still"
+       },
+       {
+        "zh": "面临",
+        "py": "miànlín",
+        "gl": "to face"
+       },
+       {
+        "zh": "回款",
+        "py": "huíkuǎn",
+        "gl": "payment collection"
+       },
+       {
+        "zh": "慢",
+        "py": "màn",
+        "gl": "slow"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "库存",
+        "py": "kùcún",
+        "gl": "inventory"
+       },
+       {
+        "zh": "积压",
+        "py": "jīyā",
+        "gl": "overhang"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "压力",
+        "py": "yālì",
+        "gl": "pressure"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 291.59,
+      "end": 303.51
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "市场一周",
+   "paragraphs": [
+    "现在来看本周的金融市场与宏观数据表现。股票市场方面，沪深300指数本周从3991点下跌至3903点，单周下跌2.2%，显示A股主要蓝筹资产在年末出现回调。",
+    "宏观指标方面，2026年11月狭义货币M1同比增长4.2%，广义货币M2同比增长7.1%，两者剪刀差为负2.9个百分点。负剪刀差通常反映资金留在定期存款中较多，企业活期资金周转和短期投资意愿偏弱。12月25日，中国10年期国债收益率为1.55%，维持在低位区间，通常反映市场对长期经济增长预期谨慎并对安全债券需求旺盛。另外，11月人民币新增贷款为713亿元，处于较低水平，显示实体部门的新增借贷需求依然不强。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "现在来看本周的金融市场与宏观数据表现。",
+      "en": "Now let's take a look at this week's performance in financial markets and macroeconomic data.",
+      "segments": [
+       {
+        "zh": "现在",
+        "py": "xiànzài",
+        "gl": "now"
+       },
+       {
+        "zh": "来看",
+        "py": "láikàn",
+        "gl": "let's look at"
+       },
+       {
+        "zh": "本周",
+        "py": "běnzhōu",
+        "gl": "this week"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "金融市场",
+        "py": "jīnróng shìchǎng",
+        "gl": "financial markets"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "宏观数据",
+        "py": "hóngguān shùjù",
+        "gl": "macroeconomic data"
+       },
+       {
+        "zh": "表现",
+        "py": "biǎoxiàn",
+        "gl": "performance"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 304.5,
+      "end": 308.84
+     },
+     {
+      "zh": "股票市场方面，沪深300指数本周从3991点下跌至3903点，单周下跌2.2%，显示A股主要蓝筹资产在年末出现回调。",
+      "en": "In the stock market, the CSI 300 Index dropped this week from 3,991 points to 3,903 points, a single-week decline of 2.2%, indicating a year-end pullback in major A-share blue-chip assets.",
+      "segments": [
+       {
+        "zh": "股票市场",
+        "py": "gǔpiào shìchǎng",
+        "gl": "stock market"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "in terms of"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "沪深300指数",
+        "py": "Hù Shēn sānbǎi zhǐshù",
+        "gl": "CSI 300 Index"
+       },
+       {
+        "zh": "本周",
+        "py": "běnzhōu",
+        "gl": "this week"
+       },
+       {
+        "zh": "从",
+        "py": "cóng",
+        "gl": "from"
+       },
+       {
+        "zh": "3991"
+       },
+       {
+        "zh": "点",
+        "py": "diǎn",
+        "gl": "points"
+       },
+       {
+        "zh": "下跌",
+        "py": "xiàdiē",
+        "gl": "fall"
+       },
+       {
+        "zh": "至",
+        "py": "zhì",
+        "gl": "to"
+       },
+       {
+        "zh": "3903"
+       },
+       {
+        "zh": "点",
+        "py": "diǎn",
+        "gl": "points"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "单周",
+        "py": "dānzhōu",
+        "gl": "single week"
+       },
+       {
+        "zh": "下跌",
+        "py": "xiàdiē",
+        "gl": "fall"
+       },
+       {
+        "zh": "2.2%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "显示",
+        "py": "xiǎnshì",
+        "gl": "show"
+       },
+       {
+        "zh": "A股",
+        "py": "A gǔ",
+        "gl": "A-shares"
+       },
+       {
+        "zh": "主要",
+        "py": "zhǔyào",
+        "gl": "major"
+       },
+       {
+        "zh": "蓝筹资产",
+        "py": "lánchóu zīchǎn",
+        "gl": "blue-chip assets"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "at"
+       },
+       {
+        "zh": "年末",
+        "py": "niánmò",
+        "gl": "year-end"
+       },
+       {
+        "zh": "出现",
+        "py": "chūxiàn",
+        "gl": "experience"
+       },
+       {
+        "zh": "回调",
+        "py": "huítiáo",
+        "gl": "pullback"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 309.58,
+      "end": 325.32
+     }
+    ],
+    [
+     {
+      "zh": "宏观指标方面，2026年11月狭义货币M1同比增长4.2%，广义货币M2同比增长7.1%，两者剪刀差为负2.9个百分点。",
+      "en": "Regarding macroeconomic indicators, in November 2026, narrow money (M1) grew by 4.2% year-on-year, while broad money (M2) grew by 7.1% year-on-year, leaving the scissors gap between the two at negative 2.9 percentage points.",
+      "segments": [
+       {
+        "zh": "宏观指标",
+        "py": "hóngguān zhǐbiāo",
+        "gl": "macroeconomic indicators"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "in terms of"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "2026"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "狭义货币",
+        "py": "xiáyì huòbì",
+        "gl": "narrow money"
+       },
+       {
+        "zh": "M1"
+       },
+       {
+        "zh": "同比",
+        "py": "tóngbǐ",
+        "gl": "year-on-year"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "grow"
+       },
+       {
+        "zh": "4.2%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "广义货币",
+        "py": "guǎngyì huòbì",
+        "gl": "broad money"
+       },
+       {
+        "zh": "M2"
+       },
+       {
+        "zh": "同比",
+        "py": "tóngbǐ",
+        "gl": "year-on-year"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "grow"
+       },
+       {
+        "zh": "7.1%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "两者",
+        "py": "liǎngzhě",
+        "gl": "the two"
+       },
+       {
+        "zh": "剪刀差",
+        "py": "jiǎndāochā",
+        "gl": "scissors gap"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "be"
+       },
+       {
+        "zh": "负",
+        "py": "fù",
+        "gl": "negative"
+       },
+       {
+        "zh": "2.9"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "百分点",
+        "py": "bǎifēndiǎn",
+        "gl": "percentage points"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 325.9,
+      "end": 341.24
+     },
+     {
+      "zh": "负剪刀差通常反映资金留在定期存款中较多，企业活期资金周转和短期投资意愿偏弱。",
+      "en": "A negative scissors gap typically reflects that more funds are held in time deposits, while corporate demand-deposit turnover and willingness to make short-term investments remain weak.",
+      "segments": [
+       {
+        "zh": "负剪刀差",
+        "py": "fù jiǎndāochā",
+        "gl": "negative scissors gap"
+       },
+       {
+        "zh": "通常",
+        "py": "tōngcháng",
+        "gl": "usually"
+       },
+       {
+        "zh": "反映",
+        "py": "fǎnyìng",
+        "gl": "reflect"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "留在",
+        "py": "liú zài",
+        "gl": "stay in"
+       },
+       {
+        "zh": "定期存款",
+        "py": "dìngqī cúnkuǎn",
+        "gl": "time deposits"
+       },
+       {
+        "zh": "中",
+        "py": "zhōng",
+        "gl": "in"
+       },
+       {
+        "zh": "较",
+        "py": "jiào",
+        "gl": "relatively"
+       },
+       {
+        "zh": "多",
+        "py": "duō",
+        "gl": "much"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "corporate"
+       },
+       {
+        "zh": "活期",
+        "py": "huóqī",
+        "gl": "demand / current"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "周转",
+        "py": "zhōuzhuǎn",
+        "gl": "turnover"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "短期",
+        "py": "duǎnqī",
+        "gl": "short-term"
+       },
+       {
+        "zh": "投资",
+        "py": "tóuzī",
+        "gl": "investment"
+       },
+       {
+        "zh": "意愿",
+        "py": "yìyuàn",
+        "gl": "willingness"
+       },
+       {
+        "zh": "偏弱",
+        "py": "piānruò",
+        "gl": "on the weak side"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 342.04,
+      "end": 351.16
+     },
+     {
+      "zh": "12月25日，中国10年期国债收益率为1.55%，维持在低位区间，通常反映市场对长期经济增长预期谨慎并对安全债券需求旺盛。",
+      "en": "On December 25, China's 10-year government bond yield stood at 1.55%, remaining in a low range, which generally reflects cautious market expectations for long-term economic growth and strong demand for safe-haven bonds.",
+      "segments": [
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "25"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "中国",
+        "py": "Zhōngguó",
+        "gl": "China"
+       },
+       {
+        "zh": "10"
+       },
+       {
+        "zh": "年期",
+        "py": "niánqī",
+        "gl": "year-term"
+       },
+       {
+        "zh": "国债收益率",
+        "py": "guózhài shòuyìlǜ",
+        "gl": "treasury bond yield"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "be"
+       },
+       {
+        "zh": "1.55%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "维持",
+        "py": "wéichí",
+        "gl": "maintain"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "at"
+       },
+       {
+        "zh": "低位",
+        "py": "dīwèi",
+        "gl": "low level"
+       },
+       {
+        "zh": "区间",
+        "py": "qūjiān",
+        "gl": "range"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "通常",
+        "py": "tōngcháng",
+        "gl": "usually"
+       },
+       {
+        "zh": "反映",
+        "py": "fǎnyìng",
+        "gl": "reflect"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "对",
+        "py": "duì",
+        "gl": "towards"
+       },
+       {
+        "zh": "长期",
+        "py": "chángqī",
+        "gl": "long-term"
+       },
+       {
+        "zh": "经济增长",
+        "py": "jīngjì zēngzhǎng",
+        "gl": "economic growth"
+       },
+       {
+        "zh": "预期",
+        "py": "yùqī",
+        "gl": "expectations"
+       },
+       {
+        "zh": "谨慎",
+        "py": "jǐnshèn",
+        "gl": "cautious"
+       },
+       {
+        "zh": "并",
+        "py": "bìng",
+        "gl": "and"
+       },
+       {
+        "zh": "对",
+        "py": "duì",
+        "gl": "for"
+       },
+       {
+        "zh": "安全",
+        "py": "ānquán",
+        "gl": "safe"
+       },
+       {
+        "zh": "债券",
+        "py": "zhàiquàn",
+        "gl": "bonds"
+       },
+       {
+        "zh": "需求",
+        "py": "xūqiú",
+        "gl": "demand"
+       },
+       {
+        "zh": "旺盛",
+        "py": "wàngshèng",
+        "gl": "strong"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 351.94,
+      "end": 366.48
+     },
+     {
+      "zh": "另外，11月人民币新增贷款为713亿元，处于较低水平，显示实体部门的新增借贷需求依然不强。",
+      "en": "In addition, new RMB loans in November totaled 71.3 billion yuan, sitting at a relatively low level and indicating that borrowing demand from the real economy remains subdued.",
+      "segments": [
+       {
+        "zh": "另外",
+        "py": "lìngwài",
+        "gl": "in addition"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "人民币",
+        "py": "rénmínbì",
+        "gl": "RMB"
+       },
+       {
+        "zh": "新增",
+        "py": "xīnzēng",
+        "gl": "newly added"
+       },
+       {
+        "zh": "贷款",
+        "py": "dàikuǎn",
+        "gl": "loans"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "be"
+       },
+       {
+        "zh": "713"
+       },
+       {
+        "zh": "亿元",
+        "py": "yìyuán",
+        "gl": "hundred million yuan"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "处于",
+        "py": "chǔyú",
+        "gl": "be in"
+       },
+       {
+        "zh": "较低",
+        "py": "jiàodī",
+        "gl": "relatively low"
+       },
+       {
+        "zh": "水平",
+        "py": "shuǐpíng",
+        "gl": "level"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "显示",
+        "py": "xiǎnshì",
+        "gl": "show"
+       },
+       {
+        "zh": "实体部门",
+        "py": "shítǐ bùmén",
+        "gl": "real sector"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "新增",
+        "py": "xīnzēng",
+        "gl": "new"
+       },
+       {
+        "zh": "借贷",
+        "py": "jièdài",
+        "gl": "borrowing"
+       },
+       {
+        "zh": "需求",
+        "py": "xūqiú",
+        "gl": "demand"
+       },
+       {
+        "zh": "依然",
+        "py": "yīrán",
+        "gl": "still"
+       },
+       {
+        "zh": "不",
+        "py": "bù",
+        "gl": "not"
+       },
+       {
+        "zh": "强",
+        "py": "qiáng",
+        "gl": "strong"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 367.24,
+      "end": 378.46
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "本周词语",
+   "paragraphs": [
+    "下面复习本周出现的5个核心财经术语：",
+    "第一，宏观审慎管理，可以理解为从整体金融系统的角度防范系统性风险，而不只针对单个金融机构。",
+    "第二，类“平准基金”，指的是政府背景机构用于在市场异常波动时入市买入资产以稳定行情的专项资金。",
+    "第三，适度宽松的货币政策，也就是说央行保持市场资金充足，引导融资成本下行以支持经济扩张。",
+    "第四，规模以上工业企业，简单来说就是年主营业务收入达到2000万元及以上的工业生产企业。",
+    "第五，M1与M2剪刀差，意思是狭义货币增速减去广义货币增速的差额，常用来观察资金活化程度和实体经济活力。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "下面复习本周出现的5个核心财经术语：",
+      "en": "Next, let's review the five core financial terms that appeared this week:",
+      "segments": [
+       {
+        "zh": "下面",
+        "py": "xiàmiàn",
+        "gl": "next"
+       },
+       {
+        "zh": "复习",
+        "py": "fùxí",
+        "gl": "to review"
+       },
+       {
+        "zh": "本周",
+        "py": "běnzhōu",
+        "gl": "this week"
+       },
+       {
+        "zh": "出现",
+        "py": "chūxiàn",
+        "gl": "to appear"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "that"
+       },
+       {
+        "zh": "5"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "measure word"
+       },
+       {
+        "zh": "核心",
+        "py": "héxīn",
+        "gl": "core"
+       },
+       {
+        "zh": "财经",
+        "py": "cáijīng",
+        "gl": "financial and economic"
+       },
+       {
+        "zh": "术语",
+        "py": "shùyǔ",
+        "gl": "terms"
+       },
+       {
+        "zh": "："
+       }
+      ],
+      "start": 379.46,
+      "end": 383.98
+     }
+    ],
+    [
+     {
+      "zh": "第一，宏观审慎管理，可以理解为从整体金融系统的角度防范系统性风险，而不只针对单个金融机构。",
+      "en": "First, macroprudential management can be understood as preventing systemic risks from the perspective of the financial system as a whole, rather than targeting only individual financial institutions.",
+      "segments": [
+       {
+        "zh": "第一",
+        "py": "dìyī",
+        "gl": "first"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "宏观审慎管理",
+        "py": "hóngguān shěnshèn guǎnlǐ",
+        "gl": "macroprudential management"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "可以",
+        "py": "kěyǐ",
+        "gl": "can"
+       },
+       {
+        "zh": "理解",
+        "py": "lǐjiě",
+        "gl": "understand"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "as"
+       },
+       {
+        "zh": "从",
+        "py": "cóng",
+        "gl": "from"
+       },
+       {
+        "zh": "整体",
+        "py": "zhěngtǐ",
+        "gl": "overall"
+       },
+       {
+        "zh": "金融系统",
+        "py": "jīnróng xìtǒng",
+        "gl": "financial system"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "角度",
+        "py": "jiǎodù",
+        "gl": "angle/perspective"
+       },
+       {
+        "zh": "防范",
+        "py": "fángfàn",
+        "gl": "to guard against"
+       },
+       {
+        "zh": "系统性风险",
+        "py": "xìtǒngxìng fēngxiǎn",
+        "gl": "systemic risk"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "而",
+        "py": "ér",
+        "gl": "and"
+       },
+       {
+        "zh": "不",
+        "py": "bù",
+        "gl": "not"
+       },
+       {
+        "zh": "只",
+        "py": "zhǐ",
+        "gl": "only"
+       },
+       {
+        "zh": "针对",
+        "py": "zhēnduì",
+        "gl": "target"
+       },
+       {
+        "zh": "单个",
+        "py": "dāngè",
+        "gl": "individual"
+       },
+       {
+        "zh": "金融机构",
+        "py": "jīnróng jīgòu",
+        "gl": "financial institution"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 384.58,
+      "end": 395.38
+     }
+    ],
+    [
+     {
+      "zh": "第二，类“平准基金”，指的是政府背景机构用于在市场异常波动时入市买入资产以稳定行情的专项资金。",
+      "en": "Second, quasi-\"stabilization funds\" refer to dedicated funds used by government-backed institutions to enter the market and purchase assets to stabilize prices during abnormal market volatility.",
+      "segments": [
+       {
+        "zh": "第二",
+        "py": "dì'èr",
+        "gl": "second"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "类",
+        "py": "lèi",
+        "gl": "quasi-"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "平准基金",
+        "py": "píngzhǔn jījīn",
+        "gl": "stabilization fund"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "指",
+        "py": "zhǐ",
+        "gl": "to refer"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[nominalizer]"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "政府",
+        "py": "zhèngfǔ",
+        "gl": "government"
+       },
+       {
+        "zh": "背景",
+        "py": "bèijǐng",
+        "gl": "backed/background"
+       },
+       {
+        "zh": "机构",
+        "py": "jīgòu",
+        "gl": "institution"
+       },
+       {
+        "zh": "用于",
+        "py": "yòngyú",
+        "gl": "used for"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "at"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "异常",
+        "py": "yìcháng",
+        "gl": "abnormal"
+       },
+       {
+        "zh": "波动",
+        "py": "bōdòng",
+        "gl": "volatility"
+       },
+       {
+        "zh": "时",
+        "py": "shí",
+        "gl": "when"
+       },
+       {
+        "zh": "入市",
+        "py": "rùshì",
+        "gl": "to enter the market"
+       },
+       {
+        "zh": "买入",
+        "py": "mǎirù",
+        "gl": "to buy"
+       },
+       {
+        "zh": "资产",
+        "py": "zīchǎn",
+        "gl": "assets"
+       },
+       {
+        "zh": "以",
+        "py": "yǐ",
+        "gl": "in order to"
+       },
+       {
+        "zh": "稳定",
+        "py": "wěndìng",
+        "gl": "to stabilize"
+       },
+       {
+        "zh": "行情",
+        "py": "hángqíng",
+        "gl": "market prices"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "专项资金",
+        "py": "zhuānxiàng zījīn",
+        "gl": "dedicated funds"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 395.98,
+      "end": 407.08
+     }
+    ],
+    [
+     {
+      "zh": "第三，适度宽松的货币政策，也就是说央行保持市场资金充足，引导融资成本下行以支持经济扩张。",
+      "en": "Third, a moderately loose monetary policy means that the central bank keeps market liquidity ample and guides financing costs downward to support economic expansion.",
+      "segments": [
+       {
+        "zh": "第三",
+        "py": "dìsān",
+        "gl": "third"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "适度",
+        "py": "shìdù",
+        "gl": "moderately"
+       },
+       {
+        "zh": "宽松",
+        "py": "kuānsōng",
+        "gl": "loose/accommodative"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[attributive]"
+       },
+       {
+        "zh": "货币政策",
+        "py": "huòbì zhèngcè",
+        "gl": "monetary policy"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "也就是说",
+        "py": "yějiùshìshuō",
+        "gl": "that is to say"
+       },
+       {
+        "zh": "央行",
+        "py": "yāngháng",
+        "gl": "central bank"
+       },
+       {
+        "zh": "保持",
+        "py": "bǎochí",
+        "gl": "to maintain"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds/liquidity"
+       },
+       {
+        "zh": "充足",
+        "py": "chōngzú",
+        "gl": "ample"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "引导",
+        "py": "yǐndǎo",
+        "gl": "to guide"
+       },
+       {
+        "zh": "融资成本",
+        "py": "róngzī chéngběn",
+        "gl": "financing costs"
+       },
+       {
+        "zh": "下行",
+        "py": "xiàxíng",
+        "gl": "to move downward"
+       },
+       {
+        "zh": "以",
+        "py": "yǐ",
+        "gl": "so as to"
+       },
+       {
+        "zh": "支持",
+        "py": "zhīchí",
+        "gl": "to support"
+       },
+       {
+        "zh": "经济扩张",
+        "py": "jīngjì kuòzhāng",
+        "gl": "economic expansion"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 407.66,
+      "end": 418.86
+     }
+    ],
+    [
+     {
+      "zh": "第四，规模以上工业企业，简单来说就是年主营业务收入达到2000万元及以上的工业生产企业。",
+      "en": "Fourth, industrial enterprises above designated size simply refer to industrial production enterprises with an annual revenue from main business operations of 20 million yuan or more.",
+      "segments": [
+       {
+        "zh": "第四",
+        "py": "dìsì",
+        "gl": "fourth"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "规模以上工业企业",
+        "py": "guīmó yǐshàng gōngyè qǐyè",
+        "gl": "industrial enterprises above designated size"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "简单来说",
+        "py": "jiǎndān lái shuō",
+        "gl": "simply put"
+       },
+       {
+        "zh": "就是",
+        "py": "jiùshì",
+        "gl": "namely/is"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "annual"
+       },
+       {
+        "zh": "主营业务收入",
+        "py": "zhǔyíng yèwù shōurù",
+        "gl": "main business revenue"
+       },
+       {
+        "zh": "达到",
+        "py": "dádào",
+        "gl": "to reach"
+       },
+       {
+        "zh": "2000"
+       },
+       {
+        "zh": "万元",
+        "py": "wànyuán",
+        "gl": "ten thousand yuan"
+       },
+       {
+        "zh": "及",
+        "py": "jí",
+        "gl": "and"
+       },
+       {
+        "zh": "以上",
+        "py": "yǐshàng",
+        "gl": "above"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "工业",
+        "py": "gōngyè",
+        "gl": "industrial"
+       },
+       {
+        "zh": "生产",
+        "py": "shēngchǎn",
+        "gl": "production"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprise"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 419.45,
+      "end": 429.89
+     }
+    ],
+    [
+     {
+      "zh": "第五，M1与M2剪刀差，意思是狭义货币增速减去广义货币增速的差额，常用来观察资金活化程度和实体经济活力。",
+      "en": "Fifth, the M1-M2 scissors gap refers to the difference between the growth rate of narrow money (M1) and broad money (M2), which is often used to observe the degree of capital activation and the vitality of the real economy.",
+      "segments": [
+       {
+        "zh": "第五",
+        "py": "dìwǔ",
+        "gl": "fifth"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "M1"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "M2"
+       },
+       {
+        "zh": "剪刀差",
+        "py": "jiǎndāochā",
+        "gl": "scissors gap"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "意思",
+        "py": "yìsi",
+        "gl": "meaning"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "狭义货币",
+        "py": "xiáyì huòbì",
+        "gl": "narrow money (M1)"
+       },
+       {
+        "zh": "增速",
+        "py": "zēngsù",
+        "gl": "growth rate"
+       },
+       {
+        "zh": "减去",
+        "py": "jiǎnqù",
+        "gl": "minus"
+       },
+       {
+        "zh": "广义货币",
+        "py": "guǎngyì huòbì",
+        "gl": "broad money (M2)"
+       },
+       {
+        "zh": "增速",
+        "py": "zēngsù",
+        "gl": "growth rate"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "差额",
+        "py": "chā'é",
+        "gl": "gap/difference"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "常用",
+        "py": "chángyòng",
+        "gl": "often"
+       },
+       {
+        "zh": "来",
+        "py": "lái",
+        "gl": "to"
+       },
+       {
+        "zh": "观察",
+        "py": "guānchá",
+        "gl": "observe"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds/capital"
+       },
+       {
+        "zh": "活化",
+        "py": "huóhuà",
+        "gl": "activation"
+       },
+       {
+        "zh": "程度",
+        "py": "chéngdù",
+        "gl": "degree"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "实体经济",
+        "py": "shítǐ jīngjì",
+        "gl": "real economy"
+       },
+       {
+        "zh": "活力",
+        "py": "huólì",
+        "gl": "vitality"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 430.49,
+      "end": 443.55
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "结尾",
+   "paragraphs": [
+    "本期节目的完整文稿和中英文词汇表，已经发布在政策观察周报网站上。",
+    "本节目旨在提供客观的政策梳理与中文学习素材，不构成任何投资建议。感谢您的收听，我们下周再见。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "本期节目的完整文稿和中英文词汇表，已经发布在政策观察周报网站上。",
+      "en": "The full transcript and Chinese-English glossary for this episode have already been published on the Policy Watch Weekly website.",
+      "segments": [
+       {
+        "zh": "本期",
+        "py": "běnqī",
+        "gl": "this issue/episode"
+       },
+       {
+        "zh": "节目",
+        "py": "jiémù",
+        "gl": "program/show"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "完整",
+        "py": "wánzhěng",
+        "gl": "complete/full"
+       },
+       {
+        "zh": "文稿",
+        "py": "wéngǎo",
+        "gl": "transcript/manuscript"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "中英文",
+        "py": "zhōngyīngwén",
+        "gl": "Chinese-English"
+       },
+       {
+        "zh": "词汇表",
+        "py": "cíhuìbiǎo",
+        "gl": "glossary/vocabulary list"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "已经",
+        "py": "yǐjīng",
+        "gl": "already"
+       },
+       {
+        "zh": "发布",
+        "py": "fābù",
+        "gl": "to publish/post"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "on/at"
+       },
+       {
+        "zh": "政策观察周报",
+        "py": "Zhèngcè Guānchá Zhōubào",
+        "gl": "Policy Watch Weekly (publication)"
+       },
+       {
+        "zh": "网站",
+        "py": "wǎngzhàn",
+        "gl": "website"
+       },
+       {
+        "zh": "上",
+        "py": "shang",
+        "gl": "on"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 444.54,
+      "end": 452.28
+     }
+    ],
+    [
+     {
+      "zh": "本节目旨在提供客观的政策梳理与中文学习素材，不构成任何投资建议。",
+      "en": "This program aims to provide objective policy analysis and Chinese learning materials, and does not constitute any investment advice.",
+      "segments": [
+       {
+        "zh": "本",
+        "py": "běn",
+        "gl": "this"
+       },
+       {
+        "zh": "节目",
+        "py": "jiémù",
+        "gl": "program"
+       },
+       {
+        "zh": "旨在",
+        "py": "zhǐzài",
+        "gl": "aim to"
+       },
+       {
+        "zh": "提供",
+        "py": "tígōng",
+        "gl": "to provide"
+       },
+       {
+        "zh": "客观",
+        "py": "kèguān",
+        "gl": "objective"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "梳理",
+        "py": "shūlǐ",
+        "gl": "analysis/overview"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "中文",
+        "py": "zhōngwén",
+        "gl": "Chinese"
+       },
+       {
+        "zh": "学习",
+        "py": "xuéxí",
+        "gl": "learning/study"
+       },
+       {
+        "zh": "素材",
+        "py": "sùcái",
+        "gl": "materials"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "不",
+        "py": "bù",
+        "gl": "not"
+       },
+       {
+        "zh": "构成",
+        "py": "gòuchéng",
+        "gl": "to constitute"
+       },
+       {
+        "zh": "任何",
+        "py": "rènhé",
+        "gl": "any"
+       },
+       {
+        "zh": "投资",
+        "py": "tóuzī",
+        "gl": "investment"
+       },
+       {
+        "zh": "建议",
+        "py": "jiànyì",
+        "gl": "advice"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 452.87,
+      "end": 460.19
+     },
+     {
+      "zh": "感谢您的收听，我们下周再见。",
+      "en": "Thank you for listening, see you next week.",
+      "segments": [
+       {
+        "zh": "感谢",
+        "py": "gǎnxiè",
+        "gl": "to thank"
+       },
+       {
+        "zh": "您",
+        "py": "nín",
+        "gl": "you (polite)"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "收听",
+        "py": "shōutīng",
+        "gl": "listening"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "我们",
+        "py": "wǒmen",
+        "gl": "we"
+       },
+       {
+        "zh": "下周",
+        "py": "xiàzhōu",
+        "gl": "next week"
+       },
+       {
+        "zh": "再见",
+        "py": "zàijiàn",
+        "gl": "goodbye/see you again"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 460.91,
+      "end": 464.25
+     }
+    ]
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "zh": "宏观审慎管理",
+   "pinyin": "hóng guān shěn shèn guǎn lǐ",
+   "en": "macroprudential management",
+   "explain_zh": "从整体金融系统的角度防范系统性风险，而不只针对单个银行"
+  },
+  {
+   "zh": "类“平准基金”",
+   "pinyin": "lèi píng zhǔn jī jīn",
+   "en": "quasi-stabilisation fund",
+   "explain_zh": "政府或官方机构设立的专门资金，用来在股市出现异常波动时买入资产以稳定市场"
+  },
+  {
+   "zh": "适度宽松的货币政策",
+   "pinyin": "shì dù kuān sōng de huò bì zhèng cè",
+   "en": "moderately loose monetary policy",
+   "explain_zh": "央行会保持市场资金充足，降低实体经济的融资成本"
+  },
+  {
+   "zh": "规模以上工业企业",
+   "pinyin": "guī mó yǐ shàng gōng yè qǐ yè",
+   "en": "industrial enterprises above designated size",
+   "explain_zh": "年主营业务收入达到2000万元及以上的工业企业"
+  },
+  {
+   "zh": "M1与M2剪刀差",
+   "pinyin": "M1 yǔ M2 jiǎn dāo chà",
+   "en": "M1-M2 scissors gap",
+   "explain_zh": "狭义货币增速减去广义货币增速的差额，常用来观察资金活化程度和实体经济活力"
+  }
+ ],
+ "id": "2026-12-27",
+ "start": "2026-12-21",
+ "end": "2026-12-27",
+ "by": "gemini-api",
+ "chars": 1828,
+ "items": [
+  "4ef486b12e3f",
+  "9c2e5fc6fc78",
+  "a0f1cf0575d6",
+  "af2865722a9b",
+  "b2c440a7a85d",
+  "9db169ced051",
+  "45dd04274163"
+ ],
+ "made": "2026-12-28T10:52",
+ "audio": "podcast/2026-12-27.mp3",
+ "seconds": 464,
+ "bytes": 3714629,
+ "voice": "晓晓 Xiaoxiao"
+}

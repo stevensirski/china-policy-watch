@@ -1,0 +1,4795 @@
+{
+ "title": "现代化产业体系布局与11月宏观数据分化",
+ "sections": [
+  {
+   "heading": "开场",
+   "paragraphs": [
+    "各位听众朋友，大家好。欢迎收听政策观察周报。",
+    "今天是2026年12月20日，我们回顾12月14日到20日中国经济政策和市场动态。",
+    "本周的核心看点，是中国发布了11月份经济数据，同时官方明确了未来产业布局与安全生产的新规则。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "各位听众朋友，大家好。",
+      "en": "Hello, dear listeners, welcome everyone.",
+      "segments": [
+       {
+        "zh": "各位",
+        "py": "gèwèi",
+        "gl": "everyone"
+       },
+       {
+        "zh": "听众",
+        "py": "tīngzhòng",
+        "gl": "listeners"
+       },
+       {
+        "zh": "朋友",
+        "py": "péngyou",
+        "gl": "friends"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "大家",
+        "py": "dàjiā",
+        "gl": "everyone"
+       },
+       {
+        "zh": "好",
+        "py": "hǎo",
+        "gl": "good / well"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 0.0,
+      "end": 2.44
+     },
+     {
+      "zh": "欢迎收听政策观察周报。",
+      "en": "Welcome to Policy Watch Weekly.",
+      "segments": [
+       {
+        "zh": "欢迎",
+        "py": "huānyíng",
+        "gl": "welcome"
+       },
+       {
+        "zh": "收听",
+        "py": "shōutīng",
+        "gl": "listen to"
+       },
+       {
+        "zh": "政策观察周报",
+        "py": "zhèngcè guānchá zhōubào",
+        "gl": "Policy Watch Weekly (podcast)"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 3.2,
+      "end": 6.1
+     }
+    ],
+    [
+     {
+      "zh": "今天是2026年12月20日，我们回顾12月14日到20日中国经济政策和市场动态。",
+      "en": "Today is December 20, 2026, and we are reviewing China's economic policies and market dynamics from December 14 to 20.",
+      "segments": [
+       {
+        "zh": "今天",
+        "py": "jīntiān",
+        "gl": "today"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "2026"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "20"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "我们",
+        "py": "wǒmen",
+        "gl": "we"
+       },
+       {
+        "zh": "回顾",
+        "py": "huígù",
+        "gl": "review"
+       },
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "14"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "到",
+        "py": "dào",
+        "gl": "to"
+       },
+       {
+        "zh": "20"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "中国",
+        "py": "Zhōngguó",
+        "gl": "China"
+       },
+       {
+        "zh": "经济政策",
+        "py": "jīngjì zhèngcè",
+        "gl": "economic policy"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "市场动态",
+        "py": "shìchǎng dòngtài",
+        "gl": "market trends"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 6.7,
+      "end": 16.3
+     }
+    ],
+    [
+     {
+      "zh": "本周的核心看点，是中国发布了11月份经济数据，同时官方明确了未来产业布局与安全生产的新规则。",
+      "en": "The key highlights this week are China's release of economic data for November, while officials also set out new rules for future industry layouts and work safety.",
+      "segments": [
+       {
+        "zh": "本周",
+        "py": "běnzhōu",
+        "gl": "this week"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "核心",
+        "py": "héxīn",
+        "gl": "core / key"
+       },
+       {
+        "zh": "看点",
+        "py": "kàndiǎn",
+        "gl": "highlight"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "中国",
+        "py": "Zhōngguó",
+        "gl": "China"
+       },
+       {
+        "zh": "发布",
+        "py": "fābù",
+        "gl": "release"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "(aspect particle)"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月份",
+        "py": "yuèfèn",
+        "gl": "month"
+       },
+       {
+        "zh": "经济数据",
+        "py": "jīngjì shùjù",
+        "gl": "economic data"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "同时",
+        "py": "tóngshí",
+        "gl": "meanwhile"
+       },
+       {
+        "zh": "官方",
+        "py": "guānfāng",
+        "gl": "officials / authorities"
+       },
+       {
+        "zh": "明确",
+        "py": "míngquè",
+        "gl": "make clear / specify"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "(aspect particle)"
+       },
+       {
+        "zh": "未来产业",
+        "py": "wèilái chǎnyè",
+        "gl": "future industries"
+       },
+       {
+        "zh": "布局",
+        "py": "bùjú",
+        "gl": "layout / planning"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "安全生产",
+        "py": "ānquán shēngchǎn",
+        "gl": "workplace safety"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "新",
+        "py": "xīn",
+        "gl": "new"
+       },
+       {
+        "zh": "规则",
+        "py": "guīzé",
+        "gl": "rules"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 16.9,
+      "end": 28.04
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "本周要闻",
+   "paragraphs": [
+    "12月15日，《求是》杂志发表文章，讨论建设现代化产业体系。所谓现代化产业体系，也就是说以实体经济为核心、依靠科技创新和绿色发展的完整工业网络。文章提出，建设现代化产业体系是“十五五”首要战略任务，要把先进制造业作为骨干，重点发展人工智能、新材料和新能源等产业。同时，文章警告要防止产业“脱实向虚”。“脱实向虚”的意思是，资金和资源离开实际制造业，过度流向金融或房地产等虚拟领域。文章还要求企业不能盲目追求规模，也不能直接放弃传统产业。这项政策直接影响人工智能、高端装备及半导体等A股板块。",
+    "同一天，国家统计局公布了11月份宏观经济数据，各部门表现分化。工业生产方面，规模以上工业增加值同比增长4.6%，其中高技术制造业增长18.3%，工业机器人与锂电池产量保持两位数增长。但国内消费和投资依然疲软，11月份社会消费品零售总额仅增长0.5%。投资方面，前11个月全国固定资产投资同比下降8.9%。固定资产投资，简单来说就是企业和政府花在厂房、机器、道路等长期资产上的资金。其中，房地产投资下降22.1%，民间投资下降12.1%。数据反映出高技术制造扩张与房地产、消费承压并存。",
+    "同在12月15日，国务院公布《生产安全事故隐患排查治理条例》，将于2027年1月1日实施，强调安全管理转向事前预防。条例规定，矿山、冶炼、建筑施工、交通运输和危险化学品等高危行业企业，必须每月至少排查一次重大隐患，主要负责人每季度亲自带队检查。对存在严重问题的企业，监管部门将采取“挂牌督办”。“挂牌督办”指的是，上级政府把重大安全隐患公开列出名单，向社会通报并限期整改。在180天内被查处3次重大隐患的企业可能被提请关闭。煤炭、钢铁、化工等重工业企业的安全合规支出将有所增加。",
+    "12月17日至18日，中央农村工作会议在北京举行，部署2027年“三农”工作。“三农”，可以理解为农业、农村和农民这三个领域的总称。会议强调，农业是经济底座，必须保障粮食安全；尽管粮食产量连续3年保持在1.4万亿斤以上，但极端天气风险上升。官方要求推进种业振兴，研发适用农机，严格守住18亿亩耕地红线，并健全联农带农机制，保持农民工就业与增收。这项政策对种业、化肥、农药、农机及农业基础设施板块带来直接影响。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "12月15日，《求是》杂志发表文章，讨论建设现代化产业体系。",
+      "en": "On December 15, the Qiushi journal published an article discussing the construction of a modern industrial system.",
+      "segments": [
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "15"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "《"
+       },
+       {
+        "zh": "求是",
+        "py": "Qiúshì",
+        "gl": "Qiushi (CPC journal)"
+       },
+       {
+        "zh": "》"
+       },
+       {
+        "zh": "杂志",
+        "py": "zázhì",
+        "gl": "journal"
+       },
+       {
+        "zh": "发表",
+        "py": "fābiǎo",
+        "gl": "to publish"
+       },
+       {
+        "zh": "文章",
+        "py": "wénzhāng",
+        "gl": "article"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "讨论",
+        "py": "tǎolùn",
+        "gl": "to discuss"
+       },
+       {
+        "zh": "建设",
+        "py": "jiànshè",
+        "gl": "to build"
+       },
+       {
+        "zh": "现代化产业体系",
+        "py": "xiàndàihuà chǎnyè tǐxì",
+        "gl": "modern industrial system"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 29.03,
+      "end": 35.45
+     },
+     {
+      "zh": "所谓现代化产业体系，也就是说以实体经济为核心、依靠科技创新和绿色发展的完整工业网络。",
+      "en": "The so-called modern industrial system refers to a complete industrial network centered on the real economy and relying on technological innovation and green development.",
+      "segments": [
+       {
+        "zh": "所谓",
+        "py": "suǒwèi",
+        "gl": "so-called"
+       },
+       {
+        "zh": "现代化产业体系",
+        "py": "xiàndàihuà chǎnyè tǐxì",
+        "gl": "modern industrial system"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "也就是说",
+        "py": "yějiùshìshuō",
+        "gl": "that is to say"
+       },
+       {
+        "zh": "以",
+        "py": "yǐ",
+        "gl": "taking... as"
+       },
+       {
+        "zh": "实体经济",
+        "py": "shítǐ jīngjì",
+        "gl": "real economy"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "as"
+       },
+       {
+        "zh": "核心",
+        "py": "héxīn",
+        "gl": "core"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "依靠",
+        "py": "yīkào",
+        "gl": "to rely on"
+       },
+       {
+        "zh": "科技",
+        "py": "kējì",
+        "gl": "science and technology"
+       },
+       {
+        "zh": "创新",
+        "py": "chuàngxīn",
+        "gl": "innovation"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "绿色",
+        "py": "lǜsè",
+        "gl": "green"
+       },
+       {
+        "zh": "发展",
+        "py": "fāzhǎn",
+        "gl": "development"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "完整",
+        "py": "wánzhěng",
+        "gl": "complete"
+       },
+       {
+        "zh": "工业",
+        "py": "gōngyè",
+        "gl": "industrial"
+       },
+       {
+        "zh": "网络",
+        "py": "wǎngluò",
+        "gl": "network"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 36.21,
+      "end": 45.75
+     },
+     {
+      "zh": "文章提出，建设现代化产业体系是“十五五”首要战略任务，要把先进制造业作为骨干，重点发展人工智能、新材料和新能源等产业。",
+      "en": "The article stated that building a modern industrial system is the primary strategic task of the 15th Five-Year Plan, with advanced manufacturing as the backbone and key development focused on industries such as artificial intelligence, new materials, and new energy.",
+      "segments": [
+       {
+        "zh": "文章",
+        "py": "wénzhāng",
+        "gl": "article"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "to point out"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "建设",
+        "py": "jiànshè",
+        "gl": "building"
+       },
+       {
+        "zh": "现代化产业体系",
+        "py": "xiàndàihuà chǎnyè tǐxì",
+        "gl": "modern industrial system"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "十五五",
+        "py": "shíwǔwǔ",
+        "gl": "15th Five-Year Plan"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "首要",
+        "py": "shǒuyào",
+        "gl": "primary"
+       },
+       {
+        "zh": "战略",
+        "py": "zhànlüè",
+        "gl": "strategic"
+       },
+       {
+        "zh": "任务",
+        "py": "rènwu",
+        "gl": "task"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "要",
+        "py": "yào",
+        "gl": "must"
+       },
+       {
+        "zh": "把",
+        "py": "bǎ",
+        "gl": "(marker)"
+       },
+       {
+        "zh": "先进制造业",
+        "py": "xiānjìn zhìzàoyè",
+        "gl": "advanced manufacturing"
+       },
+       {
+        "zh": "作为",
+        "py": "zuòwéi",
+        "gl": "take as"
+       },
+       {
+        "zh": "骨干",
+        "py": "gǔgàn",
+        "gl": "backbone"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "重点",
+        "py": "zhòngdiǎn",
+        "gl": "key point"
+       },
+       {
+        "zh": "发展",
+        "py": "fāzhǎn",
+        "gl": "to develop"
+       },
+       {
+        "zh": "人工智能",
+        "py": "réngōng zhìnéng",
+        "gl": "artificial intelligence"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "新材料",
+        "py": "xīncáiliào",
+        "gl": "new materials"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "新能源",
+        "py": "xīnjiéngyuán",
+        "gl": "new energy"
+       },
+       {
+        "zh": "等",
+        "py": "děng",
+        "gl": "and so forth"
+       },
+       {
+        "zh": "产业",
+        "py": "chǎnyè",
+        "gl": "industries"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 46.51,
+      "end": 59.63
+     },
+     {
+      "zh": "同时，文章警告要防止产业“脱实向虚”。",
+      "en": "At the same time, the article warned against industries \"diverting from the real to the virtual economy.\"",
+      "segments": [
+       {
+        "zh": "同时",
+        "py": "tóngshí",
+        "gl": "at the same time"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "文章",
+        "py": "wénzhāng",
+        "gl": "article"
+       },
+       {
+        "zh": "警告",
+        "py": "jǐnggào",
+        "gl": "to warn"
+       },
+       {
+        "zh": "要",
+        "py": "yào",
+        "gl": "need to"
+       },
+       {
+        "zh": "防止",
+        "py": "fángzhǐ",
+        "gl": "to prevent"
+       },
+       {
+        "zh": "产业",
+        "py": "chǎnyè",
+        "gl": "industry"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "脱实向虚",
+        "py": "tuōshíxiàngxū",
+        "gl": "shift away from the real economy"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 60.37,
+      "end": 64.27
+     },
+     {
+      "zh": "“脱实向虚”的意思是，资金和资源离开实际制造业，过度流向金融或房地产等虚拟领域。",
+      "en": "\"Diverting from the real to the virtual\" means that capital and resources move away from physical manufacturing and flow excessively into virtual sectors such as finance or real estate.",
+      "segments": [
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "脱实向虚",
+        "py": "tuōshíxiàngxū",
+        "gl": "shift away from the real economy"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "意思",
+        "py": "yìsi",
+        "gl": "meaning"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "capital"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "资源",
+        "py": "zīyuán",
+        "gl": "resources"
+       },
+       {
+        "zh": "离开",
+        "py": "líkāi",
+        "gl": "to leave"
+       },
+       {
+        "zh": "实际",
+        "py": "shíjì",
+        "gl": "actual"
+       },
+       {
+        "zh": "制造业",
+        "py": "zhìzàoyè",
+        "gl": "manufacturing"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "过度",
+        "py": "guòdù",
+        "gl": "excessively"
+       },
+       {
+        "zh": "流向",
+        "py": "liúxiàng",
+        "gl": "to flow toward"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "finance"
+       },
+       {
+        "zh": "或",
+        "py": "huò",
+        "gl": "or"
+       },
+       {
+        "zh": "房地产",
+        "py": "fángdìchǎn",
+        "gl": "real estate"
+       },
+       {
+        "zh": "等",
+        "py": "děng",
+        "gl": "and other"
+       },
+       {
+        "zh": "虚拟",
+        "py": "xūnǐ",
+        "gl": "virtual"
+       },
+       {
+        "zh": "领域",
+        "py": "lǐngyù",
+        "gl": "domains"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 65.01,
+      "end": 73.61
+     },
+     {
+      "zh": "文章还要求企业不能盲目追求规模，也不能直接放弃传统产业。",
+      "en": "The article also demanded that enterprises must not blindly pursue scale, nor should they outright abandon traditional industries.",
+      "segments": [
+       {
+        "zh": "文章",
+        "py": "wénzhāng",
+        "gl": "article"
+       },
+       {
+        "zh": "还",
+        "py": "hái",
+        "gl": "also"
+       },
+       {
+        "zh": "要求",
+        "py": "yāoqiú",
+        "gl": "to require"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "不能",
+        "py": "bùnéng",
+        "gl": "cannot"
+       },
+       {
+        "zh": "盲目",
+        "py": "mángmù",
+        "gl": "blindly"
+       },
+       {
+        "zh": "追求",
+        "py": "zhuīqiú",
+        "gl": "to pursue"
+       },
+       {
+        "zh": "规模",
+        "py": "guīmó",
+        "gl": "scale"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "也",
+        "py": "yě",
+        "gl": "also"
+       },
+       {
+        "zh": "不能",
+        "py": "bùnéng",
+        "gl": "cannot"
+       },
+       {
+        "zh": "直接",
+        "py": "zhíjiē",
+        "gl": "directly"
+       },
+       {
+        "zh": "放弃",
+        "py": "fàngqì",
+        "gl": "to abandon"
+       },
+       {
+        "zh": "传统产业",
+        "py": "chuántǒng chǎnyè",
+        "gl": "traditional industries"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 74.35,
+      "end": 80.39
+     },
+     {
+      "zh": "这项政策直接影响人工智能、高端装备及半导体等A股板块。",
+      "en": "This policy directly impacts A-share sectors such as artificial intelligence, high-end equipment, and semiconductors.",
+      "segments": [
+       {
+        "zh": "这项",
+        "py": "zhèxiàng",
+        "gl": "this"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "直接",
+        "py": "zhíjiē",
+        "gl": "directly"
+       },
+       {
+        "zh": "影响",
+        "py": "yǐngxiǎng",
+        "gl": "to affect"
+       },
+       {
+        "zh": "人工智能",
+        "py": "réngōng zhìnéng",
+        "gl": "artificial intelligence"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "高端装备",
+        "py": "gāoduān zhuāngbèi",
+        "gl": "high-end equipment"
+       },
+       {
+        "zh": "及",
+        "py": "jí",
+        "gl": "and"
+       },
+       {
+        "zh": "半导体",
+        "py": "bàndǎotǐ",
+        "gl": "semiconductors"
+       },
+       {
+        "zh": "等",
+        "py": "děng",
+        "gl": "such"
+       },
+       {
+        "zh": "A股",
+        "py": "A gǔ",
+        "gl": "A-shares"
+       },
+       {
+        "zh": "板块",
+        "py": "bǎnkuài",
+        "gl": "sectors"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 81.15,
+      "end": 87.83
+     }
+    ],
+    [
+     {
+      "zh": "同一天，国家统计局公布了11月份宏观经济数据，各部门表现分化。",
+      "en": "On the same day, the National Bureau of Statistics released macroeconomic data for November, showing diverging performance across sectors.",
+      "segments": [
+       {
+        "zh": "同一天",
+        "py": "tóngyītiān",
+        "gl": "on the same day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "国家统计局",
+        "py": "Guójiā Tǒngjìjú",
+        "gl": "National Bureau of Statistics"
+       },
+       {
+        "zh": "公布",
+        "py": "gōngbù",
+        "gl": "to release"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "(completed)"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月份",
+        "py": "yuèfèn",
+        "gl": "month"
+       },
+       {
+        "zh": "宏观经济",
+        "py": "hóngguān jīngjì",
+        "gl": "macroeconomic"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "各",
+        "py": "gè",
+        "gl": "various"
+       },
+       {
+        "zh": "部门",
+        "py": "bùmén",
+        "gl": "sectors"
+       },
+       {
+        "zh": "表现",
+        "py": "biǎoxiàn",
+        "gl": "performance"
+       },
+       {
+        "zh": "分化",
+        "py": "fēnhuà",
+        "gl": "divergence"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 88.43,
+      "end": 95.45
+     },
+     {
+      "zh": "工业生产方面，规模以上工业增加值同比增长4.6%，其中高技术制造业增长18.3%，工业机器人与锂电池产量保持两位数增长。",
+      "en": "In terms of industrial production, value-added output of industrial enterprises above designated size grew by 4.6% year-on-year, with high-tech manufacturing surging 18.3%, and output of industrial robots and lithium batteries maintaining double-digit growth.",
+      "segments": [
+       {
+        "zh": "工业",
+        "py": "gōngyè",
+        "gl": "industrial"
+       },
+       {
+        "zh": "生产",
+        "py": "shēngchǎn",
+        "gl": "production"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "in terms of"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "规模以上工业增加值",
+        "py": "guīmó yǐshàng gōngyè zēngjiāzhí",
+        "gl": "value-added industrial output above designated size"
+       },
+       {
+        "zh": "同比",
+        "py": "tóngbǐ",
+        "gl": "year-on-year"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "to increase"
+       },
+       {
+        "zh": "4.6%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "其中",
+        "py": "qízhōng",
+        "gl": "among which"
+       },
+       {
+        "zh": "高技术制造业",
+        "py": "gāojìshù zhìzàoyè",
+        "gl": "high-tech manufacturing"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "to increase"
+       },
+       {
+        "zh": "18.3%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "工业",
+        "py": "gōngyè",
+        "gl": "industrial"
+       },
+       {
+        "zh": "机器人",
+        "py": "jīqìrén",
+        "gl": "robots"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "锂电池",
+        "py": "lǐdiànchí",
+        "gl": "lithium batteries"
+       },
+       {
+        "zh": "产量",
+        "py": "chǎnliàng",
+        "gl": "output"
+       },
+       {
+        "zh": "保持",
+        "py": "bǎochí",
+        "gl": "to maintain"
+       },
+       {
+        "zh": "两位数",
+        "py": "liǎngwèishù",
+        "gl": "double-digit"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "growth"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 96.21,
+      "end": 111.43
+     },
+     {
+      "zh": "但国内消费和投资依然疲软，11月份社会消费品零售总额仅增长0.5%。",
+      "en": "However, domestic consumption and investment remained sluggish, with total retail sales of consumer goods growing by only 0.5% in November.",
+      "segments": [
+       {
+        "zh": "但",
+        "py": "dàn",
+        "gl": "but"
+       },
+       {
+        "zh": "国内",
+        "py": "guónèi",
+        "gl": "domestic"
+       },
+       {
+        "zh": "消费",
+        "py": "xiāofèi",
+        "gl": "consumption"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "投资",
+        "py": "tóuzī",
+        "gl": "investment"
+       },
+       {
+        "zh": "依然",
+        "py": "yīrán",
+        "gl": "still"
+       },
+       {
+        "zh": "疲软",
+        "py": "píruǎn",
+        "gl": "sluggish"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月份",
+        "py": "yuèfèn",
+        "gl": "month"
+       },
+       {
+        "zh": "社会消费品零售总额",
+        "py": "shèhuì xiāofèipǐn língshòu zǒng'é",
+        "gl": "total retail sales of consumer goods"
+       },
+       {
+        "zh": "仅",
+        "py": "jǐn",
+        "gl": "only"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "to grow"
+       },
+       {
+        "zh": "0.5%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 112.19,
+      "end": 121.91
+     },
+     {
+      "zh": "投资方面，前11个月全国固定资产投资同比下降8.9%。",
+      "en": "On the investment front, nationwide fixed asset investment fell 8.9% year-on-year in the first 11 months.",
+      "segments": [
+       {
+        "zh": "投资",
+        "py": "tóuzī",
+        "gl": "investment"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "in terms of"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "前",
+        "py": "qián",
+        "gl": "first"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "(measure word)"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "months"
+       },
+       {
+        "zh": "全国",
+        "py": "quánguó",
+        "gl": "nationwide"
+       },
+       {
+        "zh": "固定资产投资",
+        "py": "gùdìng zīchǎn tóuzī",
+        "gl": "fixed-asset investment"
+       },
+       {
+        "zh": "同比",
+        "py": "tóngbǐ",
+        "gl": "year-on-year"
+       },
+       {
+        "zh": "下降",
+        "py": "xiàjiàng",
+        "gl": "to decline"
+       },
+       {
+        "zh": "8.9%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 122.13,
+      "end": 127.69
+     },
+     {
+      "zh": "固定资产投资，简单来说就是企业和政府花在厂房、机器、道路等长期资产上的资金。",
+      "en": "Fixed-asset investment, simply put, is the capital spent by enterprises and the government on long-term assets such as factory buildings, machinery, and roads.",
+      "segments": [
+       {
+        "zh": "固定资产投资",
+        "py": "gùdìng zīchǎn tóuzī",
+        "gl": "fixed-asset investment"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "简单来说",
+        "py": "jiǎndān láishuō",
+        "gl": "simply put"
+       },
+       {
+        "zh": "就是",
+        "py": "jiùshì",
+        "gl": "precisely is"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "政府",
+        "py": "zhèngfǔ",
+        "gl": "government"
+       },
+       {
+        "zh": "花",
+        "py": "huā",
+        "gl": "to spend"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "on"
+       },
+       {
+        "zh": "厂房",
+        "py": "chǎngfáng",
+        "gl": "factory buildings"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "机器",
+        "py": "jīqì",
+        "gl": "machinery"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "道路",
+        "py": "dàolù",
+        "gl": "roads"
+       },
+       {
+        "zh": "等",
+        "py": "děng",
+        "gl": "etc."
+       },
+       {
+        "zh": "长期",
+        "py": "chángqī",
+        "gl": "long-term"
+       },
+       {
+        "zh": "资产",
+        "py": "zīchǎn",
+        "gl": "assets"
+       },
+       {
+        "zh": "上",
+        "py": "shàng",
+        "gl": "on"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 128.47,
+      "end": 138.75
+     },
+     {
+      "zh": "其中，房地产投资下降22.1%，民间投资下降12.1%。",
+      "en": "Among these, real estate investment fell 22.1%, and private investment declined 12.1%.",
+      "segments": [
+       {
+        "zh": "其中",
+        "py": "qízhōng",
+        "gl": "among which"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "房地产",
+        "py": "fángdìchǎn",
+        "gl": "real estate"
+       },
+       {
+        "zh": "投资",
+        "py": "tóuzī",
+        "gl": "investment"
+       },
+       {
+        "zh": "下降",
+        "py": "xiàjiàng",
+        "gl": "to decline"
+       },
+       {
+        "zh": "22.1%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "民间投资",
+        "py": "mínjiān tóuzī",
+        "gl": "private investment"
+       },
+       {
+        "zh": "下降",
+        "py": "xiàjiàng",
+        "gl": "to decline"
+       },
+       {
+        "zh": "12.1%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 139.19,
+      "end": 145.65
+     },
+     {
+      "zh": "数据反映出高技术制造扩张与房地产、消费承压并存。",
+      "en": "The data reflects the coexistence of high-tech manufacturing expansion with pressure on real estate and consumption.",
+      "segments": [
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "反映",
+        "py": "fǎnyìng",
+        "gl": "to reflect"
+       },
+       {
+        "zh": "出",
+        "py": "chū",
+        "gl": "(result)"
+       },
+       {
+        "zh": "高技术",
+        "py": "gāojìshù",
+        "gl": "high-tech"
+       },
+       {
+        "zh": "制造",
+        "py": "zhìzào",
+        "gl": "manufacturing"
+       },
+       {
+        "zh": "扩张",
+        "py": "kuòzhāng",
+        "gl": "expansion"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "房地产",
+        "py": "fángdìchǎn",
+        "gl": "real estate"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "消费",
+        "py": "xiāofèi",
+        "gl": "consumption"
+       },
+       {
+        "zh": "承压",
+        "py": "chéngyā",
+        "gl": "under pressure"
+       },
+       {
+        "zh": "并存",
+        "py": "bìngcún",
+        "gl": "coexist"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 146.39,
+      "end": 152.61
+     }
+    ],
+    [
+     {
+      "zh": "同在12月15日，国务院公布《生产安全事故隐患排查治理条例》，将于2027年1月1日实施，强调安全管理转向事前预防。",
+      "en": "Also on December 15, the State Council promulgated the Regulations on the Investigation and Treatment of Hidden Risks of Workplace Accidents, set to take effect on January 1, 2027, emphasizing a shift in safety management toward proactive prevention.",
+      "segments": [
+       {
+        "zh": "同",
+        "py": "tóng",
+        "gl": "also"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "on"
+       },
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "15"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "国务院",
+        "py": "Guówùyuàn",
+        "gl": "State Council"
+       },
+       {
+        "zh": "公布",
+        "py": "gōngbù",
+        "gl": "to promulgate"
+       },
+       {
+        "zh": "《"
+       },
+       {
+        "zh": "生产安全事故隐患排查治理条例",
+        "py": "Shēngchǎn Ānquán Shìgù Yǐnhuàn Páichá Zhìlǐ Tiáolì",
+        "gl": "Regulations on Investigation and Treatment of Hidden Safety Risks"
+       },
+       {
+        "zh": "》"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "将",
+        "py": "jiāng",
+        "gl": "will"
+       },
+       {
+        "zh": "于",
+        "py": "yú",
+        "gl": "on"
+       },
+       {
+        "zh": "2027"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "1"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "1"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "实施",
+        "py": "shíshī",
+        "gl": "to implement"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "强调",
+        "py": "qiángdiào",
+        "gl": "to emphasize"
+       },
+       {
+        "zh": "安全",
+        "py": "ānquán",
+        "gl": "safety"
+       },
+       {
+        "zh": "管理",
+        "py": "guǎnlǐ",
+        "gl": "management"
+       },
+       {
+        "zh": "转向",
+        "py": "zhuǎnxiàng",
+        "gl": "to shift toward"
+       },
+       {
+        "zh": "事前",
+        "py": "shìqián",
+        "gl": "preemptive"
+       },
+       {
+        "zh": "预防",
+        "py": "yùfáng",
+        "gl": "prevention"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 153.21,
+      "end": 167.45
+     },
+     {
+      "zh": "条例规定，矿山、冶炼、建筑施工、交通运输和危险化学品等高危行业企业，必须每月至少排查一次重大隐患，主要负责人每季度亲自带队检查。",
+      "en": "The regulations mandate that enterprises in high-risk sectors such as mining, smelting, construction, transportation, and hazardous chemicals must inspect for major hidden risks at least once a month, with principal heads personally leading inspections quarterly.",
+      "segments": [
+       {
+        "zh": "条例",
+        "py": "tiáolì",
+        "gl": "regulations"
+       },
+       {
+        "zh": "规定",
+        "py": "guīdìng",
+        "gl": "to stipulate"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "矿山",
+        "py": "kuàngshān",
+        "gl": "mining"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "冶炼",
+        "py": "yěliàn",
+        "gl": "smelting"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "建筑施工",
+        "py": "jiànzhù shīgōng",
+        "gl": "building construction"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "交通运输",
+        "py": "jiāotōng yùnshū",
+        "gl": "transportation"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "危险化学品",
+        "py": "wēixiǎn huàxuépǐn",
+        "gl": "hazardous chemicals"
+       },
+       {
+        "zh": "等",
+        "py": "děng",
+        "gl": "such"
+       },
+       {
+        "zh": "高危",
+        "py": "gāowēi",
+        "gl": "high-risk"
+       },
+       {
+        "zh": "行业",
+        "py": "hángyè",
+        "gl": "industry"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "必须",
+        "py": "bìxū",
+        "gl": "must"
+       },
+       {
+        "zh": "每月",
+        "py": "měiyuè",
+        "gl": "every month"
+       },
+       {
+        "zh": "至少",
+        "py": "zhìshǎo",
+        "gl": "at least"
+       },
+       {
+        "zh": "排查",
+        "py": "páichá",
+        "gl": "to investigate and screen"
+       },
+       {
+        "zh": "一次",
+        "py": "yīcì",
+        "gl": "once"
+       },
+       {
+        "zh": "重大",
+        "py": "zhòngdà",
+        "gl": "major"
+       },
+       {
+        "zh": "隐患",
+        "py": "yǐnhuàn",
+        "gl": "hidden hazard"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "主要",
+        "py": "zhǔyào",
+        "gl": "primary"
+       },
+       {
+        "zh": "负责人",
+        "py": "fùzérén",
+        "gl": "person in charge"
+       },
+       {
+        "zh": "每季度",
+        "py": "měijìdù",
+        "gl": "every quarter"
+       },
+       {
+        "zh": "亲自",
+        "py": "qīnzì",
+        "gl": "in person"
+       },
+       {
+        "zh": "带队",
+        "py": "dàiduì",
+        "gl": "to lead a team"
+       },
+       {
+        "zh": "检查",
+        "py": "jiǎnchá",
+        "gl": "to inspect"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 167.89,
+      "end": 181.73
+     },
+     {
+      "zh": "对存在严重问题的企业，监管部门将采取“挂牌督办”。",
+      "en": "For enterprises with serious issues, regulatory authorities will implement \"listed supervision.\"",
+      "segments": [
+       {
+        "zh": "对",
+        "py": "duì",
+        "gl": "for"
+       },
+       {
+        "zh": "存在",
+        "py": "cúnzài",
+        "gl": "to have"
+       },
+       {
+        "zh": "严重",
+        "py": "yánzhòng",
+        "gl": "serious"
+       },
+       {
+        "zh": "问题",
+        "py": "wèntí",
+        "gl": "problems"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(attributive)"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "监管部门",
+        "py": "jiānguǎn bùmén",
+        "gl": "regulatory authorities"
+       },
+       {
+        "zh": "将",
+        "py": "jiāng",
+        "gl": "will"
+       },
+       {
+        "zh": "采取",
+        "py": "cǎiqǔ",
+        "gl": "to adopt"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "挂牌督办",
+        "py": "guàpái dūbàn",
+        "gl": "listed supervision"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 182.47,
+      "end": 187.47
+     },
+     {
+      "zh": "“挂牌督办”指的是，上级政府把重大安全隐患公开列出名单，向社会通报并限期整改。",
+      "en": "\"Listed supervision\" means that higher-level authorities publicly list major safety hazards, notify the public, and set a deadline for rectification.",
+      "segments": [
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "挂牌督办",
+        "py": "guàpái dūbàn",
+        "gl": "listed supervision"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "指的",
+        "py": "zhǐde",
+        "gl": "refers to"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "上级",
+        "py": "shàngjí",
+        "gl": "higher-level"
+       },
+       {
+        "zh": "政府",
+        "py": "zhèngfǔ",
+        "gl": "government"
+       },
+       {
+        "zh": "把",
+        "py": "bǎ",
+        "gl": "(marker)"
+       },
+       {
+        "zh": "重大",
+        "py": "zhòngdà",
+        "gl": "major"
+       },
+       {
+        "zh": "安全隐患",
+        "py": "ānquán yǐnhuàn",
+        "gl": "safety hazards"
+       },
+       {
+        "zh": "公开",
+        "py": "gōngkāi",
+        "gl": "publicly"
+       },
+       {
+        "zh": "列出",
+        "py": "lièchū",
+        "gl": "to list out"
+       },
+       {
+        "zh": "名单",
+        "py": "míngdān",
+        "gl": "list"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "向",
+        "py": "xiàng",
+        "gl": "to"
+       },
+       {
+        "zh": "社会",
+        "py": "shèhuì",
+        "gl": "society"
+       },
+       {
+        "zh": "通报",
+        "py": "tōngbào",
+        "gl": "to circulate a notice"
+       },
+       {
+        "zh": "并",
+        "py": "bìng",
+        "gl": "and"
+       },
+       {
+        "zh": "限期",
+        "py": "xiànqī",
+        "gl": "within a set time limit"
+       },
+       {
+        "zh": "整改",
+        "py": "zhěnggǎi",
+        "gl": "to rectify"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 188.19,
+      "end": 196.83
+     },
+     {
+      "zh": "在180天内被查处3次重大隐患的企业可能被提请关闭。",
+      "en": "Enterprises investigated and penalized for major hazards three times within 180 days may face closure proceedings.",
+      "segments": [
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "within"
+       },
+       {
+        "zh": "180"
+       },
+       {
+        "zh": "天",
+        "py": "tiān",
+        "gl": "days"
+       },
+       {
+        "zh": "内",
+        "py": "nèi",
+        "gl": "within"
+       },
+       {
+        "zh": "被",
+        "py": "bèi",
+        "gl": "(passive marker)"
+       },
+       {
+        "zh": "查处",
+        "py": "cháchǔ",
+        "gl": "investigated and penalized"
+       },
+       {
+        "zh": "3"
+       },
+       {
+        "zh": "次",
+        "py": "cì",
+        "gl": "times"
+       },
+       {
+        "zh": "重大",
+        "py": "zhòngdà",
+        "gl": "major"
+       },
+       {
+        "zh": "隐患",
+        "py": "yǐnhuàn",
+        "gl": "hazards"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "可能",
+        "py": "kěnéng",
+        "gl": "may"
+       },
+       {
+        "zh": "被",
+        "py": "bèi",
+        "gl": "(passive marker)"
+       },
+       {
+        "zh": "提请",
+        "py": "tíqǐng",
+        "gl": "proposed for"
+       },
+       {
+        "zh": "关闭",
+        "py": "guānbì",
+        "gl": "closure"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 197.59,
+      "end": 203.39
+     },
+     {
+      "zh": "煤炭、钢铁、化工等重工业企业的安全合规支出将有所增加。",
+      "en": "Safety compliance expenditures for heavy industry enterprises such as coal, steel, and chemicals will see an increase.",
+      "segments": [
+       {
+        "zh": "煤炭",
+        "py": "méitàn",
+        "gl": "coal"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "钢铁",
+        "py": "gāngtiě",
+        "gl": "steel"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "化工",
+        "py": "huàgōng",
+        "gl": "chemical industry"
+       },
+       {
+        "zh": "等",
+        "py": "děng",
+        "gl": "etc."
+       },
+       {
+        "zh": "重工业",
+        "py": "zhònggōngyè",
+        "gl": "heavy industry"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "安全",
+        "py": "ānquán",
+        "gl": "safety"
+       },
+       {
+        "zh": "合规",
+        "py": "héguī",
+        "gl": "compliance"
+       },
+       {
+        "zh": "支出",
+        "py": "zhīchū",
+        "gl": "expenditures"
+       },
+       {
+        "zh": "将",
+        "py": "jiāng",
+        "gl": "will"
+       },
+       {
+        "zh": "有所",
+        "py": "yǒusuǒ",
+        "gl": "somewhat"
+       },
+       {
+        "zh": "增加",
+        "py": "zēngjiā",
+        "gl": "to increase"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 204.11,
+      "end": 210.85
+     }
+    ],
+    [
+     {
+      "zh": "12月17日至18日，中央农村工作会议在北京举行，部署2027年“三农”工作。",
+      "en": "From December 17 to 18, the Central Rural Work Conference was held in Beijing to deploy work related to agriculture, rural areas, and farmers for 2027.",
+      "segments": [
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "17"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "至",
+        "py": "zhì",
+        "gl": "to"
+       },
+       {
+        "zh": "18"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "中央农村工作会议",
+        "py": "Zhōngyāng Nóngcūn Gōngzuò Huìyì",
+        "gl": "Central Rural Work Conference"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "北京",
+        "py": "Běijīng",
+        "gl": "Beijing"
+       },
+       {
+        "zh": "举行",
+        "py": "jǔxíng",
+        "gl": "to be held"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "部署",
+        "py": "bùshǔ",
+        "gl": "to map out"
+       },
+       {
+        "zh": "2027"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "三农",
+        "py": "sānnóng",
+        "gl": "agriculture, rural areas, and farmers"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "工作",
+        "py": "gōngzuò",
+        "gl": "work"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 211.43,
+      "end": 221.21
+     },
+     {
+      "zh": "“三农”，可以理解为农业、农村和农民这三个领域的总称。",
+      "en": "\"San nong\" can be understood as an umbrella term for the three areas of agriculture, rural areas, and farmers.",
+      "segments": [
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "三农",
+        "py": "sānnóng",
+        "gl": "agriculture, rural areas, and farmers"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "可以",
+        "py": "kěyǐ",
+        "gl": "can"
+       },
+       {
+        "zh": "理解",
+        "py": "lǐjiě",
+        "gl": "to understand"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "as"
+       },
+       {
+        "zh": "农业",
+        "py": "nóngyè",
+        "gl": "agriculture"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "农村",
+        "py": "nóngcūn",
+        "gl": "rural areas"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "农民",
+        "py": "nóngmín",
+        "gl": "farmers"
+       },
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "these"
+       },
+       {
+        "zh": "三",
+        "py": "sān",
+        "gl": "three"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "(measure word)"
+       },
+       {
+        "zh": "领域",
+        "py": "lǐngyù",
+        "gl": "fields"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "总称",
+        "py": "zǒngchēng",
+        "gl": "collective term"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 221.59,
+      "end": 227.91
+     },
+     {
+      "zh": "会议强调，农业是经济底座，必须保障粮食安全；",
+      "en": "The conference stressed that agriculture is the economic foundation and food security must be safeguarded;",
+      "segments": [
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "conference"
+       },
+       {
+        "zh": "强调",
+        "py": "qiángdiào",
+        "gl": "to emphasize"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "农业",
+        "py": "nóngyè",
+        "gl": "agriculture"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "经济",
+        "py": "jīngjì",
+        "gl": "economic"
+       },
+       {
+        "zh": "底座",
+        "py": "dǐzuò",
+        "gl": "foundation"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "必须",
+        "py": "bìxū",
+        "gl": "must"
+       },
+       {
+        "zh": "保障",
+        "py": "bǎozhàng",
+        "gl": "to safeguard"
+       },
+       {
+        "zh": "粮食安全",
+        "py": "liángshi ānquán",
+        "gl": "food security"
+       },
+       {
+        "zh": "；"
+       }
+      ],
+      "start": 228.35,
+      "end": 231.85
+     },
+     {
+      "zh": "尽管粮食产量连续3年保持在1.4万亿斤以上，但极端天气风险上升。",
+      "en": "Although grain output has remained above 1.4 trillion jin for three consecutive years, risks from extreme weather are rising.",
+      "segments": [
+       {
+        "zh": "尽管",
+        "py": "jǐnguǎn",
+        "gl": "although"
+       },
+       {
+        "zh": "粮食",
+        "py": "liángshi",
+        "gl": "grain"
+       },
+       {
+        "zh": "产量",
+        "py": "chǎnliàng",
+        "gl": "output"
+       },
+       {
+        "zh": "连续",
+        "py": "liánxù",
+        "gl": "consecutively"
+       },
+       {
+        "zh": "3"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "years"
+       },
+       {
+        "zh": "保持",
+        "py": "bǎochí",
+        "gl": "to maintain"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "at"
+       },
+       {
+        "zh": "1.4万亿",
+        "py": "yī diǎn sì wànyì",
+        "gl": "1.4 trillion"
+       },
+       {
+        "zh": "斤",
+        "py": "jīn",
+        "gl": "jin (500g)"
+       },
+       {
+        "zh": "以上",
+        "py": "yǐshàng",
+        "gl": "above"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "但",
+        "py": "dàn",
+        "gl": "but"
+       },
+       {
+        "zh": "极端天气",
+        "py": "jíduān tiānqì",
+        "gl": "extreme weather"
+       },
+       {
+        "zh": "风险",
+        "py": "fēngxiǎn",
+        "gl": "risk"
+       },
+       {
+        "zh": "上升",
+        "py": "shàngshēng",
+        "gl": "to rise"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 232.13,
+      "end": 240.81
+     },
+     {
+      "zh": "官方要求推进种业振兴，研发适用农机，严格守住18亿亩耕地红线，并健全联农带农机制，保持农民工就业与增收。",
+      "en": "Authorities called for advancing the revitalization of the seed industry, developing applicable agricultural machinery, strictly preserving the red line of 1.8 billion mu of arable land, improving mechanisms linking farmers to modern agriculture, and sustaining migrant worker employment and income growth.",
+      "segments": [
+       {
+        "zh": "官方",
+        "py": "guānfāng",
+        "gl": "officials"
+       },
+       {
+        "zh": "要求",
+        "py": "yāoqiú",
+        "gl": "to demand"
+       },
+       {
+        "zh": "推进",
+        "py": "tuījìn",
+        "gl": "to advance"
+       },
+       {
+        "zh": "种业",
+        "py": "zhǒngyè",
+        "gl": "seed industry"
+       },
+       {
+        "zh": "振兴",
+        "py": "zhènxīng",
+        "gl": "revitalization"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "研发",
+        "py": "yánfā",
+        "gl": "to research and develop"
+       },
+       {
+        "zh": "适用",
+        "py": "shìyòng",
+        "gl": "applicable"
+       },
+       {
+        "zh": "农机",
+        "py": "nóngjī",
+        "gl": "agricultural machinery"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "严格",
+        "py": "yángé",
+        "gl": "strictly"
+       },
+       {
+        "zh": "守住",
+        "py": "shǒuzhù",
+        "gl": "to guard firmly"
+       },
+       {
+        "zh": "18亿",
+        "py": "shíbā yì",
+        "gl": "1.8 billion"
+       },
+       {
+        "zh": "亩",
+        "py": "mǔ",
+        "gl": "mu (1/15 hectare)"
+       },
+       {
+        "zh": "耕地红线",
+        "py": "gēngdì hóngxiàn",
+        "gl": "red line for arable land"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "并",
+        "py": "bìng",
+        "gl": "and"
+       },
+       {
+        "zh": "健全",
+        "py": "jiànquán",
+        "gl": "to improve and soundly establish"
+       },
+       {
+        "zh": "联农带农机制",
+        "py": "liánnóng dàinóng jīzhì",
+        "gl": "mechanisms connecting and empowering farmers"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "保持",
+        "py": "bǎochí",
+        "gl": "to maintain"
+       },
+       {
+        "zh": "农民工",
+        "py": "nóngmíngōng",
+        "gl": "migrant workers"
+       },
+       {
+        "zh": "就业",
+        "py": "jiùyè",
+        "gl": "employment"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "增收",
+        "py": "zēngshōu",
+        "gl": "income growth"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 240.97,
+      "end": 253.73
+     },
+     {
+      "zh": "这项政策对种业、化肥、农药、农机及农业基础设施板块带来直接影响。",
+      "en": "This policy directly impacts sectors including seeds, fertilizers, pesticides, agricultural machinery, and agricultural infrastructure.",
+      "segments": [
+       {
+        "zh": "这项",
+        "py": "zhèxiàng",
+        "gl": "this"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "对",
+        "py": "duì",
+        "gl": "to"
+       },
+       {
+        "zh": "种业",
+        "py": "zhǒngyè",
+        "gl": "seed industry"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "化肥",
+        "py": "huàféi",
+        "gl": "chemical fertilizer"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "农药",
+        "py": "nóngyào",
+        "gl": "pesticide"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "农机",
+        "py": "nóngjī",
+        "gl": "farm machinery"
+       },
+       {
+        "zh": "及",
+        "py": "jí",
+        "gl": "and"
+       },
+       {
+        "zh": "农业基础设施",
+        "py": "nóngyè jīchǔ shèshī",
+        "gl": "agricultural infrastructure"
+       },
+       {
+        "zh": "板块",
+        "py": "bǎnkuài",
+        "gl": "sectors"
+       },
+       {
+        "zh": "带来",
+        "py": "dàilái",
+        "gl": "to bring"
+       },
+       {
+        "zh": "直接",
+        "py": "zhíjiē",
+        "gl": "direct"
+       },
+       {
+        "zh": "影响",
+        "py": "yǐngxiǎng",
+        "gl": "impact"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 253.87,
+      "end": 261.33
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "市场一周",
+   "paragraphs": [
+    "现在我们来看本周的金融市场和核心宏观数据。",
+    "股票市场方面，本周沪深300指数呈现窄幅整理走势，从3990点微升至3991点，全周涨幅基本持平。",
+    "货币数据方面，央行数据显示，11月末广义货币M2同比增长7.1%，狭义货币M1同比增长4.2%。两者的增速差，即“M1和M2剪刀差”，目前为负2.9个百分点。这种负向剪刀差表明居民与企业持有活期资金意愿较低，更倾向于定期存款，资金在实体经济中的流转速度偏慢。",
+    "信贷方面，11月新增人民币贷款713亿元，反映实体融资需求偏弱。债券市场方面，截至12月18日，中国10年期国债收益率为1.51%。国债收益率指的是持有国家债券获得的年化回报水平，1.51%的低收益率通常意味着市场对未来增长和通胀预期偏低，避险资金持续流入债市。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "现在我们来看本周的金融市场和核心宏观数据。",
+      "en": "Now let's take a look at this week's financial markets and key macroeconomic data.",
+      "segments": [
+       {
+        "zh": "现在",
+        "py": "xiànzài",
+        "gl": "now"
+       },
+       {
+        "zh": "我们",
+        "py": "wǒmen",
+        "gl": "we"
+       },
+       {
+        "zh": "来看",
+        "py": "láikàn",
+        "gl": "take a look at"
+       },
+       {
+        "zh": "本周",
+        "py": "běnzhōu",
+        "gl": "this week"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "金融市场",
+        "py": "jīnróngshìchǎng",
+        "gl": "financial markets"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "核心",
+        "py": "héxīn",
+        "gl": "core"
+       },
+       {
+        "zh": "宏观",
+        "py": "hóngguān",
+        "gl": "macroeconomic"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 262.33,
+      "end": 267.69
+     }
+    ],
+    [
+     {
+      "zh": "股票市场方面，本周沪深300指数呈现窄幅整理走势，从3990点微升至3991点，全周涨幅基本持平。",
+      "en": "In the stock market, the CSI 300 Index consolidated within a narrow range this week, edging up from 3,990 to 3,991 points, ending the week virtually unchanged.",
+      "segments": [
+       {
+        "zh": "股票市场",
+        "py": "gǔpiàoshìchǎng",
+        "gl": "stock market"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "in terms of"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "本周",
+        "py": "běnzhōu",
+        "gl": "this week"
+       },
+       {
+        "zh": "沪深",
+        "py": "Hù-Shēn",
+        "gl": "Shanghai-Shenzhen"
+       },
+       {
+        "zh": "300"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "呈现",
+        "py": "chéngxiàn",
+        "gl": "exhibit"
+       },
+       {
+        "zh": "窄幅",
+        "py": "zhǎifú",
+        "gl": "narrow-range"
+       },
+       {
+        "zh": "整理",
+        "py": "zhěnglǐ",
+        "gl": "consolidation"
+       },
+       {
+        "zh": "走势",
+        "py": "zǒushì",
+        "gl": "trend"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "从",
+        "py": "cóng",
+        "gl": "from"
+       },
+       {
+        "zh": "3990"
+       },
+       {
+        "zh": "点",
+        "py": "diǎn",
+        "gl": "points"
+       },
+       {
+        "zh": "微升",
+        "py": "wēishēng",
+        "gl": "edge up"
+       },
+       {
+        "zh": "至",
+        "py": "zhì",
+        "gl": "to"
+       },
+       {
+        "zh": "3991"
+       },
+       {
+        "zh": "点",
+        "py": "diǎn",
+        "gl": "points"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "全周",
+        "py": "quánzhōu",
+        "gl": "the whole week"
+       },
+       {
+        "zh": "涨幅",
+        "py": "zhǎngfú",
+        "gl": "gain"
+       },
+       {
+        "zh": "基本",
+        "py": "jīběn",
+        "gl": "basically"
+       },
+       {
+        "zh": "持平",
+        "py": "chípíng",
+        "gl": "flat"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 268.28,
+      "end": 281.72
+     }
+    ],
+    [
+     {
+      "zh": "货币数据方面，央行数据显示，11月末广义货币M2同比增长7.1%，狭义货币M1同比增长4.2%。",
+      "en": "Regarding monetary data, central bank statistics show that at the end of November, broad money (M2) grew by 7.1% year-on-year, while narrow money (M1) rose by 4.2% year-on-year.",
+      "segments": [
+       {
+        "zh": "货币",
+        "py": "huòbì",
+        "gl": "monetary"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "in terms of"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "央行",
+        "py": "yāngháng",
+        "gl": "central bank"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "显示",
+        "py": "xiǎnshì",
+        "gl": "show"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月末",
+        "py": "yuèmò",
+        "gl": "end of the month"
+       },
+       {
+        "zh": "广义货币",
+        "py": "guǎngyìhuòbì",
+        "gl": "broad money"
+       },
+       {
+        "zh": "M"
+       },
+       {
+        "zh": "2"
+       },
+       {
+        "zh": "同比",
+        "py": "tóngbǐ",
+        "gl": "year-on-year"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "grow"
+       },
+       {
+        "zh": "7.1"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "狭义货币",
+        "py": "xiáyìhuòbì",
+        "gl": "narrow money"
+       },
+       {
+        "zh": "M"
+       },
+       {
+        "zh": "1"
+       },
+       {
+        "zh": "同比",
+        "py": "tóngbǐ",
+        "gl": "year-on-year"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "grow"
+       },
+       {
+        "zh": "4.2"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 282.32,
+      "end": 294.78
+     },
+     {
+      "zh": "两者的增速差，即“M1和M2剪刀差”，目前为负2.9个百分点。",
+      "en": "The gap between their growth rates—known as the \"M1-M2 scissors gap\"—currently stands at minus 2.9 percentage points.",
+      "segments": [
+       {
+        "zh": "两者",
+        "py": "liǎngzhě",
+        "gl": "the two"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "增速",
+        "py": "zēngsù",
+        "gl": "growth rate"
+       },
+       {
+        "zh": "差",
+        "py": "chā",
+        "gl": "difference"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "即",
+        "py": "jí",
+        "gl": "namely"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "M"
+       },
+       {
+        "zh": "1"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "M"
+       },
+       {
+        "zh": "2"
+       },
+       {
+        "zh": "剪刀差",
+        "py": "jiǎndāochā",
+        "gl": "scissors gap"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "目前",
+        "py": "mùqián",
+        "gl": "currently"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "be"
+       },
+       {
+        "zh": "负",
+        "py": "fù",
+        "gl": "negative"
+       },
+       {
+        "zh": "2.9"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "classifier"
+       },
+       {
+        "zh": "百分点",
+        "py": "bǎifēndiǎn",
+        "gl": "percentage point"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 295.52,
+      "end": 302.22
+     },
+     {
+      "zh": "这种负向剪刀差表明居民与企业持有活期资金意愿较低，更倾向于定期存款，资金在实体经济中的流转速度偏慢。",
+      "en": "This negative scissors gap indicates that households and businesses have a relatively low willingness to hold demand deposits and prefer time deposits, resulting in a sluggish circulation of funds in the real economy.",
+      "segments": [
+       {
+        "zh": "这种",
+        "py": "zhèzhǒng",
+        "gl": "this kind of"
+       },
+       {
+        "zh": "负向",
+        "py": "fùxiàng",
+        "gl": "negative"
+       },
+       {
+        "zh": "剪刀差",
+        "py": "jiǎndāochā",
+        "gl": "scissors gap"
+       },
+       {
+        "zh": "表明",
+        "py": "biǎomíng",
+        "gl": "indicate"
+       },
+       {
+        "zh": "居民",
+        "py": "jūmín",
+        "gl": "residents"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "持有",
+        "py": "chíyǒu",
+        "gl": "hold"
+       },
+       {
+        "zh": "活期",
+        "py": "huóqī",
+        "gl": "demand (deposit)"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "意愿",
+        "py": "yìyuàn",
+        "gl": "willingness"
+       },
+       {
+        "zh": "较低",
+        "py": "jiàodī",
+        "gl": "relatively low"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "更",
+        "py": "gèng",
+        "gl": "more"
+       },
+       {
+        "zh": "倾向于",
+        "py": "qīngxiàngyú",
+        "gl": "tend to"
+       },
+       {
+        "zh": "定期存款",
+        "py": "dìngqīcúnkuǎn",
+        "gl": "time deposit"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "实体经济",
+        "py": "shítǐjīngjì",
+        "gl": "real economy"
+       },
+       {
+        "zh": "中",
+        "py": "zhōng",
+        "gl": "in"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "流转",
+        "py": "liúzhuǎn",
+        "gl": "circulation"
+       },
+       {
+        "zh": "速度",
+        "py": "sùdù",
+        "gl": "speed"
+       },
+       {
+        "zh": "偏慢",
+        "py": "piānmàn",
+        "gl": "on the slow side"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 302.98,
+      "end": 314.82
+     }
+    ],
+    [
+     {
+      "zh": "信贷方面，11月新增人民币贷款713亿元，反映实体融资需求偏弱。",
+      "en": "On the credit front, new RMB loans rose by 71.3 billion yuan in November, reflecting relatively weak financing demand in the real sector.",
+      "segments": [
+       {
+        "zh": "信贷",
+        "py": "xìndài",
+        "gl": "credit"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "in terms of"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "新增",
+        "py": "xīnzēng",
+        "gl": "newly added"
+       },
+       {
+        "zh": "人民币",
+        "py": "rénmínbì",
+        "gl": "RMB"
+       },
+       {
+        "zh": "贷款",
+        "py": "dàikuǎn",
+        "gl": "loans"
+       },
+       {
+        "zh": "713"
+       },
+       {
+        "zh": "亿元",
+        "py": "yìyuán",
+        "gl": "hundred million yuan"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "反映",
+        "py": "fǎnyìng",
+        "gl": "reflect"
+       },
+       {
+        "zh": "实体",
+        "py": "shítǐ",
+        "gl": "real economy"
+       },
+       {
+        "zh": "融资",
+        "py": "róngzī",
+        "gl": "financing"
+       },
+       {
+        "zh": "需求",
+        "py": "xūqiú",
+        "gl": "demand"
+       },
+       {
+        "zh": "偏弱",
+        "py": "piānruò",
+        "gl": "on the weak side"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 315.42,
+      "end": 323.1
+     },
+     {
+      "zh": "债券市场方面，截至12月18日，中国10年期国债收益率为1.51%。",
+      "en": "In the bond market, as of December 18, China's 10-year government bond yield stood at 1.51%.",
+      "segments": [
+       {
+        "zh": "债券市场",
+        "py": "zhàiquànshìchǎng",
+        "gl": "bond market"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "in terms of"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "截至",
+        "py": "jiézhì",
+        "gl": "as of"
+       },
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "18"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "中国",
+        "py": "Zhōngguó",
+        "gl": "China"
+       },
+       {
+        "zh": "10"
+       },
+       {
+        "zh": "年期",
+        "py": "niánqī",
+        "gl": "-year term"
+       },
+       {
+        "zh": "国债",
+        "py": "guózhài",
+        "gl": "government bond"
+       },
+       {
+        "zh": "收益率",
+        "py": "shòuyìlǜ",
+        "gl": "yield"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "be"
+       },
+       {
+        "zh": "1.51"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 323.86,
+      "end": 331.78
+     },
+     {
+      "zh": "国债收益率指的是持有国家债券获得的年化回报水平，1.51%的低收益率通常意味着市场对未来增长和通胀预期偏低，避险资金持续流入债市。",
+      "en": "Government bond yield refers to the annualized return gained from holding sovereign debt; a low yield of 1.51% typically signifies low market expectations for future growth and inflation, with safe-haven capital continually flowing into the bond market.",
+      "segments": [
+       {
+        "zh": "国债",
+        "py": "guózhài",
+        "gl": "government bond"
+       },
+       {
+        "zh": "收益率",
+        "py": "shòuyìlǜ",
+        "gl": "yield"
+       },
+       {
+        "zh": "指的是",
+        "py": "zhǐdeshì",
+        "gl": "refers to"
+       },
+       {
+        "zh": "持有",
+        "py": "chíyǒu",
+        "gl": "holding"
+       },
+       {
+        "zh": "国家债券",
+        "py": "guójiāzhàiquàn",
+        "gl": "government bonds"
+       },
+       {
+        "zh": "获得",
+        "py": "huòdé",
+        "gl": "obtain"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "年化",
+        "py": "niánhuà",
+        "gl": "annualized"
+       },
+       {
+        "zh": "回报",
+        "py": "huíbào",
+        "gl": "return"
+       },
+       {
+        "zh": "水平",
+        "py": "shuǐpíng",
+        "gl": "level"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "1.51"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": ""
+       },
+       {
+        "zh": "低",
+        "py": "dī",
+        "gl": "low"
+       },
+       {
+        "zh": "收益率",
+        "py": "shòuyìlǜ",
+        "gl": "yield"
+       },
+       {
+        "zh": "通常",
+        "py": "tōngcháng",
+        "gl": "usually"
+       },
+       {
+        "zh": "意味着",
+        "py": "yìwèizhe",
+        "gl": "means"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "对",
+        "py": "duì",
+        "gl": "towards"
+       },
+       {
+        "zh": "未来",
+        "py": "wèilái",
+        "gl": "future"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "growth"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "通胀",
+        "py": "tōngzhàng",
+        "gl": "inflation"
+       },
+       {
+        "zh": "预期",
+        "py": "yùqī",
+        "gl": "expectation"
+       },
+       {
+        "zh": "偏低",
+        "py": "piāndī",
+        "gl": "relatively low"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "避险",
+        "py": "bìxiǎn",
+        "gl": "safe-haven"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "capital"
+       },
+       {
+        "zh": "持续",
+        "py": "chíxù",
+        "gl": "continuously"
+       },
+       {
+        "zh": "流入",
+        "py": "liúrù",
+        "gl": "flow into"
+       },
+       {
+        "zh": "债市",
+        "py": "zhàishì",
+        "gl": "bond market"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 332.52,
+      "end": 348.5
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "本周词语",
+   "paragraphs": [
+    "接下来是本周词语复习，帮助大家掌握核心的财经概念。",
+    "第一个词是“现代化产业体系”，它指的是以实体经济为核心、具备智能化和绿色化特征的现代工业系统。",
+    "第二个词是“脱实向虚”，意思是资金和资源离开实际制造业，过度流向金融或资产投机领域。",
+    "第三个词是“固定资产投资”，它是指全社会用于建造厂房、购买设备和建设基础设施等长期资产的资金支出。",
+    "第四个词是“挂牌督办”，指的是监管机构将严重违规问题公开通报并实施专门跟踪督查的执法方式。",
+    "第五个词是“三农”，指的是农业、农村和农民这三个与中国乡村发展相关的核心工作领域。",
+    "第六个词是“M1和M2剪刀差”，它指的是狭义货币与广义货币增速之间的差距，用来观察社会资金的流动性与活跃度。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "接下来是本周词语复习，帮助大家掌握核心的财经概念。",
+      "en": "Up next is our vocabulary review for this week, helping everyone master core financial and economic concepts.",
+      "segments": [
+       {
+        "zh": "接下来",
+        "py": "jiēxiàlái",
+        "gl": "next"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "本周",
+        "py": "běnzhōu",
+        "gl": "this week"
+       },
+       {
+        "zh": "词语",
+        "py": "cíyǔ",
+        "gl": "vocabulary"
+       },
+       {
+        "zh": "复习",
+        "py": "fùxí",
+        "gl": "review"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "帮助",
+        "py": "bāngzhù",
+        "gl": "to help"
+       },
+       {
+        "zh": "大家",
+        "py": "dàjiā",
+        "gl": "everyone"
+       },
+       {
+        "zh": "掌握",
+        "py": "zhǎngwò",
+        "gl": "to master"
+       },
+       {
+        "zh": "核心",
+        "py": "héxīn",
+        "gl": "core"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "财经",
+        "py": "cáijīng",
+        "gl": "finance and economics"
+       },
+       {
+        "zh": "概念",
+        "py": "gàiniàn",
+        "gl": "concepts"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 349.49,
+      "end": 355.65
+     }
+    ],
+    [
+     {
+      "zh": "第一个词是“现代化产业体系”，它指的是以实体经济为核心、具备智能化和绿色化特征的现代工业系统。",
+      "en": "The first term is \"modern industrial system,\" which refers to a modern industrial system centered on the real economy and characterized by smart and green development.",
+      "segments": [
+       {
+        "zh": "第一",
+        "py": "dì-yī",
+        "gl": "first"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "词",
+        "py": "cí",
+        "gl": "word"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "现代化产业体系",
+        "py": "xiàndàihuà chǎnyè tǐxì",
+        "gl": "modern industrial system"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "它",
+        "py": "tā",
+        "gl": "it"
+       },
+       {
+        "zh": "指",
+        "py": "zhǐ",
+        "gl": "to refer"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[nominalizer]"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "以",
+        "py": "yǐ",
+        "gl": "with"
+       },
+       {
+        "zh": "实体经济",
+        "py": "shítǐ jīngjì",
+        "gl": "real economy"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "as"
+       },
+       {
+        "zh": "核心",
+        "py": "héxīn",
+        "gl": "core"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "具备",
+        "py": "jùbèi",
+        "gl": "to possess"
+       },
+       {
+        "zh": "智能化",
+        "py": "zhìnénghuà",
+        "gl": "smart"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "绿色化",
+        "py": "lǜsèhuà",
+        "gl": "green"
+       },
+       {
+        "zh": "特征",
+        "py": "tèzhēng",
+        "gl": "features"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "现代",
+        "py": "xiàndài",
+        "gl": "modern"
+       },
+       {
+        "zh": "工业",
+        "py": "gōngyè",
+        "gl": "industrial"
+       },
+       {
+        "zh": "系统",
+        "py": "xìtǒng",
+        "gl": "system"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 356.23,
+      "end": 367.15
+     }
+    ],
+    [
+     {
+      "zh": "第二个词是“脱实向虚”，意思是资金和资源离开实际制造业，过度流向金融或资产投机领域。",
+      "en": "The second term is \"diverting from the real to the virtual,\" meaning capital and resources depart from manufacturing and flow excessively into financial or asset speculation.",
+      "segments": [
+       {
+        "zh": "第二",
+        "py": "dì-èr",
+        "gl": "second"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "词",
+        "py": "cí",
+        "gl": "word"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "脱实向虚",
+        "py": "tuō shí xiàng xū",
+        "gl": "diverting from the real to the virtual"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "意思",
+        "py": "yìsi",
+        "gl": "meaning"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "资源",
+        "py": "zīyuán",
+        "gl": "resources"
+       },
+       {
+        "zh": "离开",
+        "py": "líkāi",
+        "gl": "to leave"
+       },
+       {
+        "zh": "实际",
+        "py": "shíjì",
+        "gl": "actual"
+       },
+       {
+        "zh": "制造业",
+        "py": "zhìzàoyè",
+        "gl": "manufacturing sector"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "过度",
+        "py": "guòdù",
+        "gl": "excessively"
+       },
+       {
+        "zh": "流向",
+        "py": "liúxiàng",
+        "gl": "to flow toward"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "finance"
+       },
+       {
+        "zh": "或",
+        "py": "huò",
+        "gl": "or"
+       },
+       {
+        "zh": "资产",
+        "py": "zīchǎn",
+        "gl": "asset"
+       },
+       {
+        "zh": "投机",
+        "py": "tóujī",
+        "gl": "speculation"
+       },
+       {
+        "zh": "领域",
+        "py": "lǐngyù",
+        "gl": "sector"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 367.75,
+      "end": 377.75
+     }
+    ],
+    [
+     {
+      "zh": "第三个词是“固定资产投资”，它是指全社会用于建造厂房、购买设备和建设基础设施等长期资产的资金支出。",
+      "en": "The third term is \"fixed-asset investment,\" which refers to economy-wide capital spending used for long-term assets such as building factories, purchasing equipment, and constructing infrastructure.",
+      "segments": [
+       {
+        "zh": "第三",
+        "py": "dì-sān",
+        "gl": "third"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "词",
+        "py": "cí",
+        "gl": "word"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "固定资产投资",
+        "py": "gùdìng zīchǎn tóuzī",
+        "gl": "fixed-asset investment"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "它",
+        "py": "tā",
+        "gl": "it"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "指",
+        "py": "zhǐ",
+        "gl": "to refer to"
+       },
+       {
+        "zh": "全社会",
+        "py": "quánshèhuì",
+        "gl": "whole society"
+       },
+       {
+        "zh": "用于",
+        "py": "yòngyú",
+        "gl": "used for"
+       },
+       {
+        "zh": "建造",
+        "py": "jiànzào",
+        "gl": "building"
+       },
+       {
+        "zh": "厂房",
+        "py": "chǎngfáng",
+        "gl": "factories"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "购买",
+        "py": "gòumǎi",
+        "gl": "purchasing"
+       },
+       {
+        "zh": "设备",
+        "py": "shèbèi",
+        "gl": "equipment"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "建设",
+        "py": "jiànshè",
+        "gl": "constructing"
+       },
+       {
+        "zh": "基础设施",
+        "py": "jīchǔ shèshī",
+        "gl": "infrastructure"
+       },
+       {
+        "zh": "等",
+        "py": "děng",
+        "gl": "and other"
+       },
+       {
+        "zh": "长期",
+        "py": "chángqī",
+        "gl": "long-term"
+       },
+       {
+        "zh": "资产",
+        "py": "zīchǎn",
+        "gl": "assets"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "支出",
+        "py": "zhīchū",
+        "gl": "expenditure"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 378.34,
+      "end": 390.2
+     }
+    ],
+    [
+     {
+      "zh": "第四个词是“挂牌督办”，指的是监管机构将严重违规问题公开通报并实施专门跟踪督查的执法方式。",
+      "en": "The fourth term is \"public supervisory oversight,\" which refers to an enforcement method where regulators publicly announce serious violations and conduct dedicated follow-up inspections.",
+      "segments": [
+       {
+        "zh": "第四",
+        "py": "dì-sì",
+        "gl": "fourth"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "词",
+        "py": "cí",
+        "gl": "word"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "挂牌督办",
+        "py": "guàpái dūbàn",
+        "gl": "public supervisory oversight"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "指",
+        "py": "zhǐ",
+        "gl": "to refer"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[nominalizer]"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "监管机构",
+        "py": "jiānguǎn jīgòu",
+        "gl": "regulatory agencies"
+       },
+       {
+        "zh": "将",
+        "py": "jiāng",
+        "gl": "[disposal marker]"
+       },
+       {
+        "zh": "严重",
+        "py": "yánzhòng",
+        "gl": "serious"
+       },
+       {
+        "zh": "违规",
+        "py": "wéiguī",
+        "gl": "violation"
+       },
+       {
+        "zh": "问题",
+        "py": "wèntí",
+        "gl": "issues"
+       },
+       {
+        "zh": "公开",
+        "py": "gōngkāi",
+        "gl": "publicly"
+       },
+       {
+        "zh": "通报",
+        "py": "tōngbào",
+        "gl": "to circulate a notice"
+       },
+       {
+        "zh": "并",
+        "py": "bìng",
+        "gl": "and"
+       },
+       {
+        "zh": "实施",
+        "py": "shíshī",
+        "gl": "to implement"
+       },
+       {
+        "zh": "专门",
+        "py": "zhuānmén",
+        "gl": "specialized"
+       },
+       {
+        "zh": "跟踪",
+        "py": "gēnzōng",
+        "gl": "tracking"
+       },
+       {
+        "zh": "督查",
+        "py": "dūchá",
+        "gl": "supervision and inspection"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "执法",
+        "py": "zhífǎ",
+        "gl": "law enforcement"
+       },
+       {
+        "zh": "方式",
+        "py": "fāngshì",
+        "gl": "method"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 390.79,
+      "end": 401.45
+     }
+    ],
+    [
+     {
+      "zh": "第五个词是“三农”，指的是农业、农村和农民这三个与中国乡村发展相关的核心工作领域。",
+      "en": "The fifth term is the \"three rural issues,\" which refers to agriculture, rural areas, and farmers—the three core work areas related to China's rural development.",
+      "segments": [
+       {
+        "zh": "第五",
+        "py": "dì-wǔ",
+        "gl": "fifth"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "词",
+        "py": "cí",
+        "gl": "word"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "三农",
+        "py": "sānnóng",
+        "gl": "three rural issues (agriculture, rural areas, farmers)"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "指",
+        "py": "zhǐ",
+        "gl": "to refer"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[nominalizer]"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "农业",
+        "py": "nóngyè",
+        "gl": "agriculture"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "农村",
+        "py": "nóngcūn",
+        "gl": "rural areas"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "农民",
+        "py": "nóngmín",
+        "gl": "farmers"
+       },
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "these"
+       },
+       {
+        "zh": "三",
+        "py": "sān",
+        "gl": "three"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "with"
+       },
+       {
+        "zh": "中国",
+        "py": "Zhōngguó",
+        "gl": "China"
+       },
+       {
+        "zh": "乡村",
+        "py": "xiāngcūn",
+        "gl": "rural"
+       },
+       {
+        "zh": "发展",
+        "py": "fāzhǎn",
+        "gl": "development"
+       },
+       {
+        "zh": "相关",
+        "py": "xiāngguān",
+        "gl": "related"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "核心",
+        "py": "héxīn",
+        "gl": "core"
+       },
+       {
+        "zh": "工作",
+        "py": "gōngzuò",
+        "gl": "work"
+       },
+       {
+        "zh": "领域",
+        "py": "lǐngyù",
+        "gl": "fields"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 402.05,
+      "end": 411.63
+     }
+    ],
+    [
+     {
+      "zh": "第六个词是“M1和M2剪刀差”，它指的是狭义货币与广义货币增速之间的差距，用来观察社会资金的流动性与活跃度。",
+      "en": "The sixth term is the \"M1-M2 scissors gap,\" which refers to the divergence between the growth rates of narrow money and broad money, used to observe the liquidity and vitality of funds in the economy.",
+      "segments": [
+       {
+        "zh": "第六",
+        "py": "dì-liù",
+        "gl": "sixth"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "词",
+        "py": "cí",
+        "gl": "word"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "M1"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "M2"
+       },
+       {
+        "zh": "剪刀差",
+        "py": "jiǎndāochā",
+        "gl": "scissors divergence / scissors gap"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "它",
+        "py": "tā",
+        "gl": "it"
+       },
+       {
+        "zh": "指",
+        "py": "zhǐ",
+        "gl": "to refer"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[nominalizer]"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "狭义货币",
+        "py": "xiáyì huòbì",
+        "gl": "narrow money (M1)"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "广义货币",
+        "py": "guǎngyì huòbì",
+        "gl": "broad money (M2)"
+       },
+       {
+        "zh": "增速",
+        "py": "zēngsù",
+        "gl": "growth rate"
+       },
+       {
+        "zh": "之间",
+        "py": "zhījiān",
+        "gl": "between"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "差距",
+        "py": "chājù",
+        "gl": "gap"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "用来",
+        "py": "yònglái",
+        "gl": "used to"
+       },
+       {
+        "zh": "观察",
+        "py": "guānchá",
+        "gl": "observe"
+       },
+       {
+        "zh": "社会",
+        "py": "shèhuì",
+        "gl": "society"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "流动性",
+        "py": "liúdòngxìng",
+        "gl": "liquidity"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "活跃度",
+        "py": "huóyuèdù",
+        "gl": "activity level"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 412.22,
+      "end": 424.88
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "结尾",
+   "paragraphs": [
+    "本期节目的完整文稿和中英词汇表已经发布在政策观察周报网站上。",
+    "本节目仅用于中文学习与政策观察，不构成任何投资建议。感谢您的收听，我们下周再见。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "本期节目的完整文稿和中英词汇表已经发布在政策观察周报网站上。",
+      "en": "The full transcript and Chinese-English vocabulary list for this episode have been published on the Policy Watch Weekly website.",
+      "segments": [
+       {
+        "zh": "本期",
+        "py": "běnqī",
+        "gl": "this issue / this episode"
+       },
+       {
+        "zh": "节目",
+        "py": "jiémù",
+        "gl": "program / show"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "完整",
+        "py": "wánzhěng",
+        "gl": "complete / full"
+       },
+       {
+        "zh": "文稿",
+        "py": "wéngǎo",
+        "gl": "manuscript / transcript"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "中英",
+        "py": "zhōngyīng",
+        "gl": "Chinese-English"
+       },
+       {
+        "zh": "词汇表",
+        "py": "cíhuìbiǎo",
+        "gl": "vocabulary list"
+       },
+       {
+        "zh": "已经",
+        "py": "yǐjīng",
+        "gl": "already"
+       },
+       {
+        "zh": "发布",
+        "py": "fābù",
+        "gl": "to publish / release"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "at / on"
+       },
+       {
+        "zh": "政策观察周报",
+        "py": "Zhèngcè Guānchá Zhōubào",
+        "gl": "Policy Watch Weekly (publication)"
+       },
+       {
+        "zh": "网站",
+        "py": "wǎngzhàn",
+        "gl": "website"
+       },
+       {
+        "zh": "上",
+        "py": "shang",
+        "gl": "on"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 425.87,
+      "end": 433.23
+     }
+    ],
+    [
+     {
+      "zh": "本节目仅用于中文学习与政策观察，不构成任何投资建议。",
+      "en": "This program is for Chinese language learning and policy observation only, and does not constitute any investment advice.",
+      "segments": [
+       {
+        "zh": "本",
+        "py": "běn",
+        "gl": "this"
+       },
+       {
+        "zh": "节目",
+        "py": "jiémù",
+        "gl": "program / show"
+       },
+       {
+        "zh": "仅",
+        "py": "jǐn",
+        "gl": "only"
+       },
+       {
+        "zh": "用于",
+        "py": "yòngyú",
+        "gl": "to be used for"
+       },
+       {
+        "zh": "中文",
+        "py": "zhōngwén",
+        "gl": "Chinese language"
+       },
+       {
+        "zh": "学习",
+        "py": "xuéxí",
+        "gl": "learning / study"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "观察",
+        "py": "guānchá",
+        "gl": "observation"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "不",
+        "py": "bù",
+        "gl": "not"
+       },
+       {
+        "zh": "构成",
+        "py": "gòuchéng",
+        "gl": "to constitute"
+       },
+       {
+        "zh": "任何",
+        "py": "rènhé",
+        "gl": "any"
+       },
+       {
+        "zh": "投资",
+        "py": "tóuzī",
+        "gl": "investment"
+       },
+       {
+        "zh": "建议",
+        "py": "jiànyì",
+        "gl": "advice / suggestion"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 433.82,
+      "end": 439.76
+     },
+     {
+      "zh": "感谢您的收听，我们下周再见。",
+      "en": "Thank you for listening, see you next week.",
+      "segments": [
+       {
+        "zh": "感谢",
+        "py": "gǎnxiè",
+        "gl": "to thank"
+       },
+       {
+        "zh": "您",
+        "py": "nín",
+        "gl": "you (polite)"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "收听",
+        "py": "shōutīng",
+        "gl": "listening"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "我们",
+        "py": "wǒmen",
+        "gl": "we / us"
+       },
+       {
+        "zh": "下周",
+        "py": "xiàzhōu",
+        "gl": "next week"
+       },
+       {
+        "zh": "再见",
+        "py": "zàijiàn",
+        "gl": "goodbye / see you again"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 440.5,
+      "end": 443.84
+     }
+    ]
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "zh": "现代化产业体系",
+   "pinyin": "xiàn dài huà chǎn yè tǐ xì",
+   "en": "modern industrial system",
+   "explain_zh": "以实体经济为核心、依靠科技创新和绿色发展的完整工业网络"
+  },
+  {
+   "zh": "脱实向虚",
+   "pinyin": "tuō shí xiàng xū",
+   "en": "shifting from the real economy to the virtual",
+   "explain_zh": "资金和资源离开实际制造业，过度流向金融或房地产等虚拟领域"
+  },
+  {
+   "zh": "固定资产投资",
+   "pinyin": "gù dìng zī chǎn tóu zī",
+   "en": "fixed-asset investment",
+   "explain_zh": "企业和政府花在厂房、机器、道路等长期资产上的资金"
+  },
+  {
+   "zh": "挂牌督办",
+   "pinyin": "guà pái dū bàn",
+   "en": "listing for supervision",
+   "explain_zh": "上级政府把重大安全隐患公开列出名单，向社会通报并限期整改"
+  },
+  {
+   "zh": "三农",
+   "pinyin": "sān nóng",
+   "en": "agriculture, rural areas and farmers",
+   "explain_zh": "农业、农村和农民这三个领域的总称"
+  },
+  {
+   "zh": "M1和M2剪刀差",
+   "pinyin": "M1 hé M2 jiǎn dāo chà",
+   "en": "M1-M2 scissors gap",
+   "explain_zh": "狭义货币与广义货币增速之间的差距，用来观察社会资金的流动性与活跃度"
+  }
+ ],
+ "id": "2026-12-20",
+ "start": "2026-12-14",
+ "end": "2026-12-20",
+ "by": "gemini-api",
+ "chars": 1742,
+ "items": [
+  "581951eb3209",
+  "e99cc09cb84d",
+  "fe5eed2fb798",
+  "1f196a8b6bc8",
+  "0bc9158978fd",
+  "045c132ffc98",
+  "e9f885c13afe",
+  "c801ad5ea872",
+  "7166cd59c4c5",
+  "9bb24c7a06cf",
+  "59954fc11b4f",
+  "bd5849b2d61d"
+ ],
+ "made": "2026-12-21T10:03",
+ "audio": "podcast/2026-12-20.mp3",
+ "seconds": 444,
+ "bytes": 3551179,
+ "voice": "晓晓 Xiaoxiao",
+ "r2": "https://ssab-audio.stevensirski.workers.dev/cpw/2026-12-20.mp3"
+}
