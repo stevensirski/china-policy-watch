@@ -1,0 +1,33 @@
+Changes in Sales Prices of Commercial Residential Buildings in 70 Medium and Large-sized Cities in October 2026
+2026-11-16 · 国家统计局 NBS data
+https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965836.html
+
+2026/11/16 09:30
+Table 1: Sales Price Indices of Newly Constructed Commercial Residential Buildings in 70 Medium and Large-sized Cities in October 2026
+Table 2: Sales Price Indices of Second-Hand Residential Buildings in 70 Medium and Large-sized Cities in October 2026
+Table 3: Category-based Sales Price Indices of Newly Constructed Commercial Residential Buildings in 70 Medium and Large-sized Cities in October 2026 (I)
+Table 3: Category-based Sales Price Indices of Newly Constructed Commercial Residential Buildings in 70 Medium and Large-sized Cities in October 2026 (II)
+Table 4: Category-based Sales Price Indices of Second-Hand Residential Buildings in 70 Medium and Large-sized Cities in October 2026 (I)
+Table 4: Category-based Sales Price Indices of Second-Hand Residential Buildings in 70 Medium and Large-sized Cities in October 2026 (II)
+1. Scope of Survey: Municipal districts of each city, excluding counties.
+2. Survey Method: The sales price survey of newly constructed commercial residential buildings is a complete enumeration, with basic data adopting the online contract signing data of local real estate administrative departments; the sales price survey of second-hand residential buildings combines key surveys and typical surveys, with basic data sourced from reports submitted by relevant enterprises such as real estate brokerage agencies or housing living service platforms, as well as on-site price collection by survey personnel.
+3. For the calculation method of price indices, please refer to the "Statistical Reporting System for Real Estate Prices".
+4. If a city has no transactions in the current month, the overall price level is deemed to have no change.
+5. In accordance with the provisions of the statistical system, starting from January 2026, the real estate price statistical survey of 70 medium and large-sized cities began using 2025 as the new comparison base period, and the weights of basic categories in each city were adjusted to better reflect changes in the structure of residential sales. According to estimates, the impact of this base period rotation on the monthly year-on-year sales price indices of commercial residential buildings in 70 medium and large-sized cities averaged within 0.03 percentage points.
+Table 1: Sales Price Indices of Newly Constructed Commercial Residential Buildings in 70 Medium and Large-sized Cities in October 2026
+Table 2: Sales Price Indices of Second-Hand Residential Buildings in 70 Medium and Large-sized Cities in October 2026
+Table 3: Category-based Sales Price Indices of Newly Constructed Commercial Residential Buildings in 70 Medium and Large-sized Cities in October 2026 (I)
+Table 3: Category-based Sales Price Indices of Newly Constructed Commercial Residential Buildings in 70 Medium and Large-sized Cities in October 2026 (II)
+Table 4: Category-based Sales Price Indices of Second-Hand Residential Buildings in 70 Medium and Large-sized Cities in October 2026 (I)
+Table 4: Category-based Sales Price Indices of Second-Hand Residential Buildings in 70 Medium and Large-sized Cities in October 2026 (II)
+1. Scope of Survey: Municipal districts of each city, excluding counties.
+2. Survey Method: The sales price survey of newly constructed commercial residential buildings is a complete enumeration, with basic data adopting the online contract signing data of local real estate administrative departments; the sales price survey of second-hand residential buildings combines key surveys and typical surveys, with basic data sourced from reports submitted by relevant enterprises such as real estate brokerage agencies or housing living service platforms, as well as on-site price collection by survey personnel.
+3. For the calculation method of price indices, please refer to the "Statistical Reporting System for Real Estate Prices".
+4. If a city has no transactions in the current month, the overall price level is deemed to have no change.
+5. In accordance with the provisions of the statistical system, starting from January 2026, the real estate price statistical survey of 70 medium and large-sized cities began using 2025 as the new comparison base period, and the weights of basic categories in each city were adjusted to better reflect changes in the structure of residential sales. According to estimates, the impact of this base period rotation on the monthly year-on-year sales price indices of commercial residential buildings in 70 medium and large-sized cities averaged within 0.03 percentage points.
+Copyright: National Bureau of Statistics  Contact Us  Terms of Service  Site Map
+Address: No. 57 Yuetan Nanjie, Xicheng District, Beijing (100826)
+Beijing ICP Filing No. 05034670-2 
+					 Beijing Public Network Security Filing No. 11040102700142
+Website Identification Code bm36000002
+					Contact: 010-68783311-->
