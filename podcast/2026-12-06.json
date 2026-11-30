@@ -1,0 +1,4425 @@
+{
+ "title": "11月采购经理指数持平与基础教育新规发布",
+ "sections": [
+  {
+   "heading": "开场",
+   "paragraphs": [
+    "各位听众朋友，大家好。欢迎收听政策观察周报。",
+    "今天是2026年12月6日。本期节目关注的时间范围是2026年11月30日到12月6日。",
+    "这一周，中国官方发布了11月份的采购经理指数，国家相关部门出台了深入推进基础教育高质量发展的文件，同时金融市场出现了一定程度的回调。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "各位听众朋友，大家好。",
+      "en": "Hello, dear listeners.",
+      "segments": [
+       {
+        "zh": "各位",
+        "py": "gèwèi",
+        "gl": "every / all"
+       },
+       {
+        "zh": "听众",
+        "py": "tīngzhòng",
+        "gl": "listeners / audience"
+       },
+       {
+        "zh": "朋友",
+        "py": "péngyou",
+        "gl": "friends"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "大家",
+        "py": "dàjiā",
+        "gl": "everyone"
+       },
+       {
+        "zh": "好",
+        "py": "hǎo",
+        "gl": "good / hello"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 0.0,
+      "end": 1.81
+     },
+     {
+      "zh": "欢迎收听政策观察周报。",
+      "en": "Welcome to Policy Watch Weekly.",
+      "segments": [
+       {
+        "zh": "欢迎",
+        "py": "huānyíng",
+        "gl": "welcome"
+       },
+       {
+        "zh": "收听",
+        "py": "shōutīng",
+        "gl": "listen to"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "观察",
+        "py": "guānchá",
+        "gl": "watch / observation"
+       },
+       {
+        "zh": "周报",
+        "py": "zhōubào",
+        "gl": "weekly report"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 2.16,
+      "end": 5.08
+     }
+    ],
+    [
+     {
+      "zh": "今天是2026年12月6日。",
+      "en": "Today is December 6, 2026.",
+      "segments": [
+       {
+        "zh": "今天",
+        "py": "jīntiān",
+        "gl": "today"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "2026"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "6"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 5.78,
+      "end": 8.95
+     },
+     {
+      "zh": "本期节目关注的时间范围是2026年11月30日到12月6日。",
+      "en": "The time frame covered in this episode is November 30 to December 6, 2026.",
+      "segments": [
+       {
+        "zh": "本期",
+        "py": "běnqī",
+        "gl": "current issue / this episode"
+       },
+       {
+        "zh": "节目",
+        "py": "jiémù",
+        "gl": "program / show"
+       },
+       {
+        "zh": "关注",
+        "py": "guānzhù",
+        "gl": "focus on"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[attributive particle]"
+       },
+       {
+        "zh": "时间",
+        "py": "shíjiān",
+        "gl": "time"
+       },
+       {
+        "zh": "范围",
+        "py": "fànwéi",
+        "gl": "scope / range"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "2026"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "30"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "到",
+        "py": "dào",
+        "gl": "to"
+       },
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "6"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 9.71,
+      "end": 16.6
+     }
+    ],
+    [
+     {
+      "zh": "这一周，中国官方发布了11月份的采购经理指数，国家相关部门出台了深入推进基础教育高质量发展的文件，同时金融市场出现了一定程度的回调。",
+      "en": "This week, Chinese authorities released the Purchasing Managers' Index for November, relevant national departments rolled out a policy document to advance high-quality development in basic education, and financial markets simultaneously experienced a certain degree of pullback.",
+      "segments": [
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "this"
+       },
+       {
+        "zh": "一周",
+        "py": "yìzhōu",
+        "gl": "week"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "中国",
+        "py": "Zhōngguó",
+        "gl": "China (country)"
+       },
+       {
+        "zh": "官方",
+        "py": "guānfāng",
+        "gl": "official / authorities"
+       },
+       {
+        "zh": "发布",
+        "py": "fābù",
+        "gl": "release / publish"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "[aspect particle]"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月份",
+        "py": "yuèfèn",
+        "gl": "month"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[attributive particle]"
+       },
+       {
+        "zh": "采购经理指数",
+        "py": "cǎigòujīnglǐzhǐshù",
+        "gl": "Purchasing Managers' Index (PMI)"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "国家",
+        "py": "guójiā",
+        "gl": "national / state"
+       },
+       {
+        "zh": "相关",
+        "py": "xiāngguān",
+        "gl": "relevant"
+       },
+       {
+        "zh": "部门",
+        "py": "bùmén",
+        "gl": "departments"
+       },
+       {
+        "zh": "出台",
+        "py": "chūtái",
+        "gl": "introduce / roll out"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "[aspect particle]"
+       },
+       {
+        "zh": "深入",
+        "py": "shēnrù",
+        "gl": "deeply / thoroughly"
+       },
+       {
+        "zh": "推进",
+        "py": "tuījìn",
+        "gl": "advance / promote"
+       },
+       {
+        "zh": "基础教育",
+        "py": "jīchǔjiàoyù",
+        "gl": "basic education"
+       },
+       {
+        "zh": "高质量",
+        "py": "gāozhìliàng",
+        "gl": "high-quality"
+       },
+       {
+        "zh": "发展",
+        "py": "fāzhǎn",
+        "gl": "development"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[attributive particle]"
+       },
+       {
+        "zh": "文件",
+        "py": "wénjiàn",
+        "gl": "document / policy paper"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "同时",
+        "py": "tóngshí",
+        "gl": "at the same time / meanwhile"
+       },
+       {
+        "zh": "金融市场",
+        "py": "jīnróngshìchǎng",
+        "gl": "financial markets"
+       },
+       {
+        "zh": "出现",
+        "py": "chūxiàn",
+        "gl": "appear / experience"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "[aspect particle]"
+       },
+       {
+        "zh": "一定",
+        "py": "yídìng",
+        "gl": "a certain"
+       },
+       {
+        "zh": "程度",
+        "py": "chéngdù",
+        "gl": "degree / extent"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[attributive particle]"
+       },
+       {
+        "zh": "回调",
+        "py": "huítiáo",
+        "gl": "pullback / correction"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 17.31,
+      "end": 33.05
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "本周要闻",
+   "paragraphs": [
+    "第一项重要内容来自国家统计局。11月30日，官方公布了2026年11月的采购经理指数运行情况。首先看制造业采购经理指数，简单来说，这是衡量制造企业生产与经营状况的月度晴雨表。11月份该指数为49.4%，比10月微升0.1个百分点，但连续处于临界点下方。这里的临界点，意思是50%的荣枯线，指数低于50%代表制造业活动处于收缩区间。在细分指标中，生产指数升至50.5%，重新进入扩张区间；但是新订单指数保持在49.4%，指的是反映企业新签订单数量变化的分项指标仍在收缩。这表明工厂生产正在恢复，但终端需求仍然偏弱。非制造业商务活动指数持平在49.7%，其中建筑业新订单指数反弹5.5个百分点，达到45.5%；服务业指数则微跌至49.7%。邮政快递和货币金融服务景气度较高，而零售和房地产行业景气度依然低于50%。另外，非制造业投入品价格指数出现明显下降，表明上游成本压力有所减轻，但工业品出厂价格面临一定通缩压力。综合产出指数为50.0%，正好处于荣枯平衡线。",
+    "第二项重要内容来自宏观政策层面。12月2日，中共中央办公厅和国务院办公厅联合发布了关于深入推进基础教育高质量发展的意见，设定了到2030年和2035年的教育改革目标。文件明确规定，中小学必须每天开设一节体育课，并且确保学生每天综合体育活动时间不少于两小时。为了改善学生身体发育环境，文件要求在全国学校逐步推广可调节高度的课桌椅。在培训规范方面，文件重申了双减政策。可以理解为，这是减轻中小学生作业负担和校外培训负担的监管政策。文件要求继续严格限制学科类校外培训，同时严禁公布考试成绩排名和升学率。方案还提出稳步扩大免费教育范围，并探索延长义务教育年限。面对学龄人口结构的变化，文件要求推行小班化教学。也就是说，通过减少每个班级的学生人数来提升教学质量。此外，文件提出审慎推进人工智能在教学中的应用。该政策对校园体育用品、护眼升降课桌椅和教育数字化企业形成支撑，而校外学科类培训行业继续受到严格监管。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "第一项重要内容来自国家统计局。",
+      "en": "The first major item comes from the National Bureau of Statistics.",
+      "segments": [
+       {
+        "zh": "第一",
+        "py": "dì-yī",
+        "gl": "first"
+       },
+       {
+        "zh": "项",
+        "py": "xiàng",
+        "gl": "item"
+       },
+       {
+        "zh": "重要",
+        "py": "zhòngyào",
+        "gl": "important"
+       },
+       {
+        "zh": "内容",
+        "py": "nèiróng",
+        "gl": "content"
+       },
+       {
+        "zh": "来自",
+        "py": "láizì",
+        "gl": "to come from"
+       },
+       {
+        "zh": "国家统计局",
+        "py": "Guójiā Tǒngjìjú",
+        "gl": "National Bureau of Statistics"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 34.21,
+      "end": 37.27
+     },
+     {
+      "zh": "11月30日，官方公布了2026年11月的采购经理指数运行情况。",
+      "en": "On November 30, official data was released on the performance of the Purchasing Managers' Index for November 2026.",
+      "segments": [
+       {
+        "zh": "11月",
+        "py": "shíyī yuè",
+        "gl": "November"
+       },
+       {
+        "zh": "30",
+        "py": "sānshí",
+        "gl": "30th"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "官方",
+        "py": "guānfāng",
+        "gl": "official"
+       },
+       {
+        "zh": "公布",
+        "py": "gōngbù",
+        "gl": "to announce"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "aspect marker"
+       },
+       {
+        "zh": "2026",
+        "py": "èr líng èr liù",
+        "gl": "2026"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "11月",
+        "py": "shíyī yuè",
+        "gl": "November"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "采购经理指数",
+        "py": "cǎigòu jīnglǐ zhǐshù",
+        "gl": "purchasing managers' index (PMI)"
+       },
+       {
+        "zh": "运行",
+        "py": "yùnxíng",
+        "gl": "operation"
+       },
+       {
+        "zh": "情况",
+        "py": "qíngkuàng",
+        "gl": "situation"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 37.91,
+      "end": 44.75
+     },
+     {
+      "zh": "首先看制造业采购经理指数，简单来说，这是衡量制造企业生产与经营状况的月度晴雨表。",
+      "en": "First, looking at the manufacturing PMI, simply put, this is a monthly barometer measuring the production and operating conditions of manufacturing enterprises.",
+      "segments": [
+       {
+        "zh": "首先",
+        "py": "shǒuxiān",
+        "gl": "first"
+       },
+       {
+        "zh": "看",
+        "py": "kàn",
+        "gl": "to look at"
+       },
+       {
+        "zh": "制造业",
+        "py": "zhìzàoyè",
+        "gl": "manufacturing industry"
+       },
+       {
+        "zh": "采购经理指数",
+        "py": "cǎigòu jīnglǐ zhǐshù",
+        "gl": "purchasing managers' index"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "简单来说",
+        "py": "jiǎndān lái shuō",
+        "gl": "simply put"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "this"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "to be"
+       },
+       {
+        "zh": "衡量",
+        "py": "héngliáng",
+        "gl": "to measure"
+       },
+       {
+        "zh": "制造",
+        "py": "zhìzào",
+        "gl": "manufacturing"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprise"
+       },
+       {
+        "zh": "生产",
+        "py": "shēngchǎn",
+        "gl": "production"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "经营",
+        "py": "jīngyíng",
+        "gl": "operation"
+       },
+       {
+        "zh": "状况",
+        "py": "zhuàngkuàng",
+        "gl": "condition"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "月度",
+        "py": "yuèdù",
+        "gl": "monthly"
+       },
+       {
+        "zh": "晴雨表",
+        "py": "qíngyǔbiǎo",
+        "gl": "barometer"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 45.79,
+      "end": 57.2
+     },
+     {
+      "zh": "11月份该指数为49.4%，比10月微升0.1个百分点，但连续处于临界点下方。",
+      "en": "In November, the index stood at 49.4%, inching up 0.1 percentage points from October, but remaining below the threshold mark.",
+      "segments": [
+       {
+        "zh": "11月",
+        "py": "shíyī yuè",
+        "gl": "November"
+       },
+       {
+        "zh": "份",
+        "py": "fèn",
+        "gl": "month portion"
+       },
+       {
+        "zh": "该",
+        "py": "gāi",
+        "gl": "this"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "to be"
+       },
+       {
+        "zh": "49.4%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "比",
+        "py": "bǐ",
+        "gl": "compared to"
+       },
+       {
+        "zh": "10月",
+        "py": "shí yuè",
+        "gl": "October"
+       },
+       {
+        "zh": "微升",
+        "py": "wēishēng",
+        "gl": "to tick up slightly"
+       },
+       {
+        "zh": "0.1",
+        "py": "líng diǎn yī",
+        "gl": "0.1"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "measure word"
+       },
+       {
+        "zh": "百分点",
+        "py": "bǎifēndiǎn",
+        "gl": "percentage point"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "但",
+        "py": "dàn",
+        "gl": "but"
+       },
+       {
+        "zh": "连续",
+        "py": "liánxù",
+        "gl": "consecutively"
+       },
+       {
+        "zh": "处于",
+        "py": "chǔyú",
+        "gl": "to be in"
+       },
+       {
+        "zh": "临界点",
+        "py": "línjièdiǎn",
+        "gl": "threshold point"
+       },
+       {
+        "zh": "下方",
+        "py": "xiàfāng",
+        "gl": "below"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 57.44,
+      "end": 65.36
+     },
+     {
+      "zh": "这里的临界点，意思是50%的荣枯线，指数低于50%代表制造业活动处于收缩区间。",
+      "en": "The threshold point here refers to the 50% boom-or-bust line; a reading below 50% indicates that manufacturing activity is in contraction territory.",
+      "segments": [
+       {
+        "zh": "这里",
+        "py": "zhèlǐ",
+        "gl": "here"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "临界点",
+        "py": "línjièdiǎn",
+        "gl": "threshold point"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "意思",
+        "py": "yìsi",
+        "gl": "meaning"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "to be"
+       },
+       {
+        "zh": "50%"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "荣枯线",
+        "py": "róngkūxiàn",
+        "gl": "boom-or-bust line"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "低于",
+        "py": "dīyú",
+        "gl": "lower than"
+       },
+       {
+        "zh": "50%"
+       },
+       {
+        "zh": "代表",
+        "py": "dàibiǎo",
+        "gl": "to represent"
+       },
+       {
+        "zh": "制造业",
+        "py": "zhìzàoyè",
+        "gl": "manufacturing"
+       },
+       {
+        "zh": "活动",
+        "py": "huódòng",
+        "gl": "activity"
+       },
+       {
+        "zh": "处于",
+        "py": "chǔyú",
+        "gl": "to be in"
+       },
+       {
+        "zh": "收缩",
+        "py": "shōusuō",
+        "gl": "contraction"
+       },
+       {
+        "zh": "区间",
+        "py": "qūjiān",
+        "gl": "range/territory"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 66.45,
+      "end": 77.93
+     },
+     {
+      "zh": "在细分指标中，生产指数升至50.5%，重新进入扩张区间；",
+      "en": "Among the sub-indices, the production index rose to 50.5%, re-entering expansionary territory;",
+      "segments": [
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "细分",
+        "py": "xìfēn",
+        "gl": "subdivided/breakdown"
+       },
+       {
+        "zh": "指标",
+        "py": "zhǐbiāo",
+        "gl": "indicator"
+       },
+       {
+        "zh": "中",
+        "py": "zhōng",
+        "gl": "among"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "生产",
+        "py": "shēngchǎn",
+        "gl": "production"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "升至",
+        "py": "shēng zhì",
+        "gl": "to rise to"
+       },
+       {
+        "zh": "50.5%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "重新",
+        "py": "chóngxīn",
+        "gl": "again"
+       },
+       {
+        "zh": "进入",
+        "py": "jìnrù",
+        "gl": "to enter"
+       },
+       {
+        "zh": "扩张",
+        "py": "kuòzhāng",
+        "gl": "expansion"
+       },
+       {
+        "zh": "区间",
+        "py": "qūjiān",
+        "gl": "territory"
+       },
+       {
+        "zh": "；"
+       }
+      ],
+      "start": 78.24,
+      "end": 83.48
+     },
+     {
+      "zh": "但是新订单指数保持在49.4%，指的是反映企业新签订单数量变化的分项指标仍在收缩。",
+      "en": "however, the new orders index held at 49.4%, meaning the sub-indicator reflecting changes in new contract volumes remains in contraction.",
+      "segments": [
+       {
+        "zh": "但是",
+        "py": "dànshì",
+        "gl": "but"
+       },
+       {
+        "zh": "新",
+        "py": "xīn",
+        "gl": "new"
+       },
+       {
+        "zh": "订单",
+        "py": "dìngdān",
+        "gl": "order"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "保持",
+        "py": "bǎochí",
+        "gl": "to maintain"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "at"
+       },
+       {
+        "zh": "49.4%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "指的",
+        "py": "zhǐ de",
+        "gl": "what is meant"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "反映",
+        "py": "fǎnyìng",
+        "gl": "to reflect"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprise"
+       },
+       {
+        "zh": "新签",
+        "py": "xīnqiān",
+        "gl": "newly signed"
+       },
+       {
+        "zh": "订单",
+        "py": "dìngdān",
+        "gl": "order"
+       },
+       {
+        "zh": "数量",
+        "py": "shùliàng",
+        "gl": "quantity"
+       },
+       {
+        "zh": "变化",
+        "py": "biànhuà",
+        "gl": "change"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "分项",
+        "py": "fēnxiàng",
+        "gl": "sub-item"
+       },
+       {
+        "zh": "指标",
+        "py": "zhǐbiāo",
+        "gl": "indicator"
+       },
+       {
+        "zh": "仍",
+        "py": "réng",
+        "gl": "still"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in the process of"
+       },
+       {
+        "zh": "收缩",
+        "py": "shōusuō",
+        "gl": "contraction"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 84.59,
+      "end": 95.51
+     },
+     {
+      "zh": "这表明工厂生产正在恢复，但终端需求仍然偏弱。",
+      "en": "This indicates that factory output is recovering, but end demand remains relatively soft.",
+      "segments": [
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "this"
+       },
+       {
+        "zh": "表明",
+        "py": "biǎomíng",
+        "gl": "to indicate"
+       },
+       {
+        "zh": "工厂",
+        "py": "gōngchǎng",
+        "gl": "factory"
+       },
+       {
+        "zh": "生产",
+        "py": "shēngchǎn",
+        "gl": "production"
+       },
+       {
+        "zh": "正在",
+        "py": "zhèngzài",
+        "gl": "in the process of"
+       },
+       {
+        "zh": "恢复",
+        "py": "huìfù",
+        "gl": "to recover"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "但",
+        "py": "dàn",
+        "gl": "but"
+       },
+       {
+        "zh": "终端",
+        "py": "zhōngduān",
+        "gl": "end/terminal"
+       },
+       {
+        "zh": "需求",
+        "py": "xūqiú",
+        "gl": "demand"
+       },
+       {
+        "zh": "仍然",
+        "py": "réngrán",
+        "gl": "still"
+       },
+       {
+        "zh": "偏",
+        "py": "piān",
+        "gl": "somewhat"
+       },
+       {
+        "zh": "弱",
+        "py": "ruò",
+        "gl": "weak"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 95.91,
+      "end": 100.82
+     },
+     {
+      "zh": "非制造业商务活动指数持平在49.7%，其中建筑业新订单指数反弹5.5个百分点，达到45.5%；",
+      "en": "The non-manufacturing business activity index held flat at 49.7%, with the construction new orders index rebounding 5.5 percentage points to 45.5%;",
+      "segments": [
+       {
+        "zh": "非制造业",
+        "py": "fēizhìzàoyè",
+        "gl": "non-manufacturing sector"
+       },
+       {
+        "zh": "商务",
+        "py": "shāngwù",
+        "gl": "business"
+       },
+       {
+        "zh": "活动",
+        "py": "huódòng",
+        "gl": "activity"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "持平",
+        "py": "chípíng",
+        "gl": "to hold flat"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "at"
+       },
+       {
+        "zh": "49.7%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "其中",
+        "py": "qízhōng",
+        "gl": "among which"
+       },
+       {
+        "zh": "建筑业",
+        "py": "jiànzhùyè",
+        "gl": "construction industry"
+       },
+       {
+        "zh": "新",
+        "py": "xīn",
+        "gl": "new"
+       },
+       {
+        "zh": "订单",
+        "py": "dìngdān",
+        "gl": "order"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "反弹",
+        "py": "fǎntán",
+        "gl": "to rebound"
+       },
+       {
+        "zh": "5.5",
+        "py": "wǔ diǎn wǔ",
+        "gl": "5.5"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "measure word"
+       },
+       {
+        "zh": "百分点",
+        "py": "bǎifēndiǎn",
+        "gl": "percentage point"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "达到",
+        "py": "dádào",
+        "gl": "to reach"
+       },
+       {
+        "zh": "45.5%"
+       },
+       {
+        "zh": "；"
+       }
+      ],
+      "start": 102.21,
+      "end": 113.44
+     },
+     {
+      "zh": "服务业指数则微跌至49.7%。",
+      "en": "while the services index dipped slightly to 49.7%.",
+      "segments": [
+       {
+        "zh": "服务业",
+        "py": "fúwùyè",
+        "gl": "service sector"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "则",
+        "py": "zé",
+        "gl": "on the other hand"
+       },
+       {
+        "zh": "微跌",
+        "py": "wēidiē",
+        "gl": "to dip slightly"
+       },
+       {
+        "zh": "至",
+        "py": "zhì",
+        "gl": "to"
+       },
+       {
+        "zh": "49.7%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 114.54,
+      "end": 117.95
+     },
+     {
+      "zh": "邮政快递和货币金融服务景气度较高，而零售和房地产行业景气度依然低于50%。",
+      "en": "Postal courier and monetary financial services showed higher prosperity, whereas retail and real estate remained below 50%.",
+      "segments": [
+       {
+        "zh": "邮政",
+        "py": "yóuzhèng",
+        "gl": "postal"
+       },
+       {
+        "zh": "快递",
+        "py": "kuàidì",
+        "gl": "express delivery"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "货币",
+        "py": "huòbì",
+        "gl": "monetary"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "financial"
+       },
+       {
+        "zh": "服务",
+        "py": "fúwù",
+        "gl": "service"
+       },
+       {
+        "zh": "景气度",
+        "py": "jǐngqìdù",
+        "gl": "prosperity/sentiment level"
+       },
+       {
+        "zh": "较高",
+        "py": "jiàogāo",
+        "gl": "relatively high"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "而",
+        "py": "ér",
+        "gl": "while"
+       },
+       {
+        "zh": "零售",
+        "py": "língshòu",
+        "gl": "retail"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "房地产",
+        "py": "fángdìchǎn",
+        "gl": "real estate"
+       },
+       {
+        "zh": "行业",
+        "py": "hángyè",
+        "gl": "industry"
+       },
+       {
+        "zh": "景气度",
+        "py": "jǐngqìdù",
+        "gl": "sentiment level"
+       },
+       {
+        "zh": "依然",
+        "py": "yīrán",
+        "gl": "still"
+       },
+       {
+        "zh": "低于",
+        "py": "dīyú",
+        "gl": "below"
+       },
+       {
+        "zh": "50%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 119.15,
+      "end": 127.41
+     },
+     {
+      "zh": "另外，非制造业投入品价格指数出现明显下降，表明上游成本压力有所减轻，但工业品出厂价格面临一定通缩压力。",
+      "en": "In addition, the input price index for non-manufacturing dropped noticeably, indicating that upstream cost pressures have eased somewhat, though factory-gate prices still face certain deflationary pressures.",
+      "segments": [
+       {
+        "zh": "另外",
+        "py": "lìngwài",
+        "gl": "in addition"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "非制造业",
+        "py": "fēizhìzàoyè",
+        "gl": "non-manufacturing"
+       },
+       {
+        "zh": "投入品",
+        "py": "tóurùpǐn",
+        "gl": "input goods"
+       },
+       {
+        "zh": "价格",
+        "py": "jiàgé",
+        "gl": "price"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "出现",
+        "py": "chūxiàn",
+        "gl": "to show"
+       },
+       {
+        "zh": "明显",
+        "py": "míngxiǎn",
+        "gl": "obvious"
+       },
+       {
+        "zh": "下降",
+        "py": "xiàjiàng",
+        "gl": "decline"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "表明",
+        "py": "biǎomíng",
+        "gl": "to indicate"
+       },
+       {
+        "zh": "上游",
+        "py": "shàngyóu",
+        "gl": "upstream"
+       },
+       {
+        "zh": "成本",
+        "py": "chéngběn",
+        "gl": "cost"
+       },
+       {
+        "zh": "压力",
+        "py": "yālì",
+        "gl": "pressure"
+       },
+       {
+        "zh": "有所",
+        "py": "yǒusuǒ",
+        "gl": "somewhat"
+       },
+       {
+        "zh": "减轻",
+        "py": "jiǎnqīng",
+        "gl": "to ease"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "但",
+        "py": "dàn",
+        "gl": "but"
+       },
+       {
+        "zh": "工业品",
+        "py": "gōngyèpǐn",
+        "gl": "industrial goods"
+       },
+       {
+        "zh": "出厂",
+        "py": "chūchǎng",
+        "gl": "ex-factory/factory gate"
+       },
+       {
+        "zh": "价格",
+        "py": "jiàgé",
+        "gl": "price"
+       },
+       {
+        "zh": "面临",
+        "py": "miànlín",
+        "gl": "to face"
+       },
+       {
+        "zh": "一定",
+        "py": "yídìng",
+        "gl": "a certain degree of"
+       },
+       {
+        "zh": "通缩",
+        "py": "tōngsuō",
+        "gl": "deflation"
+       },
+       {
+        "zh": "压力",
+        "py": "yālì",
+        "gl": "pressure"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 128.71,
+      "end": 140.59
+     },
+     {
+      "zh": "综合产出指数为50.0%，正好处于荣枯平衡线。",
+      "en": "The composite output index came in at 50.0%, sitting right on the boom-and-bust balance line.",
+      "segments": [
+       {
+        "zh": "综合",
+        "py": "zōnghé",
+        "gl": "composite"
+       },
+       {
+        "zh": "产出",
+        "py": "chǎnchū",
+        "gl": "output"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "to be"
+       },
+       {
+        "zh": "50.0%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "正好",
+        "py": "zhènghǎo",
+        "gl": "exactly"
+       },
+       {
+        "zh": "处于",
+        "py": "chǔyú",
+        "gl": "to be in"
+       },
+       {
+        "zh": "荣枯",
+        "py": "róngkū",
+        "gl": "boom-and-bust"
+       },
+       {
+        "zh": "平衡线",
+        "py": "pínghéngxiàn",
+        "gl": "balance line"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 141.84,
+      "end": 147.55
+     }
+    ],
+    [
+     {
+      "zh": "第二项重要内容来自宏观政策层面。",
+      "en": "The second major item comes from the macro policy arena.",
+      "segments": [
+       {
+        "zh": "第二",
+        "py": "dì-èr",
+        "gl": "second"
+       },
+       {
+        "zh": "项",
+        "py": "xiàng",
+        "gl": "item"
+       },
+       {
+        "zh": "重要",
+        "py": "zhòngyào",
+        "gl": "important"
+       },
+       {
+        "zh": "内容",
+        "py": "nèiróng",
+        "gl": "content"
+       },
+       {
+        "zh": "来自",
+        "py": "láizì",
+        "gl": "to come from"
+       },
+       {
+        "zh": "宏观",
+        "py": "hóngguān",
+        "gl": "macro"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "层面",
+        "py": "céngmiàn",
+        "gl": "level/dimension"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 148.26,
+      "end": 151.88
+     },
+     {
+      "zh": "12月2日，中共中央办公厅和国务院办公厅联合发布了关于深入推进基础教育高质量发展的意见，设定了到2030年和2035年的教育改革目标。",
+      "en": "On December 2, the General Office of the CPC Central Committee and the General Office of the State Council jointly issued opinions on deepening the high-quality development of basic education, setting educational reform targets for 2030 and 2035.",
+      "segments": [
+       {
+        "zh": "12月",
+        "py": "shí'èr yuè",
+        "gl": "December"
+       },
+       {
+        "zh": "2",
+        "py": "èr",
+        "gl": "2nd"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "中共中央办公厅",
+        "py": "Zhōnggòng Zhōngyāng Bàngōngtīng",
+        "gl": "General Office of the CPC Central Committee"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "国务院办公厅",
+        "py": "Guówùyuàn Bàngōngtīng",
+        "gl": "General Office of the State Council"
+       },
+       {
+        "zh": "联合",
+        "py": "liánhé",
+        "gl": "jointly"
+       },
+       {
+        "zh": "发布",
+        "py": "fābù",
+        "gl": "to issue"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "aspect marker"
+       },
+       {
+        "zh": "关于",
+        "py": "guānyú",
+        "gl": "regarding"
+       },
+       {
+        "zh": "深入",
+        "py": "shēnrù",
+        "gl": "in-depth"
+       },
+       {
+        "zh": "推进",
+        "py": "tuījìn",
+        "gl": "to advance"
+       },
+       {
+        "zh": "基础教育",
+        "py": "jīchǔ jiàoyù",
+        "gl": "basic education"
+       },
+       {
+        "zh": "高质量",
+        "py": "gāo zhìliàng",
+        "gl": "high-quality"
+       },
+       {
+        "zh": "发展",
+        "py": "fāzhǎn",
+        "gl": "development"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "意见",
+        "py": "yìjiàn",
+        "gl": "opinions/guidelines"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "设定",
+        "py": "shèdìng",
+        "gl": "to set"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "aspect marker"
+       },
+       {
+        "zh": "到",
+        "py": "dào",
+        "gl": "by"
+       },
+       {
+        "zh": "2030",
+        "py": "èr líng sān líng",
+        "gl": "2030"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "2035",
+        "py": "èr líng sān wǔ",
+        "gl": "2035"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "教育",
+        "py": "jiàoyù",
+        "gl": "education"
+       },
+       {
+        "zh": "改革",
+        "py": "gǎigé",
+        "gl": "reform"
+       },
+       {
+        "zh": "目标",
+        "py": "mùbiāo",
+        "gl": "target"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 152.02,
+      "end": 168.0
+     },
+     {
+      "zh": "文件明确规定，中小学必须每天开设一节体育课，并且确保学生每天综合体育活动时间不少于两小时。",
+      "en": "The document explicitly stipulates that primary and secondary schools must hold one physical education class every day and ensure students have no less than two hours of overall sports activity daily.",
+      "segments": [
+       {
+        "zh": "文件",
+        "py": "wénjiàn",
+        "gl": "document"
+       },
+       {
+        "zh": "明确",
+        "py": "míngquè",
+        "gl": "explicitly"
+       },
+       {
+        "zh": "规定",
+        "py": "guīdìng",
+        "gl": "to stipulate"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "中小学",
+        "py": "zhōng-xiǎoxué",
+        "gl": "primary and secondary schools"
+       },
+       {
+        "zh": "必须",
+        "py": "bìxū",
+        "gl": "must"
+       },
+       {
+        "zh": "每天",
+        "py": "měitiān",
+        "gl": "every day"
+       },
+       {
+        "zh": "开设",
+        "py": "kāishè",
+        "gl": "to offer/schedule"
+       },
+       {
+        "zh": "一",
+        "py": "yī",
+        "gl": "one"
+       },
+       {
+        "zh": "节",
+        "py": "jié",
+        "gl": "class period"
+       },
+       {
+        "zh": "体育课",
+        "py": "tǐyùkè",
+        "gl": "PE class"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "并且",
+        "py": "bìngqiě",
+        "gl": "and"
+       },
+       {
+        "zh": "确保",
+        "py": "quèbǎo",
+        "gl": "to ensure"
+       },
+       {
+        "zh": "学生",
+        "py": "xuésheng",
+        "gl": "student"
+       },
+       {
+        "zh": "每天",
+        "py": "měitiān",
+        "gl": "every day"
+       },
+       {
+        "zh": "综合",
+        "py": "zōnghé",
+        "gl": "comprehensive/total"
+       },
+       {
+        "zh": "体育",
+        "py": "tǐyù",
+        "gl": "sports/physical"
+       },
+       {
+        "zh": "活动",
+        "py": "huódòng",
+        "gl": "activity"
+       },
+       {
+        "zh": "时间",
+        "py": "shíjiān",
+        "gl": "time"
+       },
+       {
+        "zh": "不少于",
+        "py": "bù shǎoyú",
+        "gl": "no less than"
+       },
+       {
+        "zh": "两",
+        "py": "liǎng",
+        "gl": "two"
+       },
+       {
+        "zh": "小时",
+        "py": "xiǎoshí",
+        "gl": "hour"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 168.99,
+      "end": 180.14
+     },
+     {
+      "zh": "为了改善学生身体发育环境，文件要求在全国学校逐步推广可调节高度的课桌椅。",
+      "en": "To improve the physical development environment for students, the document calls for the nationwide rollout of height-adjustable desks and chairs in schools.",
+      "segments": [
+       {
+        "zh": "为了",
+        "py": "wèile",
+        "gl": "in order to"
+       },
+       {
+        "zh": "改善",
+        "py": "gǎishàn",
+        "gl": "to improve"
+       },
+       {
+        "zh": "学生",
+        "py": "xuésheng",
+        "gl": "student"
+       },
+       {
+        "zh": "身体",
+        "py": "shēntǐ",
+        "gl": "body/physical"
+       },
+       {
+        "zh": "发育",
+        "py": "fāyù",
+        "gl": "development/growth"
+       },
+       {
+        "zh": "环境",
+        "py": "huánjìng",
+        "gl": "environment"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "文件",
+        "py": "wénjiàn",
+        "gl": "document"
+       },
+       {
+        "zh": "要求",
+        "py": "yāoqiú",
+        "gl": "to require"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "全国",
+        "py": "quánguó",
+        "gl": "nationwide"
+       },
+       {
+        "zh": "学校",
+        "py": "xuéxiào",
+        "gl": "school"
+       },
+       {
+        "zh": "逐步",
+        "py": "zhúbù",
+        "gl": "gradually"
+       },
+       {
+        "zh": "推广",
+        "py": "tuīguǎng",
+        "gl": "to popularize/promote"
+       },
+       {
+        "zh": "可调节",
+        "py": "kě tiáojié",
+        "gl": "adjustable"
+       },
+       {
+        "zh": "高度",
+        "py": "gāodù",
+        "gl": "height"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "课桌椅",
+        "py": "kèzhuōyǐ",
+        "gl": "desks and chairs"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 180.4,
+      "end": 188.94
+     },
+     {
+      "zh": "在培训规范方面，文件重申了双减政策。",
+      "en": "On the regulation of tutoring, the document reiterated the 'Double Reduction' policy.",
+      "segments": [
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "培训",
+        "py": "péixùn",
+        "gl": "tutoring/training"
+       },
+       {
+        "zh": "规范",
+        "py": "guīfàn",
+        "gl": "regulation/standardization"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "aspect"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "文件",
+        "py": "wénjiàn",
+        "gl": "document"
+       },
+       {
+        "zh": "重申",
+        "py": "chóngshēn",
+        "gl": "to reiterate"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "aspect marker"
+       },
+       {
+        "zh": "双减政策",
+        "py": "shuāngjiǎn zhèngcè",
+        "gl": "Double Reduction policy"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 190.07,
+      "end": 194.24
+     },
+     {
+      "zh": "可以理解为，这是减轻中小学生作业负担和校外培训负担的监管政策。",
+      "en": "This can be understood as regulatory policy aimed at easing both homework burdens and off-campus tutoring burdens on primary and secondary school students.",
+      "segments": [
+       {
+        "zh": "可以",
+        "py": "kěyǐ",
+        "gl": "can"
+       },
+       {
+        "zh": "理解",
+        "py": "lǐjiě",
+        "gl": "to understand"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "as"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "this"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "to be"
+       },
+       {
+        "zh": "减轻",
+        "py": "jiǎnqīng",
+        "gl": "to lighten/reduce"
+       },
+       {
+        "zh": "中小学生",
+        "py": "zhōng-xiǎoxuéshēng",
+        "gl": "primary and secondary students"
+       },
+       {
+        "zh": "作业",
+        "py": "zuòyè",
+        "gl": "homework"
+       },
+       {
+        "zh": "负担",
+        "py": "fùdān",
+        "gl": "burden"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "校外",
+        "py": "xiàowài",
+        "gl": "off-campus"
+       },
+       {
+        "zh": "培训",
+        "py": "péixùn",
+        "gl": "tutoring"
+       },
+       {
+        "zh": "负担",
+        "py": "fùdān",
+        "gl": "burden"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "监管",
+        "py": "jiānguǎn",
+        "gl": "regulatory"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 194.38,
+      "end": 201.98
+     },
+     {
+      "zh": "文件要求继续严格限制学科类校外培训，同时严禁公布考试成绩排名和升学率。",
+      "en": "The document requires continuing strict restrictions on academic off-campus tutoring, while strictly forbidding the release of exam rankings and graduation rates.",
+      "segments": [
+       {
+        "zh": "文件",
+        "py": "wénjiàn",
+        "gl": "document"
+       },
+       {
+        "zh": "要求",
+        "py": "yāoqiú",
+        "gl": "to require"
+       },
+       {
+        "zh": "继续",
+        "py": "jìxù",
+        "gl": "to continue"
+       },
+       {
+        "zh": "严格",
+        "py": "yángé",
+        "gl": "strictly"
+       },
+       {
+        "zh": "限制",
+        "py": "xiànzhì",
+        "gl": "to restrict"
+       },
+       {
+        "zh": "学科类",
+        "py": "xuékèlèi",
+        "gl": "academic subject category"
+       },
+       {
+        "zh": "校外",
+        "py": "xiàowài",
+        "gl": "off-campus"
+       },
+       {
+        "zh": "培训",
+        "py": "péixùn",
+        "gl": "tutoring"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "同时",
+        "py": "tóngshí",
+        "gl": "at the same time"
+       },
+       {
+        "zh": "严禁",
+        "py": "yánjìn",
+        "gl": "strictly prohibit"
+       },
+       {
+        "zh": "公布",
+        "py": "gōngbù",
+        "gl": "to publish"
+       },
+       {
+        "zh": "考试",
+        "py": "kǎoshì",
+        "gl": "exam"
+       },
+       {
+        "zh": "成绩",
+        "py": "chéngjì",
+        "gl": "score/grade"
+       },
+       {
+        "zh": "排名",
+        "py": "páimíng",
+        "gl": "ranking"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "升学率",
+        "py": "shēngxuélǜ",
+        "gl": "advancement rate"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 202.19,
+      "end": 210.4
+     },
+     {
+      "zh": "方案还提出稳步扩大免费教育范围，并探索延长义务教育年限。",
+      "en": "The plan also proposed steadily expanding the scope of free education and exploring the extension of compulsory education years.",
+      "segments": [
+       {
+        "zh": "方案",
+        "py": "fāng'àn",
+        "gl": "plan/scheme"
+       },
+       {
+        "zh": "还",
+        "py": "hái",
+        "gl": "also"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "to propose"
+       },
+       {
+        "zh": "稳步",
+        "py": "wěnbù",
+        "gl": "steadily"
+       },
+       {
+        "zh": "扩大",
+        "py": "kuòdà",
+        "gl": "to expand"
+       },
+       {
+        "zh": "免费教育",
+        "py": "miǎnfèi jiàoyù",
+        "gl": "free education"
+       },
+       {
+        "zh": "范围",
+        "py": "fànwéi",
+        "gl": "scope"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "并",
+        "py": "bìng",
+        "gl": "and"
+       },
+       {
+        "zh": "探索",
+        "py": "tànsuǒ",
+        "gl": "to explore"
+       },
+       {
+        "zh": "延长",
+        "py": "yáncháng",
+        "gl": "to extend"
+       },
+       {
+        "zh": "义务教育",
+        "py": "yìwù jiàoyù",
+        "gl": "compulsory education"
+       },
+       {
+        "zh": "年限",
+        "py": "niánxiàn",
+        "gl": "duration/years"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 211.76,
+      "end": 218.45
+     },
+     {
+      "zh": "面对学龄人口结构的变化，文件要求推行小班化教学。",
+      "en": "In response to shifts in the school-age population structure, the document calls for implementing small-class teaching.",
+      "segments": [
+       {
+        "zh": "面对",
+        "py": "miànduì",
+        "gl": "facing"
+       },
+       {
+        "zh": "学龄人口",
+        "py": "xuélíng rénkǒu",
+        "gl": "school-age population"
+       },
+       {
+        "zh": "结构",
+        "py": "jiégòu",
+        "gl": "structure"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "变化",
+        "py": "biànhuà",
+        "gl": "change"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "文件",
+        "py": "wénjiàn",
+        "gl": "document"
+       },
+       {
+        "zh": "要求",
+        "py": "yāoqiú",
+        "gl": "to require"
+       },
+       {
+        "zh": "推行",
+        "py": "tuīxíng",
+        "gl": "to implement"
+       },
+       {
+        "zh": "小班化",
+        "py": "xiǎobānhuà",
+        "gl": "small-class"
+       },
+       {
+        "zh": "教学",
+        "py": "jiàoxué",
+        "gl": "teaching"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 219.32,
+      "end": 224.8
+     },
+     {
+      "zh": "也就是说，通过减少每个班级的学生人数来提升教学质量。",
+      "en": "That is to say, improving instructional quality by reducing the number of students in each class.",
+      "segments": [
+       {
+        "zh": "也就是说",
+        "py": "yějiùshìshuō",
+        "gl": "that is to say"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "通过",
+        "py": "tōngguò",
+        "gl": "by means of"
+       },
+       {
+        "zh": "减少",
+        "py": "jiǎnshǎo",
+        "gl": "reducing"
+       },
+       {
+        "zh": "每个",
+        "py": "měi gè",
+        "gl": "each"
+       },
+       {
+        "zh": "班级",
+        "py": "bānjí",
+        "gl": "class"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "学生",
+        "py": "xuésheng",
+        "gl": "student"
+       },
+       {
+        "zh": "人数",
+        "py": "rénshù",
+        "gl": "headcount"
+       },
+       {
+        "zh": "来",
+        "py": "lái",
+        "gl": "in order to"
+       },
+       {
+        "zh": "提升",
+        "py": "tíshēng",
+        "gl": "to enhance"
+       },
+       {
+        "zh": "教学",
+        "py": "jiàoxué",
+        "gl": "teaching"
+       },
+       {
+        "zh": "质量",
+        "py": "zhìliàng",
+        "gl": "quality"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 225.29,
+      "end": 230.89
+     },
+     {
+      "zh": "此外，文件提出审慎推进人工智能在教学中的应用。",
+      "en": "In addition, the document proposes prudently advancing the application of artificial intelligence in instruction.",
+      "segments": [
+       {
+        "zh": "此外",
+        "py": "cǐwài",
+        "gl": "in addition"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "文件",
+        "py": "wénjiàn",
+        "gl": "document"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "to propose"
+       },
+       {
+        "zh": "审慎",
+        "py": "shěnshèn",
+        "gl": "prudently"
+       },
+       {
+        "zh": "推进",
+        "py": "tuījìn",
+        "gl": "to advance"
+       },
+       {
+        "zh": "人工智能",
+        "py": "réngōng zhìnéng",
+        "gl": "artificial intelligence"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "教学",
+        "py": "jiàoxué",
+        "gl": "teaching"
+       },
+       {
+        "zh": "中",
+        "py": "zhōng",
+        "gl": "in"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "应用",
+        "py": "yìngyòng",
+        "gl": "application"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 231.95,
+      "end": 237.15
+     },
+     {
+      "zh": "该政策对校园体育用品、护眼升降课桌椅和教育数字化企业形成支撑，而校外学科类培训行业继续受到严格监管。",
+      "en": "The policy provides support for campus sports goods, eye-protecting height-adjustable desks, and digital education enterprises, while academic off-campus tutoring remains under strict supervision.",
+      "segments": [
+       {
+        "zh": "该",
+        "py": "gāi",
+        "gl": "this"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "对",
+        "py": "duì",
+        "gl": "for/toward"
+       },
+       {
+        "zh": "校园",
+        "py": "xiàoyuán",
+        "gl": "campus"
+       },
+       {
+        "zh": "体育用品",
+        "py": "tǐyù yòngpǐn",
+        "gl": "sports goods"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "护眼",
+        "py": "hùyǎn",
+        "gl": "eye-protecting"
+       },
+       {
+        "zh": "升降",
+        "py": "shēngjiàng",
+        "gl": "height-adjustable"
+       },
+       {
+        "zh": "课桌椅",
+        "py": "kèzhuōyǐ",
+        "gl": "desks and chairs"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "教育",
+        "py": "jiàoyù",
+        "gl": "education"
+       },
+       {
+        "zh": "数字化",
+        "py": "shùzìhuà",
+        "gl": "digitalization"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprise"
+       },
+       {
+        "zh": "形成",
+        "py": "xíngchéng",
+        "gl": "to form"
+       },
+       {
+        "zh": "支撑",
+        "py": "zhīchēng",
+        "gl": "support"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "而",
+        "py": "ér",
+        "gl": "while"
+       },
+       {
+        "zh": "校外",
+        "py": "xiàowài",
+        "gl": "off-campus"
+       },
+       {
+        "zh": "学科类",
+        "py": "xuékèlèi",
+        "gl": "academic subject category"
+       },
+       {
+        "zh": "培训",
+        "py": "péixùn",
+        "gl": "tutoring"
+       },
+       {
+        "zh": "行业",
+        "py": "hángyè",
+        "gl": "industry"
+       },
+       {
+        "zh": "继续",
+        "py": "jìxù",
+        "gl": "to continue"
+       },
+       {
+        "zh": "受到",
+        "py": "shòudào",
+        "gl": "to receive/be subject to"
+       },
+       {
+        "zh": "严格",
+        "py": "yángé",
+        "gl": "strict"
+       },
+       {
+        "zh": "监管",
+        "py": "jiānguǎn",
+        "gl": "supervision/regulation"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 237.51,
+      "end": 250.28
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "市场一周",
+   "paragraphs": [
+    "接下来关注本周的股票市场和宏观金融数据。",
+    "在股票市场方面，代表大盘蓝筹股的沪深300指数本周出现下跌。指数从周初的4063点回落到4006点，全周累计下跌1.4%。",
+    "在货币流动性方面，10月份中国狭义货币增速为4.4%，广义货币增速为7.1%，两者的增速差为负2.7个百分点。通常情况下，这种负向剪刀差表明较多资金停留在定期存款中，企业日常经营中的资金活跃程度相对较低。",
+    "在信贷规模方面，10月份新增人民币贷款减少了5846亿元。这一读数通常反映出实体经济在该月份的借贷意愿有所收缩。",
+    "在债券市场方面，10年期国债收益率在12月4日降至1.56%。通常来说，长期国债收益率处于低位，显示出市场资金偏好避险资产，同时也反映出对长期经济增长和通胀水平的预期较为平淡。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "接下来关注本周的股票市场和宏观金融数据。",
+      "en": "Next, let's look at this week's stock market and macroeconomic financial data.",
+      "segments": [
+       {
+        "zh": "接下来",
+        "py": "jiēxiàlái",
+        "gl": "next"
+       },
+       {
+        "zh": "关注",
+        "py": "guānzhù",
+        "gl": "pay attention to"
+       },
+       {
+        "zh": "本周",
+        "py": "běnzhōu",
+        "gl": "this week"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "股票市场",
+        "py": "gǔpiào shìchǎng",
+        "gl": "stock market"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "宏观",
+        "py": "hóngguān",
+        "gl": "macroeconomic"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "financial"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 251.45,
+      "end": 256.27
+     }
+    ],
+    [
+     {
+      "zh": "在股票市场方面，代表大盘蓝筹股的沪深300指数本周出现下跌。",
+      "en": "In terms of the stock market, the CSI 300 Index, representing large-cap blue-chip stocks, fell this week.",
+      "segments": [
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "股票市场",
+        "py": "gǔpiào shìchǎng",
+        "gl": "stock market"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "aspect"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "代表",
+        "py": "dàibiǎo",
+        "gl": "represent"
+       },
+       {
+        "zh": "大盘",
+        "py": "dàpán",
+        "gl": "broad market"
+       },
+       {
+        "zh": "蓝筹股",
+        "py": "lánchóugǔ",
+        "gl": "blue-chip stocks"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "沪深300指数",
+        "py": "Hù Shēn sānbǎi zhǐshù",
+        "gl": "CSI 300 Index"
+       },
+       {
+        "zh": "本周",
+        "py": "běnzhōu",
+        "gl": "this week"
+       },
+       {
+        "zh": "出现",
+        "py": "chūxiàn",
+        "gl": "show"
+       },
+       {
+        "zh": "下跌",
+        "py": "xiàdiē",
+        "gl": "decline"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 256.98,
+      "end": 264.76
+     },
+     {
+      "zh": "指数从周初的4063点回落到4006点，全周累计下跌1.4%。",
+      "en": "The index fell back from 4,063 points at the beginning of the week to 4,006 points, marking a cumulative weekly decline of 1.4%.",
+      "segments": [
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "从",
+        "py": "cóng",
+        "gl": "from"
+       },
+       {
+        "zh": "周初",
+        "py": "zhōuchū",
+        "gl": "beginning of the week"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "4063"
+       },
+       {
+        "zh": "点",
+        "py": "diǎn",
+        "gl": "points"
+       },
+       {
+        "zh": "回落",
+        "py": "huíluò",
+        "gl": "fall back"
+       },
+       {
+        "zh": "到",
+        "py": "dào",
+        "gl": "to"
+       },
+       {
+        "zh": "4006"
+       },
+       {
+        "zh": "点",
+        "py": "diǎn",
+        "gl": "points"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "全周",
+        "py": "quánzhōu",
+        "gl": "whole week"
+       },
+       {
+        "zh": "累计",
+        "py": "lěijì",
+        "gl": "accumulate"
+       },
+       {
+        "zh": "下跌",
+        "py": "xiàdiē",
+        "gl": "drop"
+       },
+       {
+        "zh": "1.4%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 265.52,
+      "end": 273.92
+     }
+    ],
+    [
+     {
+      "zh": "在货币流动性方面，10月份中国狭义货币增速为4.4%，广义货币增速为7.1%，两者的增速差为负2.7个百分点。",
+      "en": "In terms of monetary liquidity, China's M1 (narrow money) growth rate was 4.4% in October, while M2 (broad money) growth was 7.1%, resulting in a growth differential of negative 2.7 percentage points.",
+      "segments": [
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "货币",
+        "py": "huòbì",
+        "gl": "monetary"
+       },
+       {
+        "zh": "流动性",
+        "py": "liúdòngxìng",
+        "gl": "liquidity"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "aspect"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "10月份",
+        "py": "shíyuè fèn",
+        "gl": "October"
+       },
+       {
+        "zh": "中国",
+        "py": "Zhōngguó",
+        "gl": "China"
+       },
+       {
+        "zh": "狭义货币",
+        "py": "xiáyì huòbì",
+        "gl": "M1 (narrow money)"
+       },
+       {
+        "zh": "增速",
+        "py": "zēngsù",
+        "gl": "growth rate"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "be"
+       },
+       {
+        "zh": "4.4%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "广义货币",
+        "py": "guǎngyì huòbì",
+        "gl": "M2 (broad money)"
+       },
+       {
+        "zh": "增速",
+        "py": "zēngsù",
+        "gl": "growth rate"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "be"
+       },
+       {
+        "zh": "7.1%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "两者",
+        "py": "liǎngzhě",
+        "gl": "both"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "增速差",
+        "py": "zēngsù chā",
+        "gl": "growth rate spread"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "be"
+       },
+       {
+        "zh": "负",
+        "py": "fù",
+        "gl": "negative"
+       },
+       {
+        "zh": "2.7"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "(measure word)"
+       },
+       {
+        "zh": "百分点",
+        "py": "bǎifēndiǎn",
+        "gl": "percentage points"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 274.62,
+      "end": 288.27
+     },
+     {
+      "zh": "通常情况下，这种负向剪刀差表明较多资金停留在定期存款中，企业日常经营中的资金活跃程度相对较低。",
+      "en": "Generally speaking, this negative scissor gap indicates that a relatively large amount of capital remains in time deposits, and the level of capital activity in enterprises' daily operations is relatively low.",
+      "segments": [
+       {
+        "zh": "通常",
+        "py": "tōngcháng",
+        "gl": "usually"
+       },
+       {
+        "zh": "情况",
+        "py": "qíngkuàng",
+        "gl": "situation"
+       },
+       {
+        "zh": "下",
+        "py": "xià",
+        "gl": "under"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "这种",
+        "py": "zhèzhǒng",
+        "gl": "this kind of"
+       },
+       {
+        "zh": "负向剪刀差",
+        "py": "fùxiàng jiǎndāochā",
+        "gl": "negative scissor gap"
+       },
+       {
+        "zh": "表明",
+        "py": "biǎomíng",
+        "gl": "indicate"
+       },
+       {
+        "zh": "较多",
+        "py": "jiàoduō",
+        "gl": "relatively more"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "停留",
+        "py": "tíngliú",
+        "gl": "stay"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "定期存款",
+        "py": "dìngqī cúnkuǎn",
+        "gl": "fixed-term deposit"
+       },
+       {
+        "zh": "中",
+        "py": "zhōng",
+        "gl": "in"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprise"
+       },
+       {
+        "zh": "日常",
+        "py": "rìcháng",
+        "gl": "daily"
+       },
+       {
+        "zh": "经营",
+        "py": "jīngyíng",
+        "gl": "operation"
+       },
+       {
+        "zh": "中",
+        "py": "zhōng",
+        "gl": "in"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "活跃",
+        "py": "huóyuè",
+        "gl": "active"
+       },
+       {
+        "zh": "程度",
+        "py": "chéngdù",
+        "gl": "level"
+       },
+       {
+        "zh": "相对",
+        "py": "xiāngduì",
+        "gl": "relatively"
+       },
+       {
+        "zh": "较低",
+        "py": "jiàodī",
+        "gl": "lower"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 289.0,
+      "end": 301.16
+     }
+    ],
+    [
+     {
+      "zh": "在信贷规模方面，10月份新增人民币贷款减少了5846亿元。",
+      "en": "In terms of credit volume, newly added RMB loans decreased by 584.6 billion yuan in October.",
+      "segments": [
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "信贷",
+        "py": "xìndài",
+        "gl": "credit"
+       },
+       {
+        "zh": "规模",
+        "py": "guīmó",
+        "gl": "scale"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "aspect"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "10月份",
+        "py": "shíyuè fèn",
+        "gl": "October"
+       },
+       {
+        "zh": "新增",
+        "py": "xīnzēng",
+        "gl": "newly added"
+       },
+       {
+        "zh": "人民币贷款",
+        "py": "rénmínbì dàikuǎn",
+        "gl": "RMB loans"
+       },
+       {
+        "zh": "减少",
+        "py": "jiǎnshǎo",
+        "gl": "decrease"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "(completed action)"
+       },
+       {
+        "zh": "5846"
+       },
+       {
+        "zh": "亿元",
+        "py": "yì yuán",
+        "gl": "hundred million yuan"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 301.86,
+      "end": 309.2
+     },
+     {
+      "zh": "这一读数通常反映出实体经济在该月份的借贷意愿有所收缩。",
+      "en": "This reading usually reflects a contraction in the real economy's borrowing appetite during that month.",
+      "segments": [
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "this"
+       },
+       {
+        "zh": "一",
+        "py": "yī",
+        "gl": "one"
+       },
+       {
+        "zh": "读数",
+        "py": "dúshù",
+        "gl": "reading"
+       },
+       {
+        "zh": "通常",
+        "py": "tōngcháng",
+        "gl": "usually"
+       },
+       {
+        "zh": "反映",
+        "py": "fǎnyìng",
+        "gl": "reflect"
+       },
+       {
+        "zh": "出",
+        "py": "chū",
+        "gl": "out"
+       },
+       {
+        "zh": "实体经济",
+        "py": "shítǐ jīngjì",
+        "gl": "real economy"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "该",
+        "py": "gāi",
+        "gl": "that"
+       },
+       {
+        "zh": "月份",
+        "py": "yuèfèn",
+        "gl": "month"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "借贷",
+        "py": "jièdài",
+        "gl": "borrowing and lending"
+       },
+       {
+        "zh": "意愿",
+        "py": "yìyuàn",
+        "gl": "willingness"
+       },
+       {
+        "zh": "有所",
+        "py": "yǒusuǒ",
+        "gl": "somewhat"
+       },
+       {
+        "zh": "收缩",
+        "py": "shōusuō",
+        "gl": "contract"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 310.05,
+      "end": 316.45
+     }
+    ],
+    [
+     {
+      "zh": "在债券市场方面，10年期国债收益率在12月4日降至1.56%。",
+      "en": "In the bond market, the yield on 10-year government bonds fell to 1.56% on December 4.",
+      "segments": [
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "债券市场",
+        "py": "zhàiquàn shìchǎng",
+        "gl": "bond market"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "aspect"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "10年期",
+        "py": "shí nián qī",
+        "gl": "10-year"
+       },
+       {
+        "zh": "国债",
+        "py": "guózhài",
+        "gl": "government bond"
+       },
+       {
+        "zh": "收益率",
+        "py": "shōuyìlǜ",
+        "gl": "yield"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "on"
+       },
+       {
+        "zh": "12月4日",
+        "py": "shí'èryuè sì rì",
+        "gl": "December 4th"
+       },
+       {
+        "zh": "降至",
+        "py": "jiàngzhì",
+        "gl": "fall to"
+       },
+       {
+        "zh": "1.56%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 317.15,
+      "end": 324.02
+     },
+     {
+      "zh": "通常来说，长期国债收益率处于低位，显示出市场资金偏好避险资产，同时也反映出对长期经济增长和通胀水平的预期较为平淡。",
+      "en": "Generally speaking, when long-term government bond yields remain at low levels, it indicates that market capital prefers safe-haven assets, while also reflecting relatively muted expectations for long-term economic growth and inflation.",
+      "segments": [
+       {
+        "zh": "通常来说",
+        "py": "tōngcháng láishuō",
+        "gl": "generally speaking"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "长期",
+        "py": "chángqī",
+        "gl": "long-term"
+       },
+       {
+        "zh": "国债",
+        "py": "guózhài",
+        "gl": "government bond"
+       },
+       {
+        "zh": "收益率",
+        "py": "shōuyìlǜ",
+        "gl": "yield"
+       },
+       {
+        "zh": "处于",
+        "py": "chǔyú",
+        "gl": "be at"
+       },
+       {
+        "zh": "低位",
+        "py": "dīwèi",
+        "gl": "low level"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "显示",
+        "py": "xiǎnshì",
+        "gl": "show"
+       },
+       {
+        "zh": "出",
+        "py": "chū",
+        "gl": "out"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "偏好",
+        "py": "piānhào",
+        "gl": "prefer"
+       },
+       {
+        "zh": "避险资产",
+        "py": "bìxiǎn zīchǎn",
+        "gl": "safe-haven assets"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "同时",
+        "py": "tóngshí",
+        "gl": "at the same time"
+       },
+       {
+        "zh": "也",
+        "py": "yě",
+        "gl": "also"
+       },
+       {
+        "zh": "反映",
+        "py": "fǎnyìng",
+        "gl": "reflect"
+       },
+       {
+        "zh": "出",
+        "py": "chū",
+        "gl": "out"
+       },
+       {
+        "zh": "对",
+        "py": "duì",
+        "gl": "toward"
+       },
+       {
+        "zh": "长期",
+        "py": "chángqī",
+        "gl": "long-term"
+       },
+       {
+        "zh": "经济增长",
+        "py": "jīngjì zēngzhǎng",
+        "gl": "economic growth"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "通胀",
+        "py": "tōngzhàng",
+        "gl": "inflation"
+       },
+       {
+        "zh": "水平",
+        "py": "shuǐpíng",
+        "gl": "level"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "预期",
+        "py": "yùqī",
+        "gl": "expectation"
+       },
+       {
+        "zh": "较为",
+        "py": "jiàowéi",
+        "gl": "relatively"
+       },
+       {
+        "zh": "平淡",
+        "py": "píngdàn",
+        "gl": "muted"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 324.45,
+      "end": 337.98
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "本周词语",
+   "paragraphs": [
+    "在本节中，我们复习本期节目中出现的5个核心专业术语。",
+    "第一，采购经理指数，简单来说，这是反映企业采购、生产与运营整体状况的月度景气指标。",
+    "第二，临界点，意思是采购经理指数中50%的荣枯线，高于50%代表经济活动扩张，低于50%代表收缩。",
+    "第三，新订单指数，指的是反映企业新签订产品合同量变化的分项指标，用来观察市场需求。",
+    "第四，双减，可以理解为国家减轻义务教育阶段学生作业负担和校外培训负担的综合政策。",
+    "第五，小班化教学，也就是说通过缩减每个教学班的学生数量来提高教学关注度的办学方式。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "在本节中，我们复习本期节目中出现的5个核心专业术语。",
+      "en": "In this section, we review the five core professional terms that appeared in this episode.",
+      "segments": [
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "本",
+        "py": "běn",
+        "gl": "this"
+       },
+       {
+        "zh": "节",
+        "py": "jié",
+        "gl": "section"
+       },
+       {
+        "zh": "中",
+        "py": "zhōng",
+        "gl": "in"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "我们",
+        "py": "wǒmen",
+        "gl": "we"
+       },
+       {
+        "zh": "复习",
+        "py": "fùxí",
+        "gl": "to review"
+       },
+       {
+        "zh": "本期",
+        "py": "běnqī",
+        "gl": "current episode"
+       },
+       {
+        "zh": "节目",
+        "py": "jiémù",
+        "gl": "program"
+       },
+       {
+        "zh": "中",
+        "py": "zhōng",
+        "gl": "in"
+       },
+       {
+        "zh": "出现",
+        "py": "chūxiàn",
+        "gl": "to appear"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "that"
+       },
+       {
+        "zh": "5"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "measure word"
+       },
+       {
+        "zh": "核心",
+        "py": "héxīn",
+        "gl": "core"
+       },
+       {
+        "zh": "专业术语",
+        "py": "zhuānyèshùyǔ",
+        "gl": "technical terms"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 339.14,
+      "end": 344.86
+     }
+    ],
+    [
+     {
+      "zh": "第一，采购经理指数，简单来说，这是反映企业采购、生产与运营整体状况的月度景气指标。",
+      "en": "First, the Purchasing Managers' Index (PMI): simply put, this is a monthly economic climate indicator that reflects the overall state of enterprise procurement, production, and operations.",
+      "segments": [
+       {
+        "zh": "第一",
+        "py": "dì-yī",
+        "gl": "first"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "采购经理指数",
+        "py": "cǎigòu jīnglǐ zhǐshù",
+        "gl": "Purchasing Managers' Index (PMI)"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "简单来说",
+        "py": "jiǎndān láishuō",
+        "gl": "simply put"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "this"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "反映",
+        "py": "fǎnyìng",
+        "gl": "to reflect"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprise"
+       },
+       {
+        "zh": "采购",
+        "py": "cǎigòu",
+        "gl": "procurement"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "生产",
+        "py": "shēngchǎn",
+        "gl": "production"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "运营",
+        "py": "yùnyíng",
+        "gl": "operation"
+       },
+       {
+        "zh": "整体",
+        "py": "zhěngtǐ",
+        "gl": "overall"
+       },
+       {
+        "zh": "状况",
+        "py": "zhuàngkuàng",
+        "gl": "condition"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "月度",
+        "py": "yuèdù",
+        "gl": "monthly"
+       },
+       {
+        "zh": "景气指标",
+        "py": "jǐngqì zhǐbiāo",
+        "gl": "economic climate indicator"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 345.55,
+      "end": 357.01
+     }
+    ],
+    [
+     {
+      "zh": "第二，临界点，意思是采购经理指数中50%的荣枯线，高于50%代表经济活动扩张，低于50%代表收缩。",
+      "en": "Second, the threshold: meaning the 50% boom-or-bust line in the PMI; above 50% indicates economic expansion, while below 50% indicates contraction.",
+      "segments": [
+       {
+        "zh": "第二",
+        "py": "dì-èr",
+        "gl": "second"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "临界点",
+        "py": "línjièdiǎn",
+        "gl": "critical point / threshold"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "意思",
+        "py": "yìsi",
+        "gl": "meaning"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "采购经理指数",
+        "py": "cǎigòu jīnglǐ zhǐshù",
+        "gl": "PMI"
+       },
+       {
+        "zh": "中",
+        "py": "zhōng",
+        "gl": "in"
+       },
+       {
+        "zh": "50%"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "荣枯线",
+        "py": "róngkūxiàn",
+        "gl": "boom-or-bust line"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "高于",
+        "py": "gāoyú",
+        "gl": "higher than"
+       },
+       {
+        "zh": "50%"
+       },
+       {
+        "zh": "代表",
+        "py": "dàibiǎo",
+        "gl": "to represent"
+       },
+       {
+        "zh": "经济活动",
+        "py": "jīngjì huódòng",
+        "gl": "economic activity"
+       },
+       {
+        "zh": "扩张",
+        "py": "kuòzhāng",
+        "gl": "expansion"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "低于",
+        "py": "dīyú",
+        "gl": "lower than"
+       },
+       {
+        "zh": "50%"
+       },
+       {
+        "zh": "代表",
+        "py": "dàibiǎo",
+        "gl": "to represent"
+       },
+       {
+        "zh": "收缩",
+        "py": "shōusuō",
+        "gl": "contraction"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 357.71,
+      "end": 373.12
+     }
+    ],
+    [
+     {
+      "zh": "第三，新订单指数，指的是反映企业新签订产品合同量变化的分项指标，用来观察市场需求。",
+      "en": "Third, the New Orders Index: referring to the sub-indicator reflecting changes in the volume of newly signed product contracts by enterprises, used to observe market demand.",
+      "segments": [
+       {
+        "zh": "第三",
+        "py": "dì-sān",
+        "gl": "third"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "新订单指数",
+        "py": "xīndìngdān zhǐshù",
+        "gl": "New Orders Index"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "指",
+        "py": "zhǐ",
+        "gl": "refers"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "what ... to"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "反映",
+        "py": "fǎnyìng",
+        "gl": "to reflect"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprise"
+       },
+       {
+        "zh": "新",
+        "py": "xīn",
+        "gl": "newly"
+       },
+       {
+        "zh": "签订",
+        "py": "qiāndìng",
+        "gl": "to sign"
+       },
+       {
+        "zh": "产品",
+        "py": "chǎnpǐn",
+        "gl": "product"
+       },
+       {
+        "zh": "合同量",
+        "py": "hétongliàng",
+        "gl": "contract volume"
+       },
+       {
+        "zh": "变化",
+        "py": "biànhuà",
+        "gl": "change"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "分项指标",
+        "py": "fēnxiàng zhǐbiāo",
+        "gl": "sub-indicator"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "用来",
+        "py": "yònglái",
+        "gl": "used to"
+       },
+       {
+        "zh": "观察",
+        "py": "guānchá",
+        "gl": "observe"
+       },
+       {
+        "zh": "市场需求",
+        "py": "shìchǎng xūqiú",
+        "gl": "market demand"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 373.82,
+      "end": 384.84
+     }
+    ],
+    [
+     {
+      "zh": "第四，双减，可以理解为国家减轻义务教育阶段学生作业负担和校外培训负担的综合政策。",
+      "en": "Fourth, \"Double Reduction\": which can be understood as the national comprehensive policy to reduce the burden of homework and off-campus tutoring for students in compulsory education.",
+      "segments": [
+       {
+        "zh": "第四",
+        "py": "dì-sì",
+        "gl": "fourth"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "双减",
+        "py": "shuāngjiǎn",
+        "gl": "Double Reduction (policy)"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "可以",
+        "py": "kěyǐ",
+        "gl": "can"
+       },
+       {
+        "zh": "理解",
+        "py": "lǐjiě",
+        "gl": "to understand"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "as"
+       },
+       {
+        "zh": "国家",
+        "py": "guójiā",
+        "gl": "national / the state"
+       },
+       {
+        "zh": "减轻",
+        "py": "jiǎnqīng",
+        "gl": "to reduce"
+       },
+       {
+        "zh": "义务教育",
+        "py": "yìwù jiàoyù",
+        "gl": "compulsory education"
+       },
+       {
+        "zh": "阶段",
+        "py": "jiēduàn",
+        "gl": "stage"
+       },
+       {
+        "zh": "学生",
+        "py": "xuésheng",
+        "gl": "student"
+       },
+       {
+        "zh": "作业",
+        "py": "zuòyè",
+        "gl": "homework"
+       },
+       {
+        "zh": "负担",
+        "py": "fùdān",
+        "gl": "burden"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "校外",
+        "py": "xiàowài",
+        "gl": "off-campus"
+       },
+       {
+        "zh": "培训",
+        "py": "péixùn",
+        "gl": "tutoring / training"
+       },
+       {
+        "zh": "负担",
+        "py": "fùdān",
+        "gl": "burden"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "综合政策",
+        "py": "zōnghé zhèngcè",
+        "gl": "comprehensive policy"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 385.54,
+      "end": 396.79
+     }
+    ],
+    [
+     {
+      "zh": "第五，小班化教学，也就是说通过缩减每个教学班的学生数量来提高教学关注度的办学方式。",
+      "en": "Fifth, small-class teaching: that is to say, an educational approach that increases instructional attention by reducing the number of students in each class.",
+      "segments": [
+       {
+        "zh": "第五",
+        "py": "dì-wǔ",
+        "gl": "fifth"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "小班化教学",
+        "py": "xiǎobānhuà jiàoxué",
+        "gl": "small-class teaching"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "也就是说",
+        "py": "yějiùshìshuō",
+        "gl": "that is to say"
+       },
+       {
+        "zh": "通过",
+        "py": "tōngguò",
+        "gl": "through"
+       },
+       {
+        "zh": "缩减",
+        "py": "suōjiǎn",
+        "gl": "to reduce"
+       },
+       {
+        "zh": "每个",
+        "py": "měigè",
+        "gl": "each"
+       },
+       {
+        "zh": "教学班",
+        "py": "jiàoxuébān",
+        "gl": "class (group)"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "学生",
+        "py": "xuésheng",
+        "gl": "student"
+       },
+       {
+        "zh": "数量",
+        "py": "shùliàng",
+        "gl": "number"
+       },
+       {
+        "zh": "来",
+        "py": "lái",
+        "gl": "in order to"
+       },
+       {
+        "zh": "提高",
+        "py": "tígāo",
+        "gl": "to increase"
+       },
+       {
+        "zh": "教学",
+        "py": "jiàoxué",
+        "gl": "teaching"
+       },
+       {
+        "zh": "关注度",
+        "py": "guānzhùdù",
+        "gl": "degree of attention"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "办学",
+        "py": "bànxué",
+        "gl": "school-running"
+       },
+       {
+        "zh": "方式",
+        "py": "fāngshì",
+        "gl": "mode / model"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 397.49,
+      "end": 408.48
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "结尾",
+   "paragraphs": [
+    "本期政策观察周报到这里就全部结束了。节目的完整文字稿和术语解析可以在政策观察周报网站上查看。",
+    "本播客旨在帮助大家学习中文并了解中国政策动向，不构成任何投资建议。感谢您的收听，我们下周再见。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "本期政策观察周报到这里就全部结束了。",
+      "en": "That concludes this edition of Policy Watch Weekly.",
+      "segments": [
+       {
+        "zh": "本期",
+        "py": "běnqī",
+        "gl": "this issue"
+       },
+       {
+        "zh": "政策观察周报",
+        "py": "Zhèngcè Guānchá Zhōubào",
+        "gl": "Policy Watch Weekly"
+       },
+       {
+        "zh": "到",
+        "py": "dào",
+        "gl": "up to"
+       },
+       {
+        "zh": "这里",
+        "py": "zhèlǐ",
+        "gl": "here"
+       },
+       {
+        "zh": "就",
+        "py": "jiù",
+        "gl": "already / then"
+       },
+       {
+        "zh": "全部",
+        "py": "quánbù",
+        "gl": "completely"
+       },
+       {
+        "zh": "结束",
+        "py": "jiéshù",
+        "gl": "to end"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "[aspect particle]"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 409.66,
+      "end": 413.02
+     },
+     {
+      "zh": "节目的完整文字稿和术语解析可以在政策观察周报网站上查看。",
+      "en": "Full transcripts of the program and terminology analysis can be viewed on the Policy Watch Weekly website.",
+      "segments": [
+       {
+        "zh": "节目",
+        "py": "jiémù",
+        "gl": "program / show"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "完整",
+        "py": "wánzhěng",
+        "gl": "complete / full"
+       },
+       {
+        "zh": "文字稿",
+        "py": "wénzìgǎo",
+        "gl": "transcript"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "术语",
+        "py": "shùyǔ",
+        "gl": "terminology"
+       },
+       {
+        "zh": "解析",
+        "py": "jiěxī",
+        "gl": "analysis / breakdown"
+       },
+       {
+        "zh": "可以",
+        "py": "kěyǐ",
+        "gl": "can / may"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "at / on"
+       },
+       {
+        "zh": "政策观察周报",
+        "py": "Zhèngcè Guānchá Zhōubào",
+        "gl": "Policy Watch Weekly"
+       },
+       {
+        "zh": "网站",
+        "py": "wǎngzhàn",
+        "gl": "website"
+       },
+       {
+        "zh": "上",
+        "py": "shang",
+        "gl": "on"
+       },
+       {
+        "zh": "查看",
+        "py": "chákàn",
+        "gl": "to check / view"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 413.54,
+      "end": 419.68
+     }
+    ],
+    [
+     {
+      "zh": "本播客旨在帮助大家学习中文并了解中国政策动向，不构成任何投资建议。",
+      "en": "This podcast is intended to help everyone learn Chinese and understand Chinese policy developments; it does not constitute any investment advice.",
+      "segments": [
+       {
+        "zh": "本",
+        "py": "běn",
+        "gl": "this"
+       },
+       {
+        "zh": "播客",
+        "py": "bōkè",
+        "gl": "podcast"
+       },
+       {
+        "zh": "旨在",
+        "py": "zhǐzài",
+        "gl": "aims to"
+       },
+       {
+        "zh": "帮助",
+        "py": "bāngzhù",
+        "gl": "to help"
+       },
+       {
+        "zh": "大家",
+        "py": "dàjiā",
+        "gl": "everyone"
+       },
+       {
+        "zh": "学习",
+        "py": "xuéxí",
+        "gl": "to learn / study"
+       },
+       {
+        "zh": "中文",
+        "py": "zhōngwén",
+        "gl": "Chinese"
+       },
+       {
+        "zh": "并",
+        "py": "bìng",
+        "gl": "and / furthermore"
+       },
+       {
+        "zh": "了解",
+        "py": "liǎojiě",
+        "gl": "to understand"
+       },
+       {
+        "zh": "中国",
+        "py": "Zhōngguó",
+        "gl": "China"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "动向",
+        "py": "dòngxiàng",
+        "gl": "trends / developments"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "不",
+        "py": "bù",
+        "gl": "not"
+       },
+       {
+        "zh": "构成",
+        "py": "gòuchéng",
+        "gl": "to constitute"
+       },
+       {
+        "zh": "任何",
+        "py": "rènhé",
+        "gl": "any"
+       },
+       {
+        "zh": "投资",
+        "py": "tóuzī",
+        "gl": "investment"
+       },
+       {
+        "zh": "建议",
+        "py": "jiànyì",
+        "gl": "advice / suggestion"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 420.39,
+      "end": 427.68
+     },
+     {
+      "zh": "感谢您的收听，我们下周再见。",
+      "en": "Thank you for listening, and see you next week.",
+      "segments": [
+       {
+        "zh": "感谢",
+        "py": "gǎnxiè",
+        "gl": "to thank"
+       },
+       {
+        "zh": "您",
+        "py": "nín",
+        "gl": "you (polite)"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "'s"
+       },
+       {
+        "zh": "收听",
+        "py": "shōutīng",
+        "gl": "listening"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "我们",
+        "py": "wǒmen",
+        "gl": "we / us"
+       },
+       {
+        "zh": "下周",
+        "py": "xiàzhōu",
+        "gl": "next week"
+       },
+       {
+        "zh": "再见",
+        "py": "zàijiàn",
+        "gl": "see you again / goodbye"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 428.22,
+      "end": 431.02
+     }
+    ]
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "zh": "采购经理指数",
+   "pinyin": "cǎi gòu jīng lǐ zhǐ shù",
+   "en": "Purchasing Managers' Index (PMI)",
+   "explain_zh": "简单来说，这是衡量制造企业生产与经营状况的月度晴雨表。"
+  },
+  {
+   "zh": "临界点",
+   "pinyin": "lín jiè diǎn",
+   "en": "critical threshold / boom-bust line",
+   "explain_zh": "意思是50%的荣枯线，指数低于50%代表制造业活动处于收缩区间。"
+  },
+  {
+   "zh": "新订单指数",
+   "pinyin": "xīn dìng dān zhǐ shù",
+   "en": "New Orders Index",
+   "explain_zh": "指的是反映企业新签订单数量变化的分项指标。"
+  },
+  {
+   "zh": "双减",
+   "pinyin": "shuāng jiǎn",
+   "en": "Double Reduction policy",
+   "explain_zh": "可以理解为，这是减轻中小学生作业负担和校外培训负担的监管政策。"
+  },
+  {
+   "zh": "小班化教学",
+   "pinyin": "xiǎo bān huà jiào xué",
+   "en": "small-class teaching",
+   "explain_zh": "也就是说，通过减少每个班级的学生人数来提升教学质量。"
+  }
+ ],
+ "id": "2026-12-06",
+ "start": "2026-11-30",
+ "end": "2026-12-06",
+ "by": "gemini-api",
+ "chars": 1618,
+ "items": [
+  "f37c618dbf42",
+  "37fa5a254997"
+ ],
+ "made": "2026-12-07T09:55",
+ "audio": "podcast/2026-12-06.mp3",
+ "seconds": 431,
+ "bytes": 3449038,
+ "voice": "Gemini Despina"
+}

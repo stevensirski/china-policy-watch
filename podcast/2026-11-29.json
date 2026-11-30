@@ -1,0 +1,5077 @@
+{
+ "title": "政策观察周报：中国资本市场改革与新一代通信网布局",
+ "sections": [
+  {
+   "heading": "开场",
+   "paragraphs": [
+    "各位听众朋友，大家好。欢迎收听政策观察周报，我是主讲人。",
+    "本期节目的时间范围是2026年11月23日到11月29日。",
+    "本周中国政策的核心主题，是加快关键基础设施建设，同时加大对金融与资本市场的稳定支持。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "各位听众朋友，大家好。",
+      "en": "Dear listeners and friends, hello everyone.",
+      "segments": [
+       {
+        "zh": "各位",
+        "py": "gèwèi",
+        "gl": "everyone"
+       },
+       {
+        "zh": "听众",
+        "py": "tīngzhòng",
+        "gl": "listeners"
+       },
+       {
+        "zh": "朋友",
+        "py": "péngyou",
+        "gl": "friends"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "大家",
+        "py": "dàjiā",
+        "gl": "everyone"
+       },
+       {
+        "zh": "好",
+        "py": "hǎo",
+        "gl": "good / well"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 0.0,
+      "end": 1.72
+     },
+     {
+      "zh": "欢迎收听政策观察周报，我是主讲人。",
+      "en": "Welcome to Policy Watch Weekly; I am your host.",
+      "segments": [
+       {
+        "zh": "欢迎",
+        "py": "huānyíng",
+        "gl": "welcome"
+       },
+       {
+        "zh": "收听",
+        "py": "shōutīng",
+        "gl": "listen to"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "观察",
+        "py": "guānchá",
+        "gl": "watch / observation"
+       },
+       {
+        "zh": "周报",
+        "py": "zhōubào",
+        "gl": "weekly report"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "我",
+        "py": "wǒ",
+        "gl": "I"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "am"
+       },
+       {
+        "zh": "主讲人",
+        "py": "zhǔjiǎngrén",
+        "gl": "host / presenter"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 2.0,
+      "end": 6.61
+     }
+    ],
+    [
+     {
+      "zh": "本期节目的时间范围是2026年11月23日到11月29日。",
+      "en": "The time range of this episode is from November 23 to November 29, 2026.",
+      "segments": [
+       {
+        "zh": "本期",
+        "py": "běnqī",
+        "gl": "this issue / this episode"
+       },
+       {
+        "zh": "节目",
+        "py": "jiémù",
+        "gl": "program / episode"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "时间",
+        "py": "shíjiān",
+        "gl": "time"
+       },
+       {
+        "zh": "范围",
+        "py": "fànwéi",
+        "gl": "scope / range"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "2026"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "23"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "到",
+        "py": "dào",
+        "gl": "to"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "29"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 7.32,
+      "end": 13.48
+     }
+    ],
+    [
+     {
+      "zh": "本周中国政策的核心主题，是加快关键基础设施建设，同时加大对金融与资本市场的稳定支持。",
+      "en": "The core theme of Chinese policy this week is accelerating the construction of key infrastructure, while stepping up stabilization support for the financial and capital markets.",
+      "segments": [
+       {
+        "zh": "本周",
+        "py": "běnzhōu",
+        "gl": "this week"
+       },
+       {
+        "zh": "中国",
+        "py": "Zhōngguó",
+        "gl": "China (country)"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "核心",
+        "py": "héxīn",
+        "gl": "core"
+       },
+       {
+        "zh": "主题",
+        "py": "zhǔtí",
+        "gl": "theme"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "加快",
+        "py": "jiākuài",
+        "gl": "accelerate"
+       },
+       {
+        "zh": "关键",
+        "py": "guānjiàn",
+        "gl": "key / crucial"
+       },
+       {
+        "zh": "基础设施",
+        "py": "jīchǔshèshī",
+        "gl": "infrastructure"
+       },
+       {
+        "zh": "建设",
+        "py": "jiànshè",
+        "gl": "construction"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "同时",
+        "py": "tóngshí",
+        "gl": "at the same time"
+       },
+       {
+        "zh": "加大",
+        "py": "jiādà",
+        "gl": "increase / step up"
+       },
+       {
+        "zh": "对",
+        "py": "duì",
+        "gl": "towards / for"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "finance / financial"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "资本市场",
+        "py": "zīběnshìchǎng",
+        "gl": "capital market"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "稳定",
+        "py": "wěndìng",
+        "gl": "stability / stable"
+       },
+       {
+        "zh": "支持",
+        "py": "zhīchí",
+        "gl": "support"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 14.18,
+      "end": 24.11
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "本周要闻",
+   "paragraphs": [
+    "第一条重要新闻来自国务院常务会议。国务院总理李强在11月27日主持召开了国务院常务会议。会议听取了推动高质量发展综合督查情况的汇报，并讨论了深化资本市场投融资改革的问题。会议明确提出，在落实已有政策的同时，要抓紧研究出台增量政策。这里提到的增量政策，意思是政府新推出的补充调控措施。会议要求上市公司增加分红和股票回购，并且要求稳定市场的机构发挥更大作用。另外，会议提出要充实流动性，完善中央汇金公司的平准基金功能。所谓平准基金，简单来说就是专门用来稳定股票市场的资金。这次会议还审议通过了安全生产隐患排查治理条例草案。这项政策直接影响证券机构、大型国有投资平台以及各类工业生产制造企业。",
+    "第二条重要新闻来自工业和信息化部等三个部门。工业和信息化部、国家互联网信息办公室与国家发展改革委联合发布了《新一代通信网建设实施方案》。方案提出到2030年建成全面覆盖且性能领先的新网络。方案提到新一代通信网，指的是包含更高速地面网络和卫星网络的通信系统。官方表示将在合适的时间启动第六代移动通信网络建设，同时在重点区域部署升级版第五代通信网络与万兆光网。方案还提出到2030年基本建成低轨卫星互联网。低轨卫星互联网，可以理解为利用低轨道卫星提供全球覆盖的网络服务。此外，方案要求工业互联网和车联网实现规模化发展。这项规划重点涉及电信运营商、卫星制造企业、光通信设备企业以及智能汽车产业链公司。",
+    "第三条重要新闻来自中国人民银行。中国人民银行在11月27日发布了《中国金融稳定报告（2026）》。报告回顾了2025年经济运行情况，全年国内生产总值达到140.19万亿元，同比增长5%。在货币政策方面，报告指出2025年下调了存款准备金率0.5个百分点，释放了约1万亿元长期流动性。报告强调要坚持逆周期调节。逆周期调节，也就是说在经济面临压力时政府主动采取支持措施。关于地方债务，报告表示地方政府融资平台的数量和金融债务规模比2023年初明显下降。地方政府融资平台，意思是地方政府为了投资基础设施而设立的公司。报告还承诺保持流动性合理充裕。这项报告直接关系到商业银行、证券公司和地方基础设施建设企业。",
+    "第四条重要新闻来自国家统计局的工业利润数据。国家统计局在11月27日发布了2026年1到10月份的工业企业经营表现。数据显示，全国规模以上工业企业利润总额为67373.6亿元，同比增长16.0%。规模以上工业企业，简单来说就是年主营业务收入达到2000万元及以上的工业企业。报告指出利润增长主要依靠新动能带动。其中电子行业表现最为明显，人工智能算力需求带动了存储芯片等行业利润上涨。高技术制造业利润同比增长50.9%，智算中心建设带动光纤制造利润增长6.7倍。这项数据直接反映了半导体芯片、光通信线缆和计算机整机制造企业的经营业绩。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "第一条重要新闻来自国务院常务会议。",
+      "en": "The first major news item comes from the executive meeting of the State Council.",
+      "segments": [
+       {
+        "zh": "第一",
+        "py": "dì-yī",
+        "gl": "first"
+       },
+       {
+        "zh": "条",
+        "py": "tiáo",
+        "gl": "measure word for news items"
+       },
+       {
+        "zh": "重要",
+        "py": "zhòngyào",
+        "gl": "important"
+       },
+       {
+        "zh": "新闻",
+        "py": "xīnwén",
+        "gl": "news"
+       },
+       {
+        "zh": "来自",
+        "py": "láizì",
+        "gl": "comes from"
+       },
+       {
+        "zh": "国务院",
+        "py": "Guówùyuàn",
+        "gl": "State Council (China's cabinet)"
+       },
+       {
+        "zh": "常务会议",
+        "py": "chángwù huìyì",
+        "gl": "executive meeting"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 25.28,
+      "end": 28.95
+     },
+     {
+      "zh": "国务院总理李强在11月27日主持召开了国务院常务会议。",
+      "en": "State Council Premier Li Qiang chaired an executive meeting of the State Council on November 27.",
+      "segments": [
+       {
+        "zh": "国务院",
+        "py": "Guówùyuàn",
+        "gl": "State Council (China's cabinet)"
+       },
+       {
+        "zh": "总理",
+        "py": "zǒnglǐ",
+        "gl": "premier"
+       },
+       {
+        "zh": "李强",
+        "py": "Lǐ Qiáng",
+        "gl": "Li Qiang (Premier)"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "on"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month / November"
+       },
+       {
+        "zh": "27"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "主持",
+        "py": "zhǔchí",
+        "gl": "to preside over / chair"
+       },
+       {
+        "zh": "召开",
+        "py": "zhàokāi",
+        "gl": "to convene"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action marker"
+       },
+       {
+        "zh": "国务院",
+        "py": "Guówùyuàn",
+        "gl": "State Council (China's cabinet)"
+       },
+       {
+        "zh": "常务会议",
+        "py": "chángwù huìyì",
+        "gl": "executive meeting"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 29.56,
+      "end": 35.31
+     },
+     {
+      "zh": "会议听取了推动高质量发展综合督查情况的汇报，并讨论了深化资本市场投融资改革的问题。",
+      "en": "The meeting heard a report on the comprehensive inspection on promoting high-quality development, and discussed issues regarding deepening investment and financing reforms in the capital market.",
+      "segments": [
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "听取",
+        "py": "tīngqǔ",
+        "gl": "to listen to / hear"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action marker"
+       },
+       {
+        "zh": "推动",
+        "py": "tuīdòng",
+        "gl": "to promote / drive"
+       },
+       {
+        "zh": "高质量",
+        "py": "gāo zhìliàng",
+        "gl": "high quality"
+       },
+       {
+        "zh": "发展",
+        "py": "fāzhǎn",
+        "gl": "development"
+       },
+       {
+        "zh": "综合",
+        "py": "zōnghé",
+        "gl": "comprehensive"
+       },
+       {
+        "zh": "督查",
+        "py": "dūchá",
+        "gl": "inspection / supervision"
+       },
+       {
+        "zh": "情况",
+        "py": "qíngkuàng",
+        "gl": "situation / conditions"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "possessive / modifying particle"
+       },
+       {
+        "zh": "汇报",
+        "py": "huìbào",
+        "gl": "report / debrief"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "并",
+        "py": "bìng",
+        "gl": "and / moreover"
+       },
+       {
+        "zh": "讨论",
+        "py": "tǎolùn",
+        "gl": "to discuss"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action marker"
+       },
+       {
+        "zh": "深化",
+        "py": "shēnhuà",
+        "gl": "to deepen"
+       },
+       {
+        "zh": "资本市场",
+        "py": "zīběn shìchǎng",
+        "gl": "capital market"
+       },
+       {
+        "zh": "投融资",
+        "py": "tóuróngzī",
+        "gl": "investment and financing"
+       },
+       {
+        "zh": "改革",
+        "py": "gǎigé",
+        "gl": "reform"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "modifying particle"
+       },
+       {
+        "zh": "问题",
+        "py": "wèntí",
+        "gl": "issue / matter"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 35.92,
+      "end": 44.88
+     },
+     {
+      "zh": "会议明确提出，在落实已有政策的同时，要抓紧研究出台增量政策。",
+      "en": "The meeting explicitly stated that while implementing existing policies, efforts must be stepped up to study and roll out incremental policies.",
+      "segments": [
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "明确",
+        "py": "míngquè",
+        "gl": "explicitly / clearly"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "to point out / put forward"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "while / during"
+       },
+       {
+        "zh": "落实",
+        "py": "luòshí",
+        "gl": "to implement"
+       },
+       {
+        "zh": "已有",
+        "py": "yǐyǒu",
+        "gl": "existing / already available"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "structural particle"
+       },
+       {
+        "zh": "同时",
+        "py": "tóngshí",
+        "gl": "at the same time"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "要",
+        "py": "yào",
+        "gl": "must / should"
+       },
+       {
+        "zh": "抓紧",
+        "py": "zhuājǐn",
+        "gl": "to pay close attention to / lose no time in"
+       },
+       {
+        "zh": "研究",
+        "py": "yánjiū",
+        "gl": "to study / research"
+       },
+       {
+        "zh": "出台",
+        "py": "chūtái",
+        "gl": "to introduce / roll out"
+       },
+       {
+        "zh": "增量政策",
+        "py": "zēngliàng zhèngcè",
+        "gl": "incremental policies (new supportive measures)"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 45.47,
+      "end": 52.27
+     },
+     {
+      "zh": "这里提到的增量政策，意思是政府新推出的补充调控措施。",
+      "en": "The 'incremental policies' mentioned here refer to newly introduced supplementary regulatory measures by the government.",
+      "segments": [
+       {
+        "zh": "这里",
+        "py": "zhèlǐ",
+        "gl": "here"
+       },
+       {
+        "zh": "提到",
+        "py": "tídào",
+        "gl": "to mention"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "modifying particle"
+       },
+       {
+        "zh": "增量政策",
+        "py": "zēngliàng zhèngcè",
+        "gl": "incremental policies"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "意思",
+        "py": "yìsi",
+        "gl": "meaning"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "to be"
+       },
+       {
+        "zh": "政府",
+        "py": "zhèngfǔ",
+        "gl": "government"
+       },
+       {
+        "zh": "新",
+        "py": "xīn",
+        "gl": "newly"
+       },
+       {
+        "zh": "推出",
+        "py": "tuīchū",
+        "gl": "to launch / roll out"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "modifying particle"
+       },
+       {
+        "zh": "补充",
+        "py": "bǔchōng",
+        "gl": "supplementary"
+       },
+       {
+        "zh": "调控",
+        "py": "tiáokòng",
+        "gl": "macro-control / regulation"
+       },
+       {
+        "zh": "措施",
+        "py": "cuòshī",
+        "gl": "measures"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 52.86,
+      "end": 58.69
+     },
+     {
+      "zh": "会议要求上市公司增加分红和股票回购，并且要求稳定市场的机构发挥更大作用。",
+      "en": "The meeting demanded that listed companies increase dividend payouts and share buybacks, and required market-stabilizing institutions to play a greater role.",
+      "segments": [
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "要求",
+        "py": "yāoqiú",
+        "gl": "to demand / require"
+       },
+       {
+        "zh": "上市公司",
+        "py": "shàngshì gōngsī",
+        "gl": "listed companies"
+       },
+       {
+        "zh": "增加",
+        "py": "zēngjiā",
+        "gl": "to increase"
+       },
+       {
+        "zh": "分红",
+        "py": "fēnhóng",
+        "gl": "dividend payouts"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "股票回购",
+        "py": "gǔpiào huígòu",
+        "gl": "stock buybacks / share repurchases"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "并且",
+        "py": "bìngqiě",
+        "gl": "and / moreover"
+       },
+       {
+        "zh": "要求",
+        "py": "yāoqiú",
+        "gl": "to require"
+       },
+       {
+        "zh": "稳定",
+        "py": "wěndìng",
+        "gl": "to stabilize"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "modifying particle"
+       },
+       {
+        "zh": "机构",
+        "py": "jīgòu",
+        "gl": "institutions"
+       },
+       {
+        "zh": "发挥",
+        "py": "fāhuī",
+        "gl": "to exert / play"
+       },
+       {
+        "zh": "更大",
+        "py": "gèng dà",
+        "gl": "greater"
+       },
+       {
+        "zh": "作用",
+        "py": "zuòyòng",
+        "gl": "role / effect"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 59.33,
+      "end": 67.42
+     },
+     {
+      "zh": "另外，会议提出要充实流动性，完善中央汇金公司的平准基金功能。",
+      "en": "In addition, the meeting proposed replenishing liquidity and improving the stabilization fund function of Central Huijin Investment.",
+      "segments": [
+       {
+        "zh": "另外",
+        "py": "lìngwài",
+        "gl": "furthermore / in addition"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "to propose / call for"
+       },
+       {
+        "zh": "要",
+        "py": "yào",
+        "gl": "to need to / must"
+       },
+       {
+        "zh": "充实",
+        "py": "chōngshí",
+        "gl": "to replenish / enrich"
+       },
+       {
+        "zh": "流动性",
+        "py": "liúdòngxìng",
+        "gl": "liquidity"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "完善",
+        "py": "wánshàn",
+        "gl": "to improve / perfect"
+       },
+       {
+        "zh": "中央汇金公司",
+        "py": "Zhōngyāng Huìjīn Gōngsī",
+        "gl": "Central Huijin Investment (state fund)"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "possessive particle"
+       },
+       {
+        "zh": "平准基金",
+        "py": "píngzhǔn jījīn",
+        "gl": "stabilization fund"
+       },
+       {
+        "zh": "功能",
+        "py": "gōngnéng",
+        "gl": "function"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 68.01,
+      "end": 74.69
+     },
+     {
+      "zh": "所谓平准基金，简单来说就是专门用来稳定股票市场的资金。",
+      "en": "The so-called stabilization fund, simply put, refers to capital specifically used to stabilize the stock market.",
+      "segments": [
+       {
+        "zh": "所谓",
+        "py": "suǒwèi",
+        "gl": "so-called"
+       },
+       {
+        "zh": "平准基金",
+        "py": "píngzhǔn jījīn",
+        "gl": "stabilization fund"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "简单来说",
+        "py": "jiǎndān láishuō",
+        "gl": "simply put"
+       },
+       {
+        "zh": "就是",
+        "py": "jiùshì",
+        "gl": "is precisely"
+       },
+       {
+        "zh": "专门",
+        "py": "zhuānmén",
+        "gl": "specifically"
+       },
+       {
+        "zh": "用来",
+        "py": "yònglái",
+        "gl": "used to"
+       },
+       {
+        "zh": "稳定",
+        "py": "wěndìng",
+        "gl": "to stabilize"
+       },
+       {
+        "zh": "股票市场",
+        "py": "gǔpiào shìchǎng",
+        "gl": "stock market"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "modifying particle"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds / capital"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 75.14,
+      "end": 80.76
+     },
+     {
+      "zh": "这次会议还审议通过了安全生产隐患排查治理条例草案。",
+      "en": "The meeting also deliberated and approved the draft regulation on the screening and management of hidden work safety hazards.",
+      "segments": [
+       {
+        "zh": "这次",
+        "py": "zhè cì",
+        "gl": "this"
+       },
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "还",
+        "py": "hái",
+        "gl": "also"
+       },
+       {
+        "zh": "审议",
+        "py": "shěnyì",
+        "gl": "to deliberate / review"
+       },
+       {
+        "zh": "通过",
+        "py": "tōngguò",
+        "gl": "to pass / approve"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action marker"
+       },
+       {
+        "zh": "安全生产",
+        "py": "ānquán shēngchǎn",
+        "gl": "workplace safety / production safety"
+       },
+       {
+        "zh": "隐患",
+        "py": "yǐnhuàn",
+        "gl": "hidden hazard / danger"
+       },
+       {
+        "zh": "排查",
+        "py": "páichá",
+        "gl": "inspection / screening"
+       },
+       {
+        "zh": "治理",
+        "py": "zhìlǐ",
+        "gl": "governance / rectification"
+       },
+       {
+        "zh": "条例",
+        "py": "tiáolì",
+        "gl": "regulation / ordinance"
+       },
+       {
+        "zh": "草案",
+        "py": "cǎo'àn",
+        "gl": "draft"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 81.45,
+      "end": 86.76
+     },
+     {
+      "zh": "这项政策直接影响证券机构、大型国有投资平台以及各类工业生产制造企业。",
+      "en": "This policy directly impacts securities institutions, large state-owned investment platforms, and various industrial manufacturing enterprises.",
+      "segments": [
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "this"
+       },
+       {
+        "zh": "项",
+        "py": "xiàng",
+        "gl": "measure word for policies/items"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "直接",
+        "py": "zhíjiē",
+        "gl": "directly"
+       },
+       {
+        "zh": "影响",
+        "py": "yǐngxiǎng",
+        "gl": "to affect / impact"
+       },
+       {
+        "zh": "证券机构",
+        "py": "zhèngquàn jīgòu",
+        "gl": "securities firms / institutions"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "大型",
+        "py": "dàxíng",
+        "gl": "large-scale"
+       },
+       {
+        "zh": "国有",
+        "py": "guóyǒu",
+        "gl": "state-owned"
+       },
+       {
+        "zh": "投资",
+        "py": "tóuzī",
+        "gl": "investment"
+       },
+       {
+        "zh": "平台",
+        "py": "píngtái",
+        "gl": "platform"
+       },
+       {
+        "zh": "以及",
+        "py": "yǐjí",
+        "gl": "as well as"
+       },
+       {
+        "zh": "各类",
+        "py": "gèlèi",
+        "gl": "all kinds of / various"
+       },
+       {
+        "zh": "工业",
+        "py": "gōngyè",
+        "gl": "industrial"
+       },
+       {
+        "zh": "生产",
+        "py": "shēngchǎn",
+        "gl": "production"
+       },
+       {
+        "zh": "制造",
+        "py": "zhìzào",
+        "gl": "manufacturing"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprise"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 87.09,
+      "end": 94.86
+     }
+    ],
+    [
+     {
+      "zh": "第二条重要新闻来自工业和信息化部等三个部门。",
+      "en": "The second major news item comes from three government bodies including the Ministry of Industry and Information Technology.",
+      "segments": [
+       {
+        "zh": "第二",
+        "py": "dì-èr",
+        "gl": "second"
+       },
+       {
+        "zh": "条",
+        "py": "tiáo",
+        "gl": "measure word for news items"
+       },
+       {
+        "zh": "重要",
+        "py": "zhòngyào",
+        "gl": "important"
+       },
+       {
+        "zh": "新闻",
+        "py": "xīnwén",
+        "gl": "news"
+       },
+       {
+        "zh": "来自",
+        "py": "láizì",
+        "gl": "comes from"
+       },
+       {
+        "zh": "工业和信息化部",
+        "py": "Gōngyè hé Xìnxīhuà Bù",
+        "gl": "Ministry of Industry and Information Technology (MIIT)"
+       },
+       {
+        "zh": "等",
+        "py": "děng",
+        "gl": "and others / etc."
+       },
+       {
+        "zh": "三",
+        "py": "sān",
+        "gl": "three"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "measure word"
+       },
+       {
+        "zh": "部门",
+        "py": "bùmén",
+        "gl": "departments / ministries"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 95.55,
+      "end": 100.64
+     },
+     {
+      "zh": "工业和信息化部、国家互联网信息办公室与国家发展改革委联合发布了《新一代通信网建设实施方案》。",
+      "en": "The Ministry of Industry and Information Technology, the Cyberspace Administration of China, and the National Development and Reform Commission jointly released the Implementation Plan for Next-Generation Communication Network Construction.",
+      "segments": [
+       {
+        "zh": "工业和信息化部",
+        "py": "Gōngyè hé Xìnxīhuà Bù",
+        "gl": "Ministry of Industry and Information Technology (MIIT)"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "国家互联网信息办公室",
+        "py": "Guójiā Hùliánwǎng Xìnxī Bàngōngshì",
+        "gl": "Cyberspace Administration of China (CAC)"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "国家发展改革委",
+        "py": "Guójiā Fāzhǎn Gǎigé Wěi",
+        "gl": "National Development and Reform Commission (NDRC)"
+       },
+       {
+        "zh": "联合",
+        "py": "liánhé",
+        "gl": "jointly"
+       },
+       {
+        "zh": "发布",
+        "py": "fābù",
+        "gl": "to release / issue"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action marker"
+       },
+       {
+        "zh": "《"
+       },
+       {
+        "zh": "新一代通信网",
+        "py": "xīn yídài tōngxìn wǎng",
+        "gl": "next-generation communication network"
+       },
+       {
+        "zh": "建设",
+        "py": "jiànshè",
+        "gl": "construction"
+       },
+       {
+        "zh": "实施方案",
+        "py": "shíshī fāng'àn",
+        "gl": "implementation plan"
+       },
+       {
+        "zh": "》"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 101.53,
+      "end": 114.68
+     },
+     {
+      "zh": "方案提出到2030年建成全面覆盖且性能领先的新网络。",
+      "en": "The plan proposes building a new network by 2030 that offers full coverage and leading performance.",
+      "segments": [
+       {
+        "zh": "方案",
+        "py": "fāng'àn",
+        "gl": "plan / proposal"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "to propose / put forward"
+       },
+       {
+        "zh": "到",
+        "py": "dào",
+        "gl": "by / up to"
+       },
+       {
+        "zh": "2030"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "建成",
+        "py": "jiànchéng",
+        "gl": "to complete construction of"
+       },
+       {
+        "zh": "全面",
+        "py": "quánmiàn",
+        "gl": "full / comprehensive"
+       },
+       {
+        "zh": "覆盖",
+        "py": "fùgài",
+        "gl": "coverage"
+       },
+       {
+        "zh": "且",
+        "py": "qiě",
+        "gl": "and / moreover"
+       },
+       {
+        "zh": "性能",
+        "py": "xìngnéng",
+        "gl": "performance"
+       },
+       {
+        "zh": "领先",
+        "py": "lǐngxiān",
+        "gl": "leading"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "modifying particle"
+       },
+       {
+        "zh": "新",
+        "py": "xīn",
+        "gl": "new"
+       },
+       {
+        "zh": "网络",
+        "py": "wǎngluò",
+        "gl": "network"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 115.06,
+      "end": 120.64
+     },
+     {
+      "zh": "方案提到新一代通信网，指的是包含更高速地面网络和卫星网络的通信系统。",
+      "en": "The next-generation communication network mentioned in the plan refers to a communication system encompassing higher-speed terrestrial networks and satellite networks.",
+      "segments": [
+       {
+        "zh": "方案",
+        "py": "fāng'àn",
+        "gl": "plan"
+       },
+       {
+        "zh": "提到",
+        "py": "tídào",
+        "gl": "to mention"
+       },
+       {
+        "zh": "新一代通信网",
+        "py": "xīn yídài tōngxìn wǎng",
+        "gl": "next-generation communication network"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "指的",
+        "py": "zhǐ de",
+        "gl": "what is meant"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "包含",
+        "py": "bāohán",
+        "gl": "to include / contain"
+       },
+       {
+        "zh": "更",
+        "py": "gèng",
+        "gl": "more / even more"
+       },
+       {
+        "zh": "高速",
+        "py": "gāosù",
+        "gl": "high-speed"
+       },
+       {
+        "zh": "地面",
+        "py": "dìmiàn",
+        "gl": "terrestrial / ground"
+       },
+       {
+        "zh": "网络",
+        "py": "wǎngluò",
+        "gl": "network"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "卫星网络",
+        "py": "wèixīng wǎngluò",
+        "gl": "satellite network"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "modifying particle"
+       },
+       {
+        "zh": "通信系统",
+        "py": "tōngxìn xìtǒng",
+        "gl": "communication system"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 121.76,
+      "end": 129.84
+     },
+     {
+      "zh": "官方表示将在合适的时间启动第六代移动通信网络建设，同时在重点区域部署升级版第五代通信网络与万兆光网。",
+      "en": "Authorities stated that construction of the sixth-generation mobile communication network will be launched at an appropriate time, while upgraded 5G networks and 10-gigabit optical networks will be deployed in key regions.",
+      "segments": [
+       {
+        "zh": "官方",
+        "py": "guānfāng",
+        "gl": "authorities / official"
+       },
+       {
+        "zh": "表示",
+        "py": "biǎoshì",
+        "gl": "to express / state"
+       },
+       {
+        "zh": "将",
+        "py": "jiāng",
+        "gl": "will / shall"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "at"
+       },
+       {
+        "zh": "合适",
+        "py": "héshì",
+        "gl": "appropriate / suitable"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "modifying particle"
+       },
+       {
+        "zh": "时间",
+        "py": "shíjiān",
+        "gl": "time"
+       },
+       {
+        "zh": "启动",
+        "py": "qǐdòng",
+        "gl": "to launch / start"
+       },
+       {
+        "zh": "第六代",
+        "py": "dì-liù dài",
+        "gl": "sixth generation (6G)"
+       },
+       {
+        "zh": "移动通信",
+        "py": "yídòng tōngxìn",
+        "gl": "mobile communication"
+       },
+       {
+        "zh": "网络",
+        "py": "wǎngluò",
+        "gl": "network"
+       },
+       {
+        "zh": "建设",
+        "py": "jiànshè",
+        "gl": "construction"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "同时",
+        "py": "tóngshí",
+        "gl": "at the same time"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "重点",
+        "py": "zhòngdiǎn",
+        "gl": "key / priority"
+       },
+       {
+        "zh": "区域",
+        "py": "qūyù",
+        "gl": "areas / regions"
+       },
+       {
+        "zh": "部署",
+        "py": "bùshǔ",
+        "gl": "to deploy"
+       },
+       {
+        "zh": "升级版",
+        "py": "shēngjíbǎn",
+        "gl": "upgraded version"
+       },
+       {
+        "zh": "第五代",
+        "py": "dì-wǔ dài",
+        "gl": "fifth generation (5G)"
+       },
+       {
+        "zh": "通信网络",
+        "py": "tōngxìn wǎngluò",
+        "gl": "communication network"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "万兆光网",
+        "py": "wànzhào guāngwǎng",
+        "gl": "10-gigabit optical network"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 131.01,
+      "end": 144.31
+     },
+     {
+      "zh": "方案还提出到2030年基本建成低轨卫星互联网。",
+      "en": "The plan also proposes basically completing the construction of a low-Earth orbit satellite internet by 2030.",
+      "segments": [
+       {
+        "zh": "方案",
+        "py": "fāng'àn",
+        "gl": "plan"
+       },
+       {
+        "zh": "还",
+        "py": "hái",
+        "gl": "also"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "to propose"
+       },
+       {
+        "zh": "到",
+        "py": "dào",
+        "gl": "by"
+       },
+       {
+        "zh": "2030"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "基本",
+        "py": "jīběn",
+        "gl": "basically / fundamentally"
+       },
+       {
+        "zh": "建成",
+        "py": "jiànchéng",
+        "gl": "to build / complete"
+       },
+       {
+        "zh": "低轨卫星互联网",
+        "py": "dīguǐ wèixīng hùliánwǎng",
+        "gl": "low-Earth orbit satellite internet"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 145.55,
+      "end": 151.27
+     },
+     {
+      "zh": "低轨卫星互联网，可以理解为利用低轨道卫星提供全球覆盖的网络服务。",
+      "en": "Low-Earth orbit satellite internet can be understood as network services providing global coverage by using low-orbit satellites.",
+      "segments": [
+       {
+        "zh": "低轨卫星互联网",
+        "py": "dīguǐ wèixīng hùliánwǎng",
+        "gl": "low-Earth orbit satellite internet"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "可以",
+        "py": "kěyǐ",
+        "gl": "can"
+       },
+       {
+        "zh": "理解",
+        "py": "lǐjiě",
+        "gl": "to understand"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "as"
+       },
+       {
+        "zh": "利用",
+        "py": "lìyòng",
+        "gl": "to utilize / use"
+       },
+       {
+        "zh": "低轨道",
+        "py": "dī guǐdào",
+        "gl": "low orbit"
+       },
+       {
+        "zh": "卫星",
+        "py": "wèixīng",
+        "gl": "satellite"
+       },
+       {
+        "zh": "提供",
+        "py": "tígōng",
+        "gl": "to provide"
+       },
+       {
+        "zh": "全球",
+        "py": "quánqiú",
+        "gl": "global"
+       },
+       {
+        "zh": "覆盖",
+        "py": "fùgài",
+        "gl": "coverage"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "modifying particle"
+       },
+       {
+        "zh": "网络服务",
+        "py": "wǎngluò fúwù",
+        "gl": "network service"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 152.4,
+      "end": 159.84
+     },
+     {
+      "zh": "此外，方案要求工业互联网和车联网实现规模化发展。",
+      "en": "In addition, the plan calls for achieving large-scale development in the industrial internet and the internet of vehicles.",
+      "segments": [
+       {
+        "zh": "此外",
+        "py": "cǐwài",
+        "gl": "in addition / furthermore"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "方案",
+        "py": "fāng'àn",
+        "gl": "plan"
+       },
+       {
+        "zh": "要求",
+        "py": "yāoqiú",
+        "gl": "to require / call for"
+       },
+       {
+        "zh": "工业互联网",
+        "py": "gōngyè hùliánwǎng",
+        "gl": "industrial internet"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "车联网",
+        "py": "chēliánwǎng",
+        "gl": "internet of vehicles (IoV)"
+       },
+       {
+        "zh": "实现",
+        "py": "shíxiàn",
+        "gl": "to achieve / realize"
+       },
+       {
+        "zh": "规模化",
+        "py": "guīmóhuà",
+        "gl": "large-scale / scale-oriented"
+       },
+       {
+        "zh": "发展",
+        "py": "fāzhǎn",
+        "gl": "development"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 160.92,
+      "end": 166.33
+     },
+     {
+      "zh": "这项规划重点涉及电信运营商、卫星制造企业、光通信设备企业以及智能汽车产业链公司。",
+      "en": "This plan primarily involves telecom operators, satellite manufacturers, optical communication equipment companies, and smart vehicle supply-chain enterprises.",
+      "segments": [
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "this"
+       },
+       {
+        "zh": "项",
+        "py": "xiàng",
+        "gl": "measure word for plans"
+       },
+       {
+        "zh": "规划",
+        "py": "guīhuà",
+        "gl": "plan / programming"
+       },
+       {
+        "zh": "重点",
+        "py": "zhòngdiǎn",
+        "gl": "primarily / focused on"
+       },
+       {
+        "zh": "涉及",
+        "py": "shèjí",
+        "gl": "to involve / relate to"
+       },
+       {
+        "zh": "电信",
+        "py": "diànxìn",
+        "gl": "telecom"
+       },
+       {
+        "zh": "运营商",
+        "py": "yùnyíngshāng",
+        "gl": "operators / carriers"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "卫星",
+        "py": "wèixīng",
+        "gl": "satellite"
+       },
+       {
+        "zh": "制造",
+        "py": "zhìzào",
+        "gl": "manufacturing"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "光通信",
+        "py": "guāng tōngxìn",
+        "gl": "optical communication"
+       },
+       {
+        "zh": "设备",
+        "py": "shèbèi",
+        "gl": "equipment"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "以及",
+        "py": "yǐjí",
+        "gl": "as well as"
+       },
+       {
+        "zh": "智能汽车",
+        "py": "zhìnéng qìchē",
+        "gl": "smart vehicles"
+       },
+       {
+        "zh": "产业链",
+        "py": "chǎnyèliàn",
+        "gl": "industry chain"
+       },
+       {
+        "zh": "公司",
+        "py": "gōngsī",
+        "gl": "companies"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 167.34,
+      "end": 177.86
+     }
+    ],
+    [
+     {
+      "zh": "第三条重要新闻来自中国人民银行。",
+      "en": "The third major news item comes from the People's Bank of China.",
+      "segments": [
+       {
+        "zh": "第三",
+        "py": "dì-sān",
+        "gl": "third"
+       },
+       {
+        "zh": "条",
+        "py": "tiáo",
+        "gl": "measure word for news items"
+       },
+       {
+        "zh": "重要",
+        "py": "zhòngyào",
+        "gl": "important"
+       },
+       {
+        "zh": "新闻",
+        "py": "xīnwén",
+        "gl": "news"
+       },
+       {
+        "zh": "来自",
+        "py": "láizì",
+        "gl": "comes from"
+       },
+       {
+        "zh": "中国人民银行",
+        "py": "Zhōngguó Rénmín Yínháng",
+        "gl": "People's Bank of China (PBOC, central bank)"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 178.56,
+      "end": 182.21
+     },
+     {
+      "zh": "中国人民银行在11月27日发布了《中国金融稳定报告（2026）》。",
+      "en": "On November 27, the People's Bank of China released the China Financial Stability Report (2026).",
+      "segments": [
+       {
+        "zh": "中国人民银行",
+        "py": "Zhōngguó Rénmín Yínháng",
+        "gl": "People's Bank of China (PBOC, central bank)"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "on"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month / November"
+       },
+       {
+        "zh": "27"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "发布",
+        "py": "fābù",
+        "gl": "to release / publish"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action marker"
+       },
+       {
+        "zh": "《"
+       },
+       {
+        "zh": "中国",
+        "py": "Zhōngguó",
+        "gl": "China"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "financial"
+       },
+       {
+        "zh": "稳定",
+        "py": "wěndìng",
+        "gl": "stability"
+       },
+       {
+        "zh": "报告",
+        "py": "bàogào",
+        "gl": "report"
+       },
+       {
+        "zh": "（"
+       },
+       {
+        "zh": "2026"
+       },
+       {
+        "zh": "）"
+       },
+       {
+        "zh": "》"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 182.59,
+      "end": 189.76
+     },
+     {
+      "zh": "报告回顾了2025年经济运行情况，全年国内生产总值达到140.19万亿元，同比增长5%。",
+      "en": "The report reviewed economic performance in 2025, noting that full-year gross domestic product reached 140.19 trillion yuan, up 5% year-on-year.",
+      "segments": [
+       {
+        "zh": "报告",
+        "py": "bàogào",
+        "gl": "report"
+       },
+       {
+        "zh": "回顾",
+        "py": "huígù",
+        "gl": "to review"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action marker"
+       },
+       {
+        "zh": "2025"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "经济",
+        "py": "jīngjì",
+        "gl": "economy / economic"
+       },
+       {
+        "zh": "运行",
+        "py": "yùnxíng",
+        "gl": "operation / performance"
+       },
+       {
+        "zh": "情况",
+        "py": "qíngkuàng",
+        "gl": "conditions"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "全年",
+        "py": "quánnián",
+        "gl": "full year"
+       },
+       {
+        "zh": "国内生产总值",
+        "py": "guónèi shēngchǎn zǒngzhí",
+        "gl": "gross domestic product (GDP)"
+       },
+       {
+        "zh": "达到",
+        "py": "dádào",
+        "gl": "to reach"
+       },
+       {
+        "zh": "140.19"
+       },
+       {
+        "zh": "万亿",
+        "py": "wànyì",
+        "gl": "trillion"
+       },
+       {
+        "zh": "元",
+        "py": "yuán",
+        "gl": "yuan (RMB)"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "同比",
+        "py": "tóngbǐ",
+        "gl": "year-on-year"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "to grow / increase"
+       },
+       {
+        "zh": "5"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 190.05,
+      "end": 201.39
+     },
+     {
+      "zh": "在货币政策方面，报告指出2025年下调了存款准备金率0.5个百分点，释放了约1万亿元长期流动性。",
+      "en": "In terms of monetary policy, the report pointed out that the reserve requirement ratio was lowered by 0.5 percentage points in 2025, releasing approximately 1 trillion yuan in long-term liquidity.",
+      "segments": [
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "货币政策",
+        "py": "huòbì zhèngcè",
+        "gl": "monetary policy"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "aspect / terms"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "报告",
+        "py": "bàogào",
+        "gl": "report"
+       },
+       {
+        "zh": "指出",
+        "py": "zhǐchū",
+        "gl": "to point out"
+       },
+       {
+        "zh": "2025"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "下调",
+        "py": "xiàtiáo",
+        "gl": "to cut / lower"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action marker"
+       },
+       {
+        "zh": "存款准备金率",
+        "py": "cúnkuǎn zhǔnbèijīn lǜ",
+        "gl": "reserve requirement ratio (RRR)"
+       },
+       {
+        "zh": "0.5"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "measure word"
+       },
+       {
+        "zh": "百分点",
+        "py": "bǎifēndiǎn",
+        "gl": "percentage point"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "释放",
+        "py": "shìfàng",
+        "gl": "to release / unleash"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action marker"
+       },
+       {
+        "zh": "约",
+        "py": "yuē",
+        "gl": "about / approximately"
+       },
+       {
+        "zh": "1"
+       },
+       {
+        "zh": "万亿",
+        "py": "wànyì",
+        "gl": "trillion"
+       },
+       {
+        "zh": "元",
+        "py": "yuán",
+        "gl": "yuan (RMB)"
+       },
+       {
+        "zh": "长期",
+        "py": "chángqī",
+        "gl": "long-term"
+       },
+       {
+        "zh": "流动性",
+        "py": "liúdòngxìng",
+        "gl": "liquidity"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 201.65,
+      "end": 213.39
+     },
+     {
+      "zh": "报告强调要坚持逆周期调节。",
+      "en": "The report emphasized the need to adhere to counter-cyclical regulation.",
+      "segments": [
+       {
+        "zh": "报告",
+        "py": "bàogào",
+        "gl": "report"
+       },
+       {
+        "zh": "强调",
+        "py": "qiángdiào",
+        "gl": "to emphasize"
+       },
+       {
+        "zh": "要",
+        "py": "yào",
+        "gl": "to need to / must"
+       },
+       {
+        "zh": "坚持",
+        "py": "jiānchí",
+        "gl": "to adhere to / persist in"
+       },
+       {
+        "zh": "逆周期调节",
+        "py": "nìzhōuqī tiáojié",
+        "gl": "counter-cyclical regulation"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 213.62,
+      "end": 216.92
+     },
+     {
+      "zh": "逆周期调节，也就是说在经济面临压力时政府主动采取支持措施。",
+      "en": "Counter-cyclical regulation means that the government takes proactive support measures when the economy faces downward pressure.",
+      "segments": [
+       {
+        "zh": "逆周期调节",
+        "py": "nìzhōuqī tiáojié",
+        "gl": "counter-cyclical regulation"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "也就是说",
+        "py": "yějiùshì shuō",
+        "gl": "that is to say"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "when / during"
+       },
+       {
+        "zh": "经济",
+        "py": "jīngjì",
+        "gl": "economy"
+       },
+       {
+        "zh": "面临",
+        "py": "miànlín",
+        "gl": "to face / encounter"
+       },
+       {
+        "zh": "压力",
+        "py": "yālì",
+        "gl": "pressure"
+       },
+       {
+        "zh": "时",
+        "py": "shí",
+        "gl": "when / at the time of"
+       },
+       {
+        "zh": "政府",
+        "py": "zhèngfǔ",
+        "gl": "government"
+       },
+       {
+        "zh": "主动",
+        "py": "zhǔdòng",
+        "gl": "proactively"
+       },
+       {
+        "zh": "采取",
+        "py": "cǎiqǔ",
+        "gl": "to adopt / take"
+       },
+       {
+        "zh": "支持",
+        "py": "zhīchí",
+        "gl": "support / supporting"
+       },
+       {
+        "zh": "措施",
+        "py": "cuòshī",
+        "gl": "measures"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 217.22,
+      "end": 224.47
+     },
+     {
+      "zh": "关于地方债务，报告表示地方政府融资平台的数量和金融债务规模比2023年初明显下降。",
+      "en": "Regarding local government debt, the report stated that the number of local government financing vehicles and the size of their financial debts had decreased significantly compared to early 2023.",
+      "segments": [
+       {
+        "zh": "关于",
+        "py": "guānyú",
+        "gl": "regarding / concerning"
+       },
+       {
+        "zh": "地方",
+        "py": "dìfāng",
+        "gl": "local"
+       },
+       {
+        "zh": "债务",
+        "py": "zhàiwù",
+        "gl": "debt"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "报告",
+        "py": "bàogào",
+        "gl": "report"
+       },
+       {
+        "zh": "表示",
+        "py": "biǎoshì",
+        "gl": "to state / indicate"
+       },
+       {
+        "zh": "地方政府融资平台",
+        "py": "dìfāng zhèngfǔ róngzī píngtái",
+        "gl": "local government financing vehicles (LGFVs)"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "possessive particle"
+       },
+       {
+        "zh": "数量",
+        "py": "shùliàng",
+        "gl": "number / quantity"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "financial"
+       },
+       {
+        "zh": "债务",
+        "py": "zhàiwù",
+        "gl": "debt"
+       },
+       {
+        "zh": "规模",
+        "py": "guīmó",
+        "gl": "scale / size"
+       },
+       {
+        "zh": "比",
+        "py": "bǐ",
+        "gl": "compared to"
+       },
+       {
+        "zh": "2023"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "初",
+        "py": "chū",
+        "gl": "beginning / early"
+       },
+       {
+        "zh": "明显",
+        "py": "míngxiǎn",
+        "gl": "noticeably / significantly"
+       },
+       {
+        "zh": "下降",
+        "py": "xiàjiàng",
+        "gl": "to decline / fall"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 224.61,
+      "end": 234.85
+     },
+     {
+      "zh": "地方政府融资平台，意思是地方政府为了投资基础设施而设立的公司。",
+      "en": "A local government financing vehicle refers to a company established by a local government to invest in infrastructure.",
+      "segments": [
+       {
+        "zh": "地方政府融资平台",
+        "py": "dìfāng zhèngfǔ róngzī píngtái",
+        "gl": "local government financing vehicles (LGFVs)"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "意思",
+        "py": "yìsi",
+        "gl": "meaning"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "地方",
+        "py": "dìfāng",
+        "gl": "local"
+       },
+       {
+        "zh": "政府",
+        "py": "zhèngfǔ",
+        "gl": "government"
+       },
+       {
+        "zh": "为了",
+        "py": "wèile",
+        "gl": "in order to"
+       },
+       {
+        "zh": "投资",
+        "py": "tóuzī",
+        "gl": "to invest in"
+       },
+       {
+        "zh": "基础设施",
+        "py": "jīchǔ shèshī",
+        "gl": "infrastructure"
+       },
+       {
+        "zh": "而",
+        "py": "ér",
+        "gl": "and then / so as to"
+       },
+       {
+        "zh": "设立",
+        "py": "shèlì",
+        "gl": "to establish / set up"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "modifying particle"
+       },
+       {
+        "zh": "公司",
+        "py": "gōngsī",
+        "gl": "company"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 235.15,
+      "end": 242.52
+     },
+     {
+      "zh": "报告还承诺保持流动性合理充裕。",
+      "en": "The report also pledged to keep liquidity reasonably ample.",
+      "segments": [
+       {
+        "zh": "报告",
+        "py": "bàogào",
+        "gl": "report"
+       },
+       {
+        "zh": "还",
+        "py": "hái",
+        "gl": "also"
+       },
+       {
+        "zh": "承诺",
+        "py": "chéngnuò",
+        "gl": "to pledge / promise"
+       },
+       {
+        "zh": "保持",
+        "py": "bǎochí",
+        "gl": "to maintain / keep"
+       },
+       {
+        "zh": "流动性",
+        "py": "liúdòngxìng",
+        "gl": "liquidity"
+       },
+       {
+        "zh": "合理",
+        "py": "hélǐ",
+        "gl": "reasonably / appropriate"
+       },
+       {
+        "zh": "充裕",
+        "py": "chōngyù",
+        "gl": "ample / abundant"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 242.73,
+      "end": 246.24
+     },
+     {
+      "zh": "这项报告直接关系到商业银行、证券公司和地方基础设施建设企业。",
+      "en": "This report is directly related to commercial banks, securities firms, and local infrastructure construction enterprises.",
+      "segments": [
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "this"
+       },
+       {
+        "zh": "项",
+        "py": "xiàng",
+        "gl": "measure word for reports"
+       },
+       {
+        "zh": "报告",
+        "py": "bàogào",
+        "gl": "report"
+       },
+       {
+        "zh": "直接",
+        "py": "zhíjiē",
+        "gl": "directly"
+       },
+       {
+        "zh": "关系到",
+        "py": "guānxì dào",
+        "gl": "relates to / affects"
+       },
+       {
+        "zh": "商业银行",
+        "py": "shāngyè yínháng",
+        "gl": "commercial banks"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "证券公司",
+        "py": "zhèngquàn gōngsī",
+        "gl": "securities firms"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "地方",
+        "py": "dìfāng",
+        "gl": "local"
+       },
+       {
+        "zh": "基础设施",
+        "py": "jīchǔ shèshī",
+        "gl": "infrastructure"
+       },
+       {
+        "zh": "建设",
+        "py": "jiànshè",
+        "gl": "construction"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 246.56,
+      "end": 253.91
+     }
+    ],
+    [
+     {
+      "zh": "第四条重要新闻来自国家统计局的工业利润数据。",
+      "en": "The fourth major news item comes from industrial profit data released by the National Bureau of Statistics.",
+      "segments": [
+       {
+        "zh": "第四",
+        "py": "dì-sì",
+        "gl": "fourth"
+       },
+       {
+        "zh": "条",
+        "py": "tiáo",
+        "gl": "measure word for news items"
+       },
+       {
+        "zh": "重要",
+        "py": "zhòngyào",
+        "gl": "important"
+       },
+       {
+        "zh": "新闻",
+        "py": "xīnwén",
+        "gl": "news"
+       },
+       {
+        "zh": "来自",
+        "py": "láizì",
+        "gl": "comes from"
+       },
+       {
+        "zh": "国家统计局",
+        "py": "Guójiā Tǒngjìjú",
+        "gl": "National Bureau of Statistics (NBS)"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "possessive particle"
+       },
+       {
+        "zh": "工业",
+        "py": "gōngyè",
+        "gl": "industrial"
+       },
+       {
+        "zh": "利润",
+        "py": "lìrùn",
+        "gl": "profit"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 254.61,
+      "end": 259.79
+     },
+     {
+      "zh": "国家统计局在11月27日发布了2026年1到10月份的工业企业经营表现。",
+      "en": "On November 27, the National Bureau of Statistics published the operating performance of industrial enterprises from January to October 2026.",
+      "segments": [
+       {
+        "zh": "国家统计局",
+        "py": "Guójiā Tǒngjìjú",
+        "gl": "National Bureau of Statistics (NBS)"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "on"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month / November"
+       },
+       {
+        "zh": "27"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "发布",
+        "py": "fābù",
+        "gl": "to publish / release"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action marker"
+       },
+       {
+        "zh": "2026"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "1"
+       },
+       {
+        "zh": "到",
+        "py": "dào",
+        "gl": "to / through"
+       },
+       {
+        "zh": "10"
+       },
+       {
+        "zh": "月份",
+        "py": "yuèfèn",
+        "gl": "month"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "modifying particle"
+       },
+       {
+        "zh": "工业",
+        "py": "gōngyè",
+        "gl": "industrial"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "经营",
+        "py": "jīngyíng",
+        "gl": "operating / business"
+       },
+       {
+        "zh": "表现",
+        "py": "biǎoxiàn",
+        "gl": "performance"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 260.14,
+      "end": 269.13
+     },
+     {
+      "zh": "数据显示，全国规模以上工业企业利润总额为67373.6亿元，同比增长16.0%。",
+      "en": "Data showed that total profits of industrial enterprises above designated size nationwide reached 6,737.36 billion yuan, up 16.0% year-on-year.",
+      "segments": [
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "显示",
+        "py": "xiǎnshì",
+        "gl": "to show / indicate"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "全国",
+        "py": "quánguó",
+        "gl": "nationwide / whole country"
+       },
+       {
+        "zh": "规模以上工业企业",
+        "py": "guīmó yǐshàng gōngyè qǐyè",
+        "gl": "industrial enterprises above designated size"
+       },
+       {
+        "zh": "利润",
+        "py": "lìrùn",
+        "gl": "profit"
+       },
+       {
+        "zh": "总额",
+        "py": "zǒng'é",
+        "gl": "total amount"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "to be / stood at"
+       },
+       {
+        "zh": "67373.6"
+       },
+       {
+        "zh": "亿",
+        "py": "yì",
+        "gl": "hundred million"
+       },
+       {
+        "zh": "元",
+        "py": "yuán",
+        "gl": "yuan (RMB)"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "同比",
+        "py": "tóngbǐ",
+        "gl": "year-on-year"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "to increase / grow"
+       },
+       {
+        "zh": "16.0"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 269.29,
+      "end": 279.65
+     },
+     {
+      "zh": "规模以上工业企业，简单来说就是年主营业务收入达到2000万元及以上的工业企业。",
+      "en": "Industrial enterprises above designated size simply refer to industrial enterprises whose annual revenue from primary business activities reaches 20 million yuan or more.",
+      "segments": [
+       {
+        "zh": "规模以上工业企业",
+        "py": "guīmó yǐshàng gōngyè qǐyè",
+        "gl": "industrial enterprises above designated size"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "简单来说",
+        "py": "jiǎndān láishuō",
+        "gl": "simply put"
+       },
+       {
+        "zh": "就是",
+        "py": "jiùshì",
+        "gl": "is precisely"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "annual / yearly"
+       },
+       {
+        "zh": "主营业务",
+        "py": "zhǔyíng yèwù",
+        "gl": "primary business / main operations"
+       },
+       {
+        "zh": "收入",
+        "py": "shōurù",
+        "gl": "revenue / income"
+       },
+       {
+        "zh": "达到",
+        "py": "dádào",
+        "gl": "to reach"
+       },
+       {
+        "zh": "2000"
+       },
+       {
+        "zh": "万",
+        "py": "wàn",
+        "gl": "ten thousand"
+       },
+       {
+        "zh": "元",
+        "py": "yuán",
+        "gl": "yuan (RMB)"
+       },
+       {
+        "zh": "及",
+        "py": "jí",
+        "gl": "and"
+       },
+       {
+        "zh": "以上",
+        "py": "yǐshàng",
+        "gl": "above / more"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "modifying particle"
+       },
+       {
+        "zh": "工业",
+        "py": "gōngyè",
+        "gl": "industrial"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 280.07,
+      "end": 289.06
+     },
+     {
+      "zh": "报告指出利润增长主要依靠新动能带动。",
+      "en": "The report indicated that profit growth was mainly driven by new growth drivers.",
+      "segments": [
+       {
+        "zh": "报告",
+        "py": "bàogào",
+        "gl": "report"
+       },
+       {
+        "zh": "指出",
+        "py": "zhǐchū",
+        "gl": "to point out"
+       },
+       {
+        "zh": "利润",
+        "py": "lìrùn",
+        "gl": "profit"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "growth"
+       },
+       {
+        "zh": "主要",
+        "py": "zhǔyào",
+        "gl": "mainly"
+       },
+       {
+        "zh": "依靠",
+        "py": "yīkào",
+        "gl": "to rely on"
+       },
+       {
+        "zh": "新动能",
+        "py": "xīn dòngnéng",
+        "gl": "new growth drivers / momentum"
+       },
+       {
+        "zh": "带动",
+        "py": "dàidòng",
+        "gl": "to drive / spur"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 290.31,
+      "end": 294.52
+     },
+     {
+      "zh": "其中电子行业表现最为明显，人工智能算力需求带动了存储芯片等行业利润上涨。",
+      "en": "Among them, the electronics sector showed the most prominent performance, with demand for AI computing power driving profit growth in sectors such as memory chips.",
+      "segments": [
+       {
+        "zh": "其中",
+        "py": "qízhōng",
+        "gl": "among which"
+       },
+       {
+        "zh": "电子",
+        "py": "diànzǐ",
+        "gl": "electronics"
+       },
+       {
+        "zh": "行业",
+        "py": "hángyè",
+        "gl": "industry / sector"
+       },
+       {
+        "zh": "表现",
+        "py": "biǎoxiàn",
+        "gl": "performance"
+       },
+       {
+        "zh": "最为",
+        "py": "zuìwéi",
+        "gl": "most"
+       },
+       {
+        "zh": "明显",
+        "py": "míngxiǎn",
+        "gl": "prominent / evident"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "人工智能",
+        "py": "réngōng zhìnéng",
+        "gl": "artificial intelligence (AI)"
+       },
+       {
+        "zh": "算力",
+        "py": "suànlì",
+        "gl": "computing power"
+       },
+       {
+        "zh": "需求",
+        "py": "xūqiú",
+        "gl": "demand"
+       },
+       {
+        "zh": "带动",
+        "py": "dàidòng",
+        "gl": "to drive / propel"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action marker"
+       },
+       {
+        "zh": "存储芯片",
+        "py": "cúnchǔ xīnpiàn",
+        "gl": "memory chips"
+       },
+       {
+        "zh": "等",
+        "py": "děng",
+        "gl": "and other / etc."
+       },
+       {
+        "zh": "行业",
+        "py": "hángyè",
+        "gl": "industry / sector"
+       },
+       {
+        "zh": "利润",
+        "py": "lìrùn",
+        "gl": "profit"
+       },
+       {
+        "zh": "上涨",
+        "py": "shàngzhǎng",
+        "gl": "to rise / increase"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 294.8,
+      "end": 303.15
+     },
+     {
+      "zh": "高技术制造业利润同比增长50.9%，智算中心建设带动光纤制造利润增长6.7倍。",
+      "en": "Profits in high-tech manufacturing grew by 50.9% year-on-year, and intelligent computing center construction drove optical fiber manufacturing profits up 6.7-fold.",
+      "segments": [
+       {
+        "zh": "高技术",
+        "py": "gāo jìshù",
+        "gl": "high-tech"
+       },
+       {
+        "zh": "制造业",
+        "py": "zhìzàoyè",
+        "gl": "manufacturing industry"
+       },
+       {
+        "zh": "利润",
+        "py": "lìrùn",
+        "gl": "profit"
+       },
+       {
+        "zh": "同比",
+        "py": "tóngbǐ",
+        "gl": "year-on-year"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "to grow / increase"
+       },
+       {
+        "zh": "50.9"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "智算中心",
+        "py": "zhìsuàn zhōngxīn",
+        "gl": "intelligent computing center"
+       },
+       {
+        "zh": "建设",
+        "py": "jiànshè",
+        "gl": "construction"
+       },
+       {
+        "zh": "带动",
+        "py": "dàidòng",
+        "gl": "to drive / lead"
+       },
+       {
+        "zh": "光纤",
+        "py": "guāngxiān",
+        "gl": "optical fiber"
+       },
+       {
+        "zh": "制造",
+        "py": "zhìzào",
+        "gl": "manufacturing"
+       },
+       {
+        "zh": "利润",
+        "py": "lìrùn",
+        "gl": "profit"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "to grow / increase"
+       },
+       {
+        "zh": "6.7"
+       },
+       {
+        "zh": "倍",
+        "py": "bèi",
+        "gl": "times / -fold"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 303.55,
+      "end": 313.22
+     },
+     {
+      "zh": "这项数据直接反映了半导体芯片、光通信线缆和计算机整机制造企业的经营业绩。",
+      "en": "This data directly reflects the business performance of manufacturers of semiconductor chips, optical communication cables, and complete computer systems.",
+      "segments": [
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "this"
+       },
+       {
+        "zh": "项",
+        "py": "xiàng",
+        "gl": "measure word for data"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "直接",
+        "py": "zhíjiē",
+        "gl": "directly"
+       },
+       {
+        "zh": "反映",
+        "py": "fǎnyìng",
+        "gl": "to reflect"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "completed action marker"
+       },
+       {
+        "zh": "半导体芯片",
+        "py": "bàndǎotǐ xīnpiàn",
+        "gl": "semiconductor chips"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "光通信",
+        "py": "guāng tōngxìn",
+        "gl": "optical communication"
+       },
+       {
+        "zh": "线缆",
+        "py": "xiànlǎn",
+        "gl": "cables / wiring"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "计算机",
+        "py": "jìsuànjī",
+        "gl": "computer"
+       },
+       {
+        "zh": "整机",
+        "py": "zhěngjī",
+        "gl": "complete machine / complete unit"
+       },
+       {
+        "zh": "制造",
+        "py": "zhìzào",
+        "gl": "manufacturing"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "possessive particle"
+       },
+       {
+        "zh": "经营",
+        "py": "jīngyíng",
+        "gl": "operating / business"
+       },
+       {
+        "zh": "业绩",
+        "py": "yèjì",
+        "gl": "performance / results"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 313.62,
+      "end": 322.54
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "市场一周",
+   "paragraphs": [
+    "现在来看本周的金融市场与宏观数据表现。首先是股票市场，沪深300指数本周从3955点上涨到4063点，单周涨幅为2.7%。",
+    "在宏观金融数据方面，2026年10月份狭义货币增长4.4%，广义货币增长7.1%。两者增速的差距被称为货币剪刀差，当前剪刀差为负2.7个百分点。负的剪刀差通常表明企业将资金存为定期存款，实体经济中的现金流动依然偏弱。",
+    "另外，10年期国债收益率在11月27日降至1.60%。国债收益率持续处于低位，通常意味着市场对未来经济增长的预期较为谨慎，长期资金更倾向于避险资产。",
+    "信贷方面，2026年10月份新增人民币贷款为负5846亿元。新增贷款出现负增长，直接反映出企业和居民的借贷需求在当月出现收缩。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "现在来看本周的金融市场与宏观数据表现。",
+      "en": "Now let us look at the performance of the financial markets and macroeconomic data this week.",
+      "segments": [
+       {
+        "zh": "现在",
+        "py": "xiànzài",
+        "gl": "now"
+       },
+       {
+        "zh": "来看",
+        "py": "láikàn",
+        "gl": "look at"
+       },
+       {
+        "zh": "本周",
+        "py": "běnzhōu",
+        "gl": "this week"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "financial"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "宏观",
+        "py": "hóngguān",
+        "gl": "macroeconomic"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "表现",
+        "py": "biǎoxiàn",
+        "gl": "performance"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 323.71,
+      "end": 327.61
+     },
+     {
+      "zh": "首先是股票市场，沪深300指数本周从3955点上涨到4063点，单周涨幅为2.7%。",
+      "en": "First is the stock market: the CSI 300 Index rose from 3,955 to 4,063 points this week, with a single-week gain of 2.7%.",
+      "segments": [
+       {
+        "zh": "首先",
+        "py": "shǒuxiān",
+        "gl": "first"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "股票",
+        "py": "gǔpiào",
+        "gl": "stock"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "沪深",
+        "py": "Hùshēn",
+        "gl": "Shanghai-Shenzhen"
+       },
+       {
+        "zh": "300"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "本周",
+        "py": "běnzhōu",
+        "gl": "this week"
+       },
+       {
+        "zh": "从",
+        "py": "cóng",
+        "gl": "from"
+       },
+       {
+        "zh": "3955"
+       },
+       {
+        "zh": "点",
+        "py": "diǎn",
+        "gl": "points"
+       },
+       {
+        "zh": "上涨",
+        "py": "shàngzhǎng",
+        "gl": "to rise"
+       },
+       {
+        "zh": "到",
+        "py": "dào",
+        "gl": "to"
+       },
+       {
+        "zh": "4063"
+       },
+       {
+        "zh": "点",
+        "py": "diǎn",
+        "gl": "points"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "单周",
+        "py": "dānzhōu",
+        "gl": "single week"
+       },
+       {
+        "zh": "涨幅",
+        "py": "zhǎngfú",
+        "gl": "increase / gain"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "standing at"
+       },
+       {
+        "zh": "2.7"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 328.2,
+      "end": 339.52
+     }
+    ],
+    [
+     {
+      "zh": "在宏观金融数据方面，2026年10月份狭义货币增长4.4%，广义货币增长7.1%。",
+      "en": "In terms of macroeconomic and financial data, narrow money grew by 4.4% in October 2026, while broad money grew by 7.1%.",
+      "segments": [
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in"
+       },
+       {
+        "zh": "宏观",
+        "py": "hóngguān",
+        "gl": "macroeconomic"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "financial"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "aspect / terms"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "2026"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "10"
+       },
+       {
+        "zh": "月份",
+        "py": "yuèfèn",
+        "gl": "month"
+       },
+       {
+        "zh": "狭义货币",
+        "py": "xiáyì huòbì",
+        "gl": "narrow money (M1)"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "to grow / increase"
+       },
+       {
+        "zh": "4.4"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "广义货币",
+        "py": "guǎngyì huòbì",
+        "gl": "broad money (M2)"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "to grow / increase"
+       },
+       {
+        "zh": "7.1"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 340.21,
+      "end": 350.56
+     },
+     {
+      "zh": "两者增速的差距被称为货币剪刀差，当前剪刀差为负2.7个百分点。",
+      "en": "The gap between their growth rates is known as the monetary scissors gap, which currently stands at negative 2.7 percentage points.",
+      "segments": [
+       {
+        "zh": "两者",
+        "py": "liǎngzhě",
+        "gl": "the two / both"
+       },
+       {
+        "zh": "增速",
+        "py": "zēngsù",
+        "gl": "growth rate"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "差距",
+        "py": "chājù",
+        "gl": "gap"
+       },
+       {
+        "zh": "被",
+        "py": "bèi",
+        "gl": "passive marker"
+       },
+       {
+        "zh": "称为",
+        "py": "chēngwéi",
+        "gl": "called / known as"
+       },
+       {
+        "zh": "货币剪刀差",
+        "py": "huòbì jiǎndāochā",
+        "gl": "monetary scissors gap"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "当前",
+        "py": "dāngqián",
+        "gl": "currently"
+       },
+       {
+        "zh": "剪刀差",
+        "py": "jiǎndāochā",
+        "gl": "scissors gap"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "to be / stands at"
+       },
+       {
+        "zh": "负",
+        "py": "fù",
+        "gl": "negative"
+       },
+       {
+        "zh": "2.7"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "measure word"
+       },
+       {
+        "zh": "百分点",
+        "py": "bǎifēndiǎn",
+        "gl": "percentage point"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 351.2,
+      "end": 358.4
+     },
+     {
+      "zh": "负的剪刀差通常表明企业将资金存为定期存款，实体经济中的现金流动依然偏弱。",
+      "en": "A negative scissors gap usually indicates that enterprises are depositing funds into time deposits, and cash flow in the real economy remains relatively weak.",
+      "segments": [
+       {
+        "zh": "负",
+        "py": "fù",
+        "gl": "negative"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "adjectival marker"
+       },
+       {
+        "zh": "剪刀差",
+        "py": "jiǎndāochā",
+        "gl": "scissors gap"
+       },
+       {
+        "zh": "通常",
+        "py": "tōngcháng",
+        "gl": "usually"
+       },
+       {
+        "zh": "表明",
+        "py": "biǎomíng",
+        "gl": "to indicate"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises / companies"
+       },
+       {
+        "zh": "将",
+        "py": "jiāng",
+        "gl": "object disposal marker"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds / capital"
+       },
+       {
+        "zh": "存为",
+        "py": "cúnwéi",
+        "gl": "to deposit as"
+       },
+       {
+        "zh": "定期存款",
+        "py": "dìngqī cúnkuǎn",
+        "gl": "time deposit / fixed deposit"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "实体经济",
+        "py": "shítǐ jīngjì",
+        "gl": "real economy"
+       },
+       {
+        "zh": "中",
+        "py": "zhōng",
+        "gl": "in"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "现金流动",
+        "py": "xiànjīn liúdòng",
+        "gl": "cash flow"
+       },
+       {
+        "zh": "依然",
+        "py": "yīrán",
+        "gl": "still / remains"
+       },
+       {
+        "zh": "偏弱",
+        "py": "piānruò",
+        "gl": "on the weak side"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 358.92,
+      "end": 368.12
+     }
+    ],
+    [
+     {
+      "zh": "另外，10年期国债收益率在11月27日降至1.60%。",
+      "en": "In addition, the 10-year government bond yield dropped to 1.60% on November 27.",
+      "segments": [
+       {
+        "zh": "另外",
+        "py": "lìngwài",
+        "gl": "in addition"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "10"
+       },
+       {
+        "zh": "年期",
+        "py": "niánqī",
+        "gl": "-year term"
+       },
+       {
+        "zh": "国债",
+        "py": "guózhài",
+        "gl": "government bond"
+       },
+       {
+        "zh": "收益率",
+        "py": "shòuyìlǜ",
+        "gl": "yield rate"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "on"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "27"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "降至",
+        "py": "jiàngzhì",
+        "gl": "to fall to"
+       },
+       {
+        "zh": "1.60"
+       },
+       {
+        "zh": "%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 368.81,
+      "end": 375.47
+     },
+     {
+      "zh": "国债收益率持续处于低位，通常意味着市场对未来经济增长的预期较为谨慎，长期资金更倾向于避险资产。",
+      "en": "The government bond yield consistently staying at a low level usually indicates that the market's expectations for future economic growth are relatively cautious, with long-term capital leaning more toward safe-haven assets.",
+      "segments": [
+       {
+        "zh": "国债",
+        "py": "guózhài",
+        "gl": "government bond"
+       },
+       {
+        "zh": "收益率",
+        "py": "shòuyìlǜ",
+        "gl": "yield rate"
+       },
+       {
+        "zh": "持续",
+        "py": "chíxù",
+        "gl": "continuously"
+       },
+       {
+        "zh": "处于",
+        "py": "chǔyú",
+        "gl": "to be at / in"
+       },
+       {
+        "zh": "低位",
+        "py": "dīwèi",
+        "gl": "low level"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "通常",
+        "py": "tōngcháng",
+        "gl": "usually"
+       },
+       {
+        "zh": "意味着",
+        "py": "yìwèizhe",
+        "gl": "to mean / imply"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "对",
+        "py": "duì",
+        "gl": "toward"
+       },
+       {
+        "zh": "未来",
+        "py": "wèilái",
+        "gl": "future"
+       },
+       {
+        "zh": "经济增长",
+        "py": "jīngjì zēngzhǎng",
+        "gl": "economic growth"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "预期",
+        "py": "yùqī",
+        "gl": "expectation"
+       },
+       {
+        "zh": "较为",
+        "py": "jiàowéi",
+        "gl": "relatively"
+       },
+       {
+        "zh": "谨慎",
+        "py": "jǐnshèn",
+        "gl": "cautious"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "长期资金",
+        "py": "chángqī zījīn",
+        "gl": "long-term capital"
+       },
+       {
+        "zh": "更",
+        "py": "gèng",
+        "gl": "more"
+       },
+       {
+        "zh": "倾向于",
+        "py": "qīngxiàngyú",
+        "gl": "to incline towards"
+       },
+       {
+        "zh": "避险资产",
+        "py": "bìxiǎn zīchǎn",
+        "gl": "safe-haven assets"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 376.01,
+      "end": 387.35
+     }
+    ],
+    [
+     {
+      "zh": "信贷方面，2026年10月份新增人民币贷款为负5846亿元。",
+      "en": "On the credit front, new RMB loans in October 2026 stood at negative 584.6 billion yuan.",
+      "segments": [
+       {
+        "zh": "信贷",
+        "py": "xìndài",
+        "gl": "credit"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "aspect / front"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "2026"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "10"
+       },
+       {
+        "zh": "月份",
+        "py": "yuèfèn",
+        "gl": "month"
+       },
+       {
+        "zh": "新增",
+        "py": "xīnzēng",
+        "gl": "newly added / new"
+       },
+       {
+        "zh": "人民币",
+        "py": "Rénmínbì",
+        "gl": "RMB (currency)"
+       },
+       {
+        "zh": "贷款",
+        "py": "dàikuǎn",
+        "gl": "loan"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "to be / stood at"
+       },
+       {
+        "zh": "负",
+        "py": "fù",
+        "gl": "negative"
+       },
+       {
+        "zh": "5846"
+       },
+       {
+        "zh": "亿元",
+        "py": "yìyuán",
+        "gl": "hundred million yuan"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 388.06,
+      "end": 395.92
+     },
+     {
+      "zh": "新增贷款出现负增长，直接反映出企业和居民的借贷需求在当月出现收缩。",
+      "en": "Negative growth in new loans directly reflects that borrowing demand from both businesses and households contracted during that month.",
+      "segments": [
+       {
+        "zh": "新增",
+        "py": "xīnzēng",
+        "gl": "newly added / new"
+       },
+       {
+        "zh": "贷款",
+        "py": "dàikuǎn",
+        "gl": "loan"
+       },
+       {
+        "zh": "出现",
+        "py": "chūxiàn",
+        "gl": "to appear / show"
+       },
+       {
+        "zh": "负增长",
+        "py": "fùzēngzhǎng",
+        "gl": "negative growth"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "直接",
+        "py": "zhíjiē",
+        "gl": "directly"
+       },
+       {
+        "zh": "反映出",
+        "py": "fǎnyìngchū",
+        "gl": "to reflect"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "居民",
+        "py": "jūmín",
+        "gl": "households / residents"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "借贷",
+        "py": "jièdài",
+        "gl": "borrowing"
+       },
+       {
+        "zh": "需求",
+        "py": "xūqiú",
+        "gl": "demand"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in / during"
+       },
+       {
+        "zh": "当月",
+        "py": "dāngyuè",
+        "gl": "that month"
+       },
+       {
+        "zh": "出现",
+        "py": "chūxiàn",
+        "gl": "to experience / show"
+       },
+       {
+        "zh": "收缩",
+        "py": "shōusuō",
+        "gl": "contraction"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 396.51,
+      "end": 404.95
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "本周词语",
+   "paragraphs": [
+    "最后，我们回顾一下本期节目出现的六个核心专业词汇。",
+    "第一个词是增量政策，意思是政府新推出的补充调控措施。",
+    "第二个词是平准基金，简单来说就是专门用来稳定股票市场的资金。",
+    "第三个词是新一代通信网，指的是包含更高速地面网络和卫星网络的通信系统。",
+    "第四个词是低轨卫星互联网，可以理解为利用低轨道卫星提供全球覆盖的网络服务。",
+    "第五个词是逆周期调节，也就是说在经济面临压力时政府主动采取支持措施。",
+    "第六个词是规模以上工业企业，指的是年主营业务收入达到2000万元及以上的工业企业。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "最后，我们回顾一下本期节目出现的六个核心专业词汇。",
+      "en": "Finally, let's review the six core technical terms that appeared in this episode.",
+      "segments": [
+       {
+        "zh": "最后",
+        "py": "zuìhòu",
+        "gl": "finally"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "我们",
+        "py": "wǒmen",
+        "gl": "we"
+       },
+       {
+        "zh": "回顾",
+        "py": "huígù",
+        "gl": "review"
+       },
+       {
+        "zh": "一下",
+        "py": "yíxià",
+        "gl": "a bit"
+       },
+       {
+        "zh": "本期",
+        "py": "běnqī",
+        "gl": "this episode"
+       },
+       {
+        "zh": "节目",
+        "py": "jiémù",
+        "gl": "program"
+       },
+       {
+        "zh": "出现",
+        "py": "chūxiàn",
+        "gl": "appear"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "that"
+       },
+       {
+        "zh": "六",
+        "py": "liù",
+        "gl": "six"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "核心",
+        "py": "héxīn",
+        "gl": "core"
+       },
+       {
+        "zh": "专业",
+        "py": "zhuānyè",
+        "gl": "technical"
+       },
+       {
+        "zh": "词汇",
+        "py": "cíhuì",
+        "gl": "terms"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 406.12,
+      "end": 411.25
+     }
+    ],
+    [
+     {
+      "zh": "第一个词是增量政策，意思是政府新推出的补充调控措施。",
+      "en": "The first term is incremental policy, which refers to newly introduced supplementary regulatory measures by the government.",
+      "segments": [
+       {
+        "zh": "第一",
+        "py": "dìyī",
+        "gl": "first"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "词",
+        "py": "cí",
+        "gl": "term"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "增量政策",
+        "py": "zēngliàng zhèngcè",
+        "gl": "incremental policy"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "意思",
+        "py": "yìsi",
+        "gl": "meaning"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "政府",
+        "py": "zhèngfǔ",
+        "gl": "government"
+       },
+       {
+        "zh": "新",
+        "py": "xīn",
+        "gl": "newly"
+       },
+       {
+        "zh": "推出",
+        "py": "tuīchū",
+        "gl": "introduced"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[attributive particle]"
+       },
+       {
+        "zh": "补充",
+        "py": "bǔchōng",
+        "gl": "supplementary"
+       },
+       {
+        "zh": "调控",
+        "py": "tiáokòng",
+        "gl": "regulatory"
+       },
+       {
+        "zh": "措施",
+        "py": "cuòshī",
+        "gl": "measures"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 411.95,
+      "end": 420.14
+     }
+    ],
+    [
+     {
+      "zh": "第二个词是平准基金，简单来说就是专门用来稳定股票市场的资金。",
+      "en": "The second term is stabilization fund, which simply put is funds specifically used to stabilize the stock market.",
+      "segments": [
+       {
+        "zh": "第二",
+        "py": "dì'èr",
+        "gl": "second"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "词",
+        "py": "cí",
+        "gl": "term"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "平准基金",
+        "py": "píngzhǔn jījīn",
+        "gl": "stabilization fund"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "简单",
+        "py": "jiǎndān",
+        "gl": "simply"
+       },
+       {
+        "zh": "来说",
+        "py": "láishuō",
+        "gl": "speaking"
+       },
+       {
+        "zh": "就是",
+        "py": "jiùshì",
+        "gl": "namely"
+       },
+       {
+        "zh": "专门",
+        "py": "zhuānmén",
+        "gl": "specifically"
+       },
+       {
+        "zh": "用来",
+        "py": "yònglái",
+        "gl": "used to"
+       },
+       {
+        "zh": "稳定",
+        "py": "wěndìng",
+        "gl": "stabilize"
+       },
+       {
+        "zh": "股票",
+        "py": "gǔpiào",
+        "gl": "stock"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[attributive particle]"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 420.84,
+      "end": 429.47
+     }
+    ],
+    [
+     {
+      "zh": "第三个词是新一代通信网，指的是包含更高速地面网络和卫星网络的通信系统。",
+      "en": "The third term is next-generation communication network, referring to a communication system that encompasses higher-speed terrestrial networks and satellite networks.",
+      "segments": [
+       {
+        "zh": "第三",
+        "py": "dìsān",
+        "gl": "third"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "词",
+        "py": "cí",
+        "gl": "term"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "新一代通信网",
+        "py": "xīnyídài tōngxìnwǎng",
+        "gl": "next-generation communication network"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "指",
+        "py": "zhǐ",
+        "gl": "refer"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[nominalizing particle]"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "包含",
+        "py": "bāohán",
+        "gl": "encompass"
+       },
+       {
+        "zh": "更",
+        "py": "gèng",
+        "gl": "more"
+       },
+       {
+        "zh": "高速",
+        "py": "gāosù",
+        "gl": "high-speed"
+       },
+       {
+        "zh": "地面",
+        "py": "dìmiàn",
+        "gl": "terrestrial"
+       },
+       {
+        "zh": "网络",
+        "py": "wǎngluò",
+        "gl": "network"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "卫星",
+        "py": "wèixīng",
+        "gl": "satellite"
+       },
+       {
+        "zh": "网络",
+        "py": "wǎngluò",
+        "gl": "network"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[attributive particle]"
+       },
+       {
+        "zh": "通信",
+        "py": "tōngxìn",
+        "gl": "communication"
+       },
+       {
+        "zh": "系统",
+        "py": "xìtǒng",
+        "gl": "system"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 430.18,
+      "end": 438.88
+     }
+    ],
+    [
+     {
+      "zh": "第四个词是低轨卫星互联网，可以理解为利用低轨道卫星提供全球覆盖的网络服务。",
+      "en": "The fourth term is low-Earth orbit satellite internet, which can be understood as network services utilizing low-Earth orbit satellites to provide global coverage.",
+      "segments": [
+       {
+        "zh": "第四",
+        "py": "dìsì",
+        "gl": "fourth"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "词",
+        "py": "cí",
+        "gl": "term"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "低轨卫星互联网",
+        "py": "dīguǐ wèixīng hùliánwǎng",
+        "gl": "low-Earth orbit satellite internet"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "可以",
+        "py": "kěyǐ",
+        "gl": "can"
+       },
+       {
+        "zh": "理解",
+        "py": "lǐjiě",
+        "gl": "understand"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "as"
+       },
+       {
+        "zh": "利用",
+        "py": "lìyòng",
+        "gl": "utilize"
+       },
+       {
+        "zh": "低轨道",
+        "py": "dīguǐdào",
+        "gl": "low orbit"
+       },
+       {
+        "zh": "卫星",
+        "py": "wèixīng",
+        "gl": "satellite"
+       },
+       {
+        "zh": "提供",
+        "py": "tígōng",
+        "gl": "provide"
+       },
+       {
+        "zh": "全球",
+        "py": "quánqiú",
+        "gl": "global"
+       },
+       {
+        "zh": "覆盖",
+        "py": "fùgài",
+        "gl": "coverage"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[attributive particle]"
+       },
+       {
+        "zh": "网络",
+        "py": "wǎngluò",
+        "gl": "network"
+       },
+       {
+        "zh": "服务",
+        "py": "fúwù",
+        "gl": "service"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 439.59,
+      "end": 449.05
+     }
+    ],
+    [
+     {
+      "zh": "第五个词是逆周期调节，也就是说在经济面临压力时政府主动采取支持措施。",
+      "en": "The fifth term is counter-cyclical adjustment, which means that the government takes the initiative to adopt supportive measures when the economy faces pressure.",
+      "segments": [
+       {
+        "zh": "第五",
+        "py": "dìwǔ",
+        "gl": "fifth"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "词",
+        "py": "cí",
+        "gl": "term"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "逆周期调节",
+        "py": "nìzhōuqī tiáojié",
+        "gl": "counter-cyclical adjustment"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "也就是说",
+        "py": "yějiùshìshuō",
+        "gl": "that is to say"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "when"
+       },
+       {
+        "zh": "经济",
+        "py": "jīngjì",
+        "gl": "economy"
+       },
+       {
+        "zh": "面临",
+        "py": "miànlín",
+        "gl": "faces"
+       },
+       {
+        "zh": "压力",
+        "py": "yālì",
+        "gl": "pressure"
+       },
+       {
+        "zh": "时",
+        "py": "shí",
+        "gl": "when"
+       },
+       {
+        "zh": "政府",
+        "py": "zhèngfǔ",
+        "gl": "government"
+       },
+       {
+        "zh": "主动",
+        "py": "zhǔdòng",
+        "gl": "actively"
+       },
+       {
+        "zh": "采取",
+        "py": "cǎiqǔ",
+        "gl": "adopt"
+       },
+       {
+        "zh": "支持",
+        "py": "zhīchí",
+        "gl": "supportive"
+       },
+       {
+        "zh": "措施",
+        "py": "cuòshī",
+        "gl": "measures"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 449.74,
+      "end": 459.91
+     }
+    ],
+    [
+     {
+      "zh": "第六个词是规模以上工业企业，指的是年主营业务收入达到2000万元及以上的工业企业。",
+      "en": "The sixth term is industrial enterprises above designated size, referring to industrial enterprises whose annual prime operating revenue reaches 20 million yuan or more.",
+      "segments": [
+       {
+        "zh": "第六",
+        "py": "dìliù",
+        "gl": "sixth"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "[measure word]"
+       },
+       {
+        "zh": "词",
+        "py": "cí",
+        "gl": "term"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "规模以上工业企业",
+        "py": "guīmó yǐshàng gōngyè qǐyè",
+        "gl": "industrial enterprises above designated size"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "指",
+        "py": "zhǐ",
+        "gl": "refer"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[nominalizing particle]"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "annual"
+       },
+       {
+        "zh": "主营业务",
+        "py": "zhǔyíng yèwù",
+        "gl": "prime operating"
+       },
+       {
+        "zh": "收入",
+        "py": "shōurù",
+        "gl": "revenue"
+       },
+       {
+        "zh": "达到",
+        "py": "dádào",
+        "gl": "reaches"
+       },
+       {
+        "zh": "2000"
+       },
+       {
+        "zh": "万元",
+        "py": "wànyuán",
+        "gl": "ten thousand yuan"
+       },
+       {
+        "zh": "及",
+        "py": "jí",
+        "gl": "and"
+       },
+       {
+        "zh": "以上",
+        "py": "yǐshàng",
+        "gl": "above"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "[attributive particle]"
+       },
+       {
+        "zh": "工业",
+        "py": "gōngyè",
+        "gl": "industrial"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprises"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 460.6,
+      "end": 472.36
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "结尾",
+   "paragraphs": [
+    "本期节目的完整文本和词汇表已经更新在政策观察周报网站上，欢迎大家查阅和学习。",
+    "需要提醒大家的是，本节目内容仅供中文学习与经济观察参考，不构成任何投资建议。感谢您的收听，我们下期再见。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "本期节目的完整文本和词汇表已经更新在政策观察周报网站上，欢迎大家查阅和学习。",
+      "en": "The full transcript and vocabulary list for this episode have been updated on the Policy Watch Weekly website; everyone is welcome to check them out and study.",
+      "segments": [
+       {
+        "zh": "本期",
+        "py": "běnqī",
+        "gl": "this episode"
+       },
+       {
+        "zh": "节目",
+        "py": "jiémù",
+        "gl": "program / show"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "possessive particle"
+       },
+       {
+        "zh": "完整",
+        "py": "wánzhěng",
+        "gl": "complete / full"
+       },
+       {
+        "zh": "文本",
+        "py": "wénběn",
+        "gl": "text / transcript"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "词汇表",
+        "py": "cíhuìbiǎo",
+        "gl": "vocabulary list"
+       },
+       {
+        "zh": "已经",
+        "py": "yǐjīng",
+        "gl": "already"
+       },
+       {
+        "zh": "更新",
+        "py": "gēngxīn",
+        "gl": "updated"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "at / on"
+       },
+       {
+        "zh": "政策观察周报",
+        "py": "Zhèngcè Guānchá Zhōubào",
+        "gl": "Policy Watch Weekly (publication name)"
+       },
+       {
+        "zh": "网站",
+        "py": "wǎngzhàn",
+        "gl": "website"
+       },
+       {
+        "zh": "上",
+        "py": "shang",
+        "gl": "on"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "欢迎",
+        "py": "huānyíng",
+        "gl": "welcome"
+       },
+       {
+        "zh": "大家",
+        "py": "dàjiā",
+        "gl": "everyone"
+       },
+       {
+        "zh": "查阅",
+        "py": "cháyuè",
+        "gl": "to consult / to look up"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "学习",
+        "py": "xuéxí",
+        "gl": "to study / to learn"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 473.53,
+      "end": 482.71
+     }
+    ],
+    [
+     {
+      "zh": "需要提醒大家的是，本节目内容仅供中文学习与经济观察参考，不构成任何投资建议。",
+      "en": "Please note that the content of this program is for reference in Chinese language learning and economic observation only, and does not constitute any investment advice.",
+      "segments": [
+       {
+        "zh": "需要",
+        "py": "xūyào",
+        "gl": "need"
+       },
+       {
+        "zh": "提醒",
+        "py": "tíxǐng",
+        "gl": "to remind"
+       },
+       {
+        "zh": "大家",
+        "py": "dàjiā",
+        "gl": "everyone"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "nominalizer ('what...')"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "本",
+        "py": "běn",
+        "gl": "this"
+       },
+       {
+        "zh": "节目",
+        "py": "jiémù",
+        "gl": "program / show"
+       },
+       {
+        "zh": "内容",
+        "py": "nèiróng",
+        "gl": "content"
+       },
+       {
+        "zh": "仅供",
+        "py": "jǐnggōng",
+        "gl": "only for"
+       },
+       {
+        "zh": "中文",
+        "py": "Zhōngwén",
+        "gl": "Chinese language"
+       },
+       {
+        "zh": "学习",
+        "py": "xuéxí",
+        "gl": "learning"
+       },
+       {
+        "zh": "与",
+        "py": "yǔ",
+        "gl": "and"
+       },
+       {
+        "zh": "经济",
+        "py": "jīngjì",
+        "gl": "economy / economic"
+       },
+       {
+        "zh": "观察",
+        "py": "guānchá",
+        "gl": "observation"
+       },
+       {
+        "zh": "参考",
+        "py": "cānkǎo",
+        "gl": "reference"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "不",
+        "py": "bù",
+        "gl": "not"
+       },
+       {
+        "zh": "构成",
+        "py": "gòuchéng",
+        "gl": "to constitute"
+       },
+       {
+        "zh": "任何",
+        "py": "rènhé",
+        "gl": "any"
+       },
+       {
+        "zh": "投资",
+        "py": "tóuzī",
+        "gl": "investment"
+       },
+       {
+        "zh": "建议",
+        "py": "jiànyì",
+        "gl": "advice / suggestion"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 483.41,
+      "end": 492.87
+     },
+     {
+      "zh": "感谢您的收听，我们下期再见。",
+      "en": "Thank you for listening, and see you next time.",
+      "segments": [
+       {
+        "zh": "感谢",
+        "py": "gǎnxiè",
+        "gl": "thank / grateful"
+       },
+       {
+        "zh": "您",
+        "py": "nín",
+        "gl": "you (polite)"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "possessive particle"
+       },
+       {
+        "zh": "收听",
+        "py": "shōutīng",
+        "gl": "listening"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "我们",
+        "py": "wǒmen",
+        "gl": "we"
+       },
+       {
+        "zh": "下期",
+        "py": "xiàqī",
+        "gl": "next episode"
+       },
+       {
+        "zh": "再见",
+        "py": "zàijiàn",
+        "gl": "see you again"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 493.53,
+      "end": 496.92
+     }
+    ]
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "zh": "增量政策",
+   "pinyin": "zēng liàng zhèng cè",
+   "en": "incremental policies",
+   "explain_zh": "政府新推出的补充调控措施"
+  },
+  {
+   "zh": "平准基金",
+   "pinyin": "píng zhǔn jī jīn",
+   "en": "stabilisation fund",
+   "explain_zh": "专门用来稳定股票市场的资金"
+  },
+  {
+   "zh": "新一代通信网",
+   "pinyin": "xīn yí dài tōng xìn wǎng",
+   "en": "new-generation communications network",
+   "explain_zh": "包含更高速地面网络和卫星网络的通信系统"
+  },
+  {
+   "zh": "低轨卫星互联网",
+   "pinyin": "dī guǐ wèi xīng hù lián wǎng",
+   "en": "low-earth-orbit satellite internet",
+   "explain_zh": "利用低轨道卫星提供全球覆盖的网络服务"
+  },
+  {
+   "zh": "逆周期调节",
+   "pinyin": "nì zhōu qī tiáo jié",
+   "en": "counter-cyclical adjustment",
+   "explain_zh": "在经济面临压力时政府主动采取支持措施"
+  },
+  {
+   "zh": "地方政府融资平台",
+   "pinyin": "dì fāng zhèng fǔ róng zī píng tái",
+   "en": "local government financing platforms (LGFVs)",
+   "explain_zh": "地方政府为了投资基础设施而设立的公司"
+  },
+  {
+   "zh": "规模以上工业企业",
+   "pinyin": "guī mó yǐ shàng gōng yè qǐ yè",
+   "en": "industrial enterprises above designated size",
+   "explain_zh": "年主营业务收入达到2000万元及以上的工业企业"
+  }
+ ],
+ "id": "2026-11-29",
+ "start": "2026-11-23",
+ "end": "2026-11-29",
+ "by": "agy",
+ "chars": 1879,
+ "items": [
+  "84925d23cbad",
+  "df33d1b74e62",
+  "c2fcb911a5b1",
+  "82ebf0311bee",
+  "66c8373580a7",
+  "b82825672e27",
+  "c1ca71f4958a",
+  "bb10ffa0f14d",
+  "54d22f7259a8",
+  "8de85a8cc9ca",
+  "5b1e5808a794"
+ ],
+ "made": "2026-11-30T14:07",
+ "audio": "podcast/2026-11-29.mp3",
+ "seconds": 497,
+ "bytes": 3975902,
+ "voice": "Gemini Despina"
+}

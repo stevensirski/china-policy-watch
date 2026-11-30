@@ -1,0 +1,3883 @@
+{
+ "title": "2027年经济工作定调：财政更积极，货币适度宽松",
+ "sections": [
+  {
+   "heading": "开场",
+   "paragraphs": [
+    "大家好，欢迎收听政策观察周报。这一期的时间是12月7日到12月13日。本周的主题是，中国为2027年定下了经济工作的方向，同时公布了11月的物价数据。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "大家好，欢迎收听政策观察周报。",
+      "en": "Hello everyone, welcome to the Policy Watch weekly report.",
+      "segments": [
+       {
+        "zh": "大家好",
+        "py": "dàjiāhǎo",
+        "gl": "hello everyone"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "欢迎",
+        "py": "huānyíng",
+        "gl": "welcome"
+       },
+       {
+        "zh": "收听",
+        "py": "shōutīng",
+        "gl": "listen to (a broadcast)"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "观察",
+        "py": "guānchá",
+        "gl": "watch, observation"
+       },
+       {
+        "zh": "周报",
+        "py": "zhōubào",
+        "gl": "weekly report"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 0.0,
+      "end": 3.44
+     },
+     {
+      "zh": "这一期的时间是12月7日到12月13日。",
+      "en": "This episode covers December 7 to December 13.",
+      "segments": [
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "this"
+       },
+       {
+        "zh": "一",
+        "py": "yì",
+        "gl": "one"
+       },
+       {
+        "zh": "期",
+        "py": "qī",
+        "gl": "issue, episode"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(possessive particle)"
+       },
+       {
+        "zh": "时间",
+        "py": "shíjiān",
+        "gl": "time, period"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "7"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day (date)"
+       },
+       {
+        "zh": "到",
+        "py": "dào",
+        "gl": "to, until"
+       },
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "13"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day (date)"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 4.16,
+      "end": 8.2
+     },
+     {
+      "zh": "本周的主题是，中国为2027年定下了经济工作的方向，同时公布了11月的物价数据。",
+      "en": "This week's theme is that China has set the direction of its economic work for 2027, and at the same time released the price data for November.",
+      "segments": [
+       {
+        "zh": "本",
+        "py": "běn",
+        "gl": "this"
+       },
+       {
+        "zh": "周",
+        "py": "zhōu",
+        "gl": "week"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(possessive particle)"
+       },
+       {
+        "zh": "主题",
+        "py": "zhǔtí",
+        "gl": "theme, topic"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "中国",
+        "py": "Zhōngguó",
+        "gl": "China"
+       },
+       {
+        "zh": "为",
+        "py": "wèi",
+        "gl": "for"
+       },
+       {
+        "zh": "2027"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "定下",
+        "py": "dìngxià",
+        "gl": "to set, to fix"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "(completed action particle)"
+       },
+       {
+        "zh": "经济",
+        "py": "jīngjì",
+        "gl": "economy"
+       },
+       {
+        "zh": "工作",
+        "py": "gōngzuò",
+        "gl": "work"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(possessive particle)"
+       },
+       {
+        "zh": "方向",
+        "py": "fāngxiàng",
+        "gl": "direction"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "同时",
+        "py": "tóngshí",
+        "gl": "at the same time"
+       },
+       {
+        "zh": "公布",
+        "py": "gōngbù",
+        "gl": "to publish, to release"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "(completed action particle)"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(possessive particle)"
+       },
+       {
+        "zh": "物价",
+        "py": "wùjià",
+        "gl": "prices"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 8.92,
+      "end": 17.98
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "本周要闻",
+   "paragraphs": [
+    "第一，中央经济工作会议。12月9日至10日，会议在北京举行。会议把2027年的总体思路定为稳中求进，并把扩大内需和稳就业放在突出位置。财政政策方面，会议提出更加积极有效的财政政策，意思是赤字、债务规模和支出力度要安排得合适，并增加对地方的转移支付。货币政策方面，会议提出适度宽松的货币政策。简单来说，就是让市场资金保持充裕，会议还明确提到降准和降息这些工具。降准指的是，中国人民银行要求银行少放一些钱在央行，银行就能多放贷款。会议还提出要治理内卷式竞争，也就是企业之间的过度竞争。另外，会议要求完善资本市场稳市机制，指的是市场大幅波动时用来稳定市场的安排。",
+    "第二，物价数据。12月9日，国家统计局公布了11月的数据。工业生产者出厂价格指数，也就是工厂卖出产品的价格指数，同比上涨5.3%，但比上个月下降0.3%。其中采掘工业同比上涨22.8%，涨幅最大。居民消费价格指数，可以理解为老百姓买东西的价格水平，同比上涨0.6%，比上个月下降0.2%。食品价格下降3.7%，鲜菜下降23.6%，猪肉下降9.0%。国家统计局还说，从2026年1月起，两项指数都改用2025年作为基期。",
+    "第三，金融工作。12月11日，何立峰在全国金融系统工作会议上讲话。他是政治局委员，也是中央金融委员会办公室主任。他要求继续有序化解金融风险，严防“爆雷”。爆雷指的是企业或金融产品突然出现违约。他还要求用好资本市场稳市机制，监管从市场准入一直到退出。这些内容大多延续已有政策。同一天，国家发展改革委的工作会议提出，要推进109个重大项目，并激活民间投资，让投资止跌回稳。",
+    "第四，国务院常务会议。12月11日，国务院总理李强主持会议，安排落实中央经济工作会议的决定。会议要求政策靠前发力，换句话说，能早做的事情要尽早做，年底前后的政策也要顺利衔接。会议还听取了要素市场化配置综合改革试点的汇报，也就是让土地、劳动力、资本、技术和数据由市场来配置。会议没有给出新的数字目标，也没有提到新增支出。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "第一，中央经济工作会议。",
+      "en": "First, the Central Economic Work Conference.",
+      "segments": [
+       {
+        "zh": "第一",
+        "py": "dìyī",
+        "gl": "first"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "中央经济工作会议",
+        "py": "zhōngyāng jīngjì gōngzuò huìyì",
+        "gl": "Central Economic Work Conference"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 18.98,
+      "end": 21.7
+     },
+     {
+      "zh": "12月9日至10日，会议在北京举行。",
+      "en": "From December 9 to 10, the conference was held in Beijing.",
+      "segments": [
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "9"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "至",
+        "py": "zhì",
+        "gl": "to, until"
+       },
+       {
+        "zh": "10"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "conference"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "in, at"
+       },
+       {
+        "zh": "北京",
+        "py": "Běijīng",
+        "gl": "Beijing (city)"
+       },
+       {
+        "zh": "举行",
+        "py": "jǔxíng",
+        "gl": "be held"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 22.42,
+      "end": 26.06
+     },
+     {
+      "zh": "会议把2027年的总体思路定为稳中求进，并把扩大内需和稳就业放在突出位置。",
+      "en": "The conference set the overall approach for 2027 as seeking progress while maintaining stability, and put expanding domestic demand and stabilizing employment in a prominent position.",
+      "segments": [
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "conference"
+       },
+       {
+        "zh": "把",
+        "py": "bǎ",
+        "gl": "(object marker)"
+       },
+       {
+        "zh": "2027"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(possessive particle)"
+       },
+       {
+        "zh": "总体",
+        "py": "zǒngtǐ",
+        "gl": "overall"
+       },
+       {
+        "zh": "思路",
+        "py": "sīlù",
+        "gl": "approach, line of thinking"
+       },
+       {
+        "zh": "定为",
+        "py": "dìngwéi",
+        "gl": "set as"
+       },
+       {
+        "zh": "稳中求进",
+        "py": "wěn zhōng qiú jìn",
+        "gl": "seek progress while keeping stability"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "并",
+        "py": "bìng",
+        "gl": "and also"
+       },
+       {
+        "zh": "把",
+        "py": "bǎ",
+        "gl": "(object marker)"
+       },
+       {
+        "zh": "扩大",
+        "py": "kuòdà",
+        "gl": "expand"
+       },
+       {
+        "zh": "内需",
+        "py": "nèixū",
+        "gl": "domestic demand"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "稳",
+        "py": "wěn",
+        "gl": "stabilize"
+       },
+       {
+        "zh": "就业",
+        "py": "jiùyè",
+        "gl": "employment"
+       },
+       {
+        "zh": "放在",
+        "py": "fàngzài",
+        "gl": "put in"
+       },
+       {
+        "zh": "突出",
+        "py": "tūchū",
+        "gl": "prominent"
+       },
+       {
+        "zh": "位置",
+        "py": "wèizhi",
+        "gl": "position"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 26.8,
+      "end": 34.9
+     },
+     {
+      "zh": "财政政策方面，会议提出更加积极有效的财政政策，意思是赤字、债务规模和支出力度要安排得合适，并增加对地方的转移支付。",
+      "en": "On fiscal policy, the conference called for a more proactive and effective fiscal policy, meaning the deficit, the scale of debt and the strength of spending must be arranged appropriately, along with more transfer payments to local governments.",
+      "segments": [
+       {
+        "zh": "财政",
+        "py": "cáizhèng",
+        "gl": "fiscal"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "aspect, area"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "conference"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "put forward"
+       },
+       {
+        "zh": "更加",
+        "py": "gèngjiā",
+        "gl": "more"
+       },
+       {
+        "zh": "积极",
+        "py": "jījí",
+        "gl": "proactive"
+       },
+       {
+        "zh": "有效",
+        "py": "yǒuxiào",
+        "gl": "effective"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "财政",
+        "py": "cáizhèng",
+        "gl": "fiscal"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "意思",
+        "py": "yìsi",
+        "gl": "meaning"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "赤字",
+        "py": "chìzì",
+        "gl": "deficit"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "债务",
+        "py": "zhàiwù",
+        "gl": "debt"
+       },
+       {
+        "zh": "规模",
+        "py": "guīmó",
+        "gl": "scale"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "支出",
+        "py": "zhīchū",
+        "gl": "spending"
+       },
+       {
+        "zh": "力度",
+        "py": "lìdù",
+        "gl": "intensity"
+       },
+       {
+        "zh": "要",
+        "py": "yào",
+        "gl": "must"
+       },
+       {
+        "zh": "安排",
+        "py": "ānpái",
+        "gl": "arrange"
+       },
+       {
+        "zh": "得",
+        "py": "de",
+        "gl": "(complement particle)"
+       },
+       {
+        "zh": "合适",
+        "py": "héshì",
+        "gl": "appropriate"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "并",
+        "py": "bìng",
+        "gl": "and also"
+       },
+       {
+        "zh": "增加",
+        "py": "zēngjiā",
+        "gl": "increase"
+       },
+       {
+        "zh": "对",
+        "py": "duì",
+        "gl": "to, toward"
+       },
+       {
+        "zh": "地方",
+        "py": "dìfāng",
+        "gl": "local governments"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "转移支付",
+        "py": "zhuǎnyí zhīfù",
+        "gl": "transfer payments"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 35.6,
+      "end": 48.94
+     },
+     {
+      "zh": "货币政策方面，会议提出适度宽松的货币政策。",
+      "en": "On monetary policy, the conference called for a moderately loose monetary policy.",
+      "segments": [
+       {
+        "zh": "货币",
+        "py": "huòbì",
+        "gl": "monetary"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "aspect, area"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "conference"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "put forward"
+       },
+       {
+        "zh": "适度",
+        "py": "shìdù",
+        "gl": "moderate"
+       },
+       {
+        "zh": "宽松",
+        "py": "kuānsōng",
+        "gl": "loose, easy"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "货币",
+        "py": "huòbì",
+        "gl": "monetary"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 49.74,
+      "end": 54.28
+     },
+     {
+      "zh": "简单来说，就是让市场资金保持充裕，会议还明确提到降准和降息这些工具。",
+      "en": "Put simply, it means keeping market funds plentiful, and the conference also explicitly mentioned tools such as reserve requirement cuts and interest rate cuts.",
+      "segments": [
+       {
+        "zh": "简单",
+        "py": "jiǎndān",
+        "gl": "simple"
+       },
+       {
+        "zh": "来说",
+        "py": "láishuō",
+        "gl": "speaking of"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "就是",
+        "py": "jiùshì",
+        "gl": "it is just"
+       },
+       {
+        "zh": "让",
+        "py": "ràng",
+        "gl": "let, make"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "保持",
+        "py": "bǎochí",
+        "gl": "keep"
+       },
+       {
+        "zh": "充裕",
+        "py": "chōngyù",
+        "gl": "ample"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "conference"
+       },
+       {
+        "zh": "还",
+        "py": "hái",
+        "gl": "also"
+       },
+       {
+        "zh": "明确",
+        "py": "míngquè",
+        "gl": "explicitly"
+       },
+       {
+        "zh": "提到",
+        "py": "tídào",
+        "gl": "mention"
+       },
+       {
+        "zh": "降准",
+        "py": "jiàngzhǔn",
+        "gl": "reserve requirement cut"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "降息",
+        "py": "jiàngxī",
+        "gl": "interest rate cut"
+       },
+       {
+        "zh": "这些",
+        "py": "zhèxiē",
+        "gl": "these"
+       },
+       {
+        "zh": "工具",
+        "py": "gōngjù",
+        "gl": "tools"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 55.02,
+      "end": 62.52
+     },
+     {
+      "zh": "降准指的是，中国人民银行要求银行少放一些钱在央行，银行就能多放贷款。",
+      "en": "A reserve requirement cut means the People's Bank of China asks banks to keep less money at the central bank, so banks can lend more.",
+      "segments": [
+       {
+        "zh": "降准",
+        "py": "jiàngzhǔn",
+        "gl": "reserve requirement cut"
+       },
+       {
+        "zh": "指",
+        "py": "zhǐ",
+        "gl": "refer to"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "中国人民银行",
+        "py": "Zhōngguó Rénmín Yínháng",
+        "gl": "People's Bank of China (central bank)"
+       },
+       {
+        "zh": "要求",
+        "py": "yāoqiú",
+        "gl": "require"
+       },
+       {
+        "zh": "银行",
+        "py": "yínháng",
+        "gl": "banks"
+       },
+       {
+        "zh": "少",
+        "py": "shǎo",
+        "gl": "less"
+       },
+       {
+        "zh": "放",
+        "py": "fàng",
+        "gl": "put, place"
+       },
+       {
+        "zh": "一些",
+        "py": "yīxiē",
+        "gl": "some"
+       },
+       {
+        "zh": "钱",
+        "py": "qián",
+        "gl": "money"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "at"
+       },
+       {
+        "zh": "央行",
+        "py": "yāngháng",
+        "gl": "central bank"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "银行",
+        "py": "yínháng",
+        "gl": "banks"
+       },
+       {
+        "zh": "就",
+        "py": "jiù",
+        "gl": "then"
+       },
+       {
+        "zh": "能",
+        "py": "néng",
+        "gl": "can"
+       },
+       {
+        "zh": "多",
+        "py": "duō",
+        "gl": "more"
+       },
+       {
+        "zh": "放",
+        "py": "fàng",
+        "gl": "extend"
+       },
+       {
+        "zh": "贷款",
+        "py": "dàikuǎn",
+        "gl": "loans"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 63.24,
+      "end": 70.94
+     },
+     {
+      "zh": "会议还提出要治理内卷式竞争，也就是企业之间的过度竞争。",
+      "en": "The conference also called for tackling involution-style competition, that is, excessive competition among companies.",
+      "segments": [
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "conference"
+       },
+       {
+        "zh": "还",
+        "py": "hái",
+        "gl": "also"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "put forward"
+       },
+       {
+        "zh": "要",
+        "py": "yào",
+        "gl": "should"
+       },
+       {
+        "zh": "治理",
+        "py": "zhìlǐ",
+        "gl": "tackle, govern"
+       },
+       {
+        "zh": "内卷式",
+        "py": "nèijuǎnshì",
+        "gl": "involution-style"
+       },
+       {
+        "zh": "竞争",
+        "py": "jìngzhēng",
+        "gl": "competition"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "也就是",
+        "py": "yě jiùshì",
+        "gl": "that is"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "companies"
+       },
+       {
+        "zh": "之间",
+        "py": "zhījiān",
+        "gl": "among"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "过度",
+        "py": "guòdù",
+        "gl": "excessive"
+       },
+       {
+        "zh": "竞争",
+        "py": "jìngzhēng",
+        "gl": "competition"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 71.74,
+      "end": 77.38
+     },
+     {
+      "zh": "另外，会议要求完善资本市场稳市机制，指的是市场大幅波动时用来稳定市场的安排。",
+      "en": "In addition, the conference called for improving the capital market stabilization mechanism, which refers to arrangements used to steady the market when it swings sharply.",
+      "segments": [
+       {
+        "zh": "另外",
+        "py": "lìngwài",
+        "gl": "in addition"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "conference"
+       },
+       {
+        "zh": "要求",
+        "py": "yāoqiú",
+        "gl": "call for"
+       },
+       {
+        "zh": "完善",
+        "py": "wánshàn",
+        "gl": "improve"
+       },
+       {
+        "zh": "资本市场",
+        "py": "zīběn shìchǎng",
+        "gl": "capital market"
+       },
+       {
+        "zh": "稳市",
+        "py": "wěnshì",
+        "gl": "market stabilization"
+       },
+       {
+        "zh": "机制",
+        "py": "jīzhì",
+        "gl": "mechanism"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "指",
+        "py": "zhǐ",
+        "gl": "refer to"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "大幅",
+        "py": "dàfú",
+        "gl": "sharply"
+       },
+       {
+        "zh": "波动",
+        "py": "bōdòng",
+        "gl": "fluctuate"
+       },
+       {
+        "zh": "时",
+        "py": "shí",
+        "gl": "when"
+       },
+       {
+        "zh": "用来",
+        "py": "yònglái",
+        "gl": "used to"
+       },
+       {
+        "zh": "稳定",
+        "py": "wěndìng",
+        "gl": "stabilize"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "安排",
+        "py": "ānpái",
+        "gl": "arrangements"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 78.1,
+      "end": 87.48
+     }
+    ],
+    [
+     {
+      "zh": "第二，物价数据。",
+      "en": "Second, price data.",
+      "segments": [
+       {
+        "zh": "第二",
+        "py": "dìèr",
+        "gl": "second"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "物价",
+        "py": "wùjià",
+        "gl": "prices"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 88.07,
+      "end": 89.91
+     },
+     {
+      "zh": "12月9日，国家统计局公布了11月的数据。",
+      "en": "On December 9, the National Bureau of Statistics released the November data.",
+      "segments": [
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "9"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "国家统计局",
+        "py": "Guójiā Tǒngjìjú",
+        "gl": "National Bureau of Statistics"
+       },
+       {
+        "zh": "公布",
+        "py": "gōngbù",
+        "gl": "release"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "(completed action)"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 90.65,
+      "end": 94.85
+     },
+     {
+      "zh": "工业生产者出厂价格指数，也就是工厂卖出产品的价格指数，同比上涨5.3%，但比上个月下降0.3%。",
+      "en": "The producer price index for industrial products, that is, the index of prices at which factories sell their products, rose 5.3% year on year, but fell 0.3% from the previous month.",
+      "segments": [
+       {
+        "zh": "工业",
+        "py": "gōngyè",
+        "gl": "industrial"
+       },
+       {
+        "zh": "生产者",
+        "py": "shēngchǎnzhě",
+        "gl": "producer"
+       },
+       {
+        "zh": "出厂",
+        "py": "chūchǎng",
+        "gl": "ex-factory"
+       },
+       {
+        "zh": "价格",
+        "py": "jiàgé",
+        "gl": "price"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "也就是",
+        "py": "yě jiùshì",
+        "gl": "that is"
+       },
+       {
+        "zh": "工厂",
+        "py": "gōngchǎng",
+        "gl": "factory"
+       },
+       {
+        "zh": "卖出",
+        "py": "màichū",
+        "gl": "sell"
+       },
+       {
+        "zh": "产品",
+        "py": "chǎnpǐn",
+        "gl": "products"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "价格",
+        "py": "jiàgé",
+        "gl": "price"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "同比",
+        "py": "tóngbǐ",
+        "gl": "year on year"
+       },
+       {
+        "zh": "上涨",
+        "py": "shàngzhǎng",
+        "gl": "rise"
+       },
+       {
+        "zh": "5.3%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "但",
+        "py": "dàn",
+        "gl": "but"
+       },
+       {
+        "zh": "比",
+        "py": "bǐ",
+        "gl": "compared with"
+       },
+       {
+        "zh": "上个月",
+        "py": "shàng ge yuè",
+        "gl": "last month"
+       },
+       {
+        "zh": "下降",
+        "py": "xiàjiàng",
+        "gl": "fall"
+       },
+       {
+        "zh": "0.3%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 95.59,
+      "end": 108.49
+     },
+     {
+      "zh": "其中采掘工业同比上涨22.8%，涨幅最大。",
+      "en": "Among them, the mining industry rose 22.8% year on year, the biggest increase.",
+      "segments": [
+       {
+        "zh": "其中",
+        "py": "qízhōng",
+        "gl": "among them"
+       },
+       {
+        "zh": "采掘",
+        "py": "cǎijué",
+        "gl": "mining"
+       },
+       {
+        "zh": "工业",
+        "py": "gōngyè",
+        "gl": "industry"
+       },
+       {
+        "zh": "同比",
+        "py": "tóngbǐ",
+        "gl": "year on year"
+       },
+       {
+        "zh": "上涨",
+        "py": "shàngzhǎng",
+        "gl": "rise"
+       },
+       {
+        "zh": "22.8%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "涨幅",
+        "py": "zhǎngfú",
+        "gl": "increase"
+       },
+       {
+        "zh": "最大",
+        "py": "zuìdà",
+        "gl": "biggest"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 108.65,
+      "end": 113.33
+     },
+     {
+      "zh": "居民消费价格指数，可以理解为老百姓买东西的价格水平，同比上涨0.6%，比上个月下降0.2%。",
+      "en": "The consumer price index, which can be understood as the price level of what ordinary people buy, rose 0.6% year on year and fell 0.2% from the previous month.",
+      "segments": [
+       {
+        "zh": "居民",
+        "py": "jūmín",
+        "gl": "residents"
+       },
+       {
+        "zh": "消费",
+        "py": "xiāofèi",
+        "gl": "consumer"
+       },
+       {
+        "zh": "价格",
+        "py": "jiàgé",
+        "gl": "price"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "可以",
+        "py": "kěyǐ",
+        "gl": "can"
+       },
+       {
+        "zh": "理解",
+        "py": "lǐjiě",
+        "gl": "understand"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "as"
+       },
+       {
+        "zh": "老百姓",
+        "py": "lǎobǎixìng",
+        "gl": "ordinary people"
+       },
+       {
+        "zh": "买",
+        "py": "mǎi",
+        "gl": "buy"
+       },
+       {
+        "zh": "东西",
+        "py": "dōngxi",
+        "gl": "things"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "价格",
+        "py": "jiàgé",
+        "gl": "price"
+       },
+       {
+        "zh": "水平",
+        "py": "shuǐpíng",
+        "gl": "level"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "同比",
+        "py": "tóngbǐ",
+        "gl": "year on year"
+       },
+       {
+        "zh": "上涨",
+        "py": "shàngzhǎng",
+        "gl": "rise"
+       },
+       {
+        "zh": "0.6%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "比",
+        "py": "bǐ",
+        "gl": "compared with"
+       },
+       {
+        "zh": "上个月",
+        "py": "shàng ge yuè",
+        "gl": "last month"
+       },
+       {
+        "zh": "下降",
+        "py": "xiàjiàng",
+        "gl": "fall"
+       },
+       {
+        "zh": "0.2%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 114.05,
+      "end": 125.13
+     },
+     {
+      "zh": "食品价格下降3.7%，鲜菜下降23.6%，猪肉下降9.0%。",
+      "en": "Food prices fell 3.7%, fresh vegetables fell 23.6%, and pork fell 9.0%.",
+      "segments": [
+       {
+        "zh": "食品",
+        "py": "shípǐn",
+        "gl": "food"
+       },
+       {
+        "zh": "价格",
+        "py": "jiàgé",
+        "gl": "prices"
+       },
+       {
+        "zh": "下降",
+        "py": "xiàjiàng",
+        "gl": "fall"
+       },
+       {
+        "zh": "3.7%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "鲜菜",
+        "py": "xiāncài",
+        "gl": "fresh vegetables"
+       },
+       {
+        "zh": "下降",
+        "py": "xiàjiàng",
+        "gl": "fall"
+       },
+       {
+        "zh": "23.6%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "猪肉",
+        "py": "zhūròu",
+        "gl": "pork"
+       },
+       {
+        "zh": "下降",
+        "py": "xiàjiàng",
+        "gl": "fall"
+       },
+       {
+        "zh": "9.0%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 125.87,
+      "end": 134.39
+     },
+     {
+      "zh": "国家统计局还说，从2026年1月起，两项指数都改用2025年作为基期。",
+      "en": "The National Bureau of Statistics also said that starting in January 2026, both indexes will switch to 2025 as the base period.",
+      "segments": [
+       {
+        "zh": "国家统计局",
+        "py": "Guójiā Tǒngjìjú",
+        "gl": "National Bureau of Statistics"
+       },
+       {
+        "zh": "还",
+        "py": "hái",
+        "gl": "also"
+       },
+       {
+        "zh": "说",
+        "py": "shuō",
+        "gl": "say"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "从",
+        "py": "cóng",
+        "gl": "from"
+       },
+       {
+        "zh": "2026"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "1"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "起",
+        "py": "qǐ",
+        "gl": "starting"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "两",
+        "py": "liǎng",
+        "gl": "two"
+       },
+       {
+        "zh": "项",
+        "py": "xiàng",
+        "gl": "(measure word for items)"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "都",
+        "py": "dōu",
+        "gl": "both, all"
+       },
+       {
+        "zh": "改用",
+        "py": "gǎiyòng",
+        "gl": "switch to using"
+       },
+       {
+        "zh": "2025"
+       },
+       {
+        "zh": "年",
+        "py": "nián",
+        "gl": "year"
+       },
+       {
+        "zh": "作为",
+        "py": "zuòwéi",
+        "gl": "as"
+       },
+       {
+        "zh": "基期",
+        "py": "jīqī",
+        "gl": "base period"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 135.11,
+      "end": 143.45
+     }
+    ],
+    [
+     {
+      "zh": "第三，金融工作。",
+      "en": "Third, financial work.",
+      "segments": [
+       {
+        "zh": "第三",
+        "py": "dìsān",
+        "gl": "third"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "finance"
+       },
+       {
+        "zh": "工作",
+        "py": "gōngzuò",
+        "gl": "work"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 144.04,
+      "end": 145.88
+     },
+     {
+      "zh": "12月11日，何立峰在全国金融系统工作会议上讲话。",
+      "en": "On December 11, He Lifeng spoke at the national financial system work conference.",
+      "segments": [
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "何立峰",
+        "py": "Hé Lìfēng",
+        "gl": "He Lifeng (Politburo member, Vice Premier)"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "at"
+       },
+       {
+        "zh": "全国",
+        "py": "quánguó",
+        "gl": "national"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "financial"
+       },
+       {
+        "zh": "系统",
+        "py": "xìtǒng",
+        "gl": "system"
+       },
+       {
+        "zh": "工作",
+        "py": "gōngzuò",
+        "gl": "work"
+       },
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "conference"
+       },
+       {
+        "zh": "上",
+        "py": "shàng",
+        "gl": "at (the occasion of)"
+       },
+       {
+        "zh": "讲话",
+        "py": "jiǎnghuà",
+        "gl": "give a speech"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 146.62,
+      "end": 151.88
+     },
+     {
+      "zh": "他是政治局委员，也是中央金融委员会办公室主任。",
+      "en": "He is a member of the Politburo and also director of the office of the Central Financial Commission.",
+      "segments": [
+       {
+        "zh": "他",
+        "py": "tā",
+        "gl": "he"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "政治局",
+        "py": "zhèngzhìjú",
+        "gl": "Politburo"
+       },
+       {
+        "zh": "委员",
+        "py": "wěiyuán",
+        "gl": "member"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "也",
+        "py": "yě",
+        "gl": "also"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "中央金融委员会",
+        "py": "Zhōngyāng Jīnróng Wěiyuánhuì",
+        "gl": "Central Financial Commission"
+       },
+       {
+        "zh": "办公室",
+        "py": "bàngōngshì",
+        "gl": "office"
+       },
+       {
+        "zh": "主任",
+        "py": "zhǔrèn",
+        "gl": "director"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 152.6,
+      "end": 157.18
+     },
+     {
+      "zh": "他要求继续有序化解金融风险，严防“爆雷”。",
+      "en": "He called for continuing to defuse financial risks in an orderly way and strictly guarding against \"blow-ups.\"",
+      "segments": [
+       {
+        "zh": "他",
+        "py": "tā",
+        "gl": "he"
+       },
+       {
+        "zh": "要求",
+        "py": "yāoqiú",
+        "gl": "call for"
+       },
+       {
+        "zh": "继续",
+        "py": "jìxù",
+        "gl": "continue"
+       },
+       {
+        "zh": "有序",
+        "py": "yǒuxù",
+        "gl": "orderly"
+       },
+       {
+        "zh": "化解",
+        "py": "huàjiě",
+        "gl": "defuse"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "financial"
+       },
+       {
+        "zh": "风险",
+        "py": "fēngxiǎn",
+        "gl": "risk"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "严防",
+        "py": "yánfáng",
+        "gl": "strictly guard against"
+       },
+       {
+        "zh": "“"
+       },
+       {
+        "zh": "爆雷",
+        "py": "bàoléi",
+        "gl": "blow-up, sudden default"
+       },
+       {
+        "zh": "”"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 157.92,
+      "end": 162.0
+     },
+     {
+      "zh": "爆雷指的是企业或金融产品突然出现违约。",
+      "en": "A \"blow-up\" means a company or financial product suddenly defaults.",
+      "segments": [
+       {
+        "zh": "爆雷",
+        "py": "bàoléi",
+        "gl": "blow-up, sudden default"
+       },
+       {
+        "zh": "指",
+        "py": "zhǐ",
+        "gl": "refer to"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "company"
+       },
+       {
+        "zh": "或",
+        "py": "huò",
+        "gl": "or"
+       },
+       {
+        "zh": "金融",
+        "py": "jīnróng",
+        "gl": "financial"
+       },
+       {
+        "zh": "产品",
+        "py": "chǎnpǐn",
+        "gl": "product"
+       },
+       {
+        "zh": "突然",
+        "py": "tūrán",
+        "gl": "suddenly"
+       },
+       {
+        "zh": "出现",
+        "py": "chūxiàn",
+        "gl": "appear"
+       },
+       {
+        "zh": "违约",
+        "py": "wéiyuē",
+        "gl": "default"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 162.74,
+      "end": 166.9
+     },
+     {
+      "zh": "他还要求用好资本市场稳市机制，监管从市场准入一直到退出。",
+      "en": "He also called for making good use of the capital market stabilization mechanism, with regulation covering everything from market entry through to exit.",
+      "segments": [
+       {
+        "zh": "他",
+        "py": "tā",
+        "gl": "he"
+       },
+       {
+        "zh": "还",
+        "py": "hái",
+        "gl": "also"
+       },
+       {
+        "zh": "要求",
+        "py": "yāoqiú",
+        "gl": "call for"
+       },
+       {
+        "zh": "用好",
+        "py": "yònghǎo",
+        "gl": "make good use of"
+       },
+       {
+        "zh": "资本市场",
+        "py": "zīběn shìchǎng",
+        "gl": "capital market"
+       },
+       {
+        "zh": "稳市",
+        "py": "wěnshì",
+        "gl": "market stabilization"
+       },
+       {
+        "zh": "机制",
+        "py": "jīzhì",
+        "gl": "mechanism"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "监管",
+        "py": "jiānguǎn",
+        "gl": "regulation"
+       },
+       {
+        "zh": "从",
+        "py": "cóng",
+        "gl": "from"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "准入",
+        "py": "zhǔnrù",
+        "gl": "entry"
+       },
+       {
+        "zh": "一直",
+        "py": "yīzhí",
+        "gl": "all the way"
+       },
+       {
+        "zh": "到",
+        "py": "dào",
+        "gl": "to"
+       },
+       {
+        "zh": "退出",
+        "py": "tuìchū",
+        "gl": "exit"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 167.62,
+      "end": 174.1
+     },
+     {
+      "zh": "这些内容大多延续已有政策。",
+      "en": "Most of this continues existing policy.",
+      "segments": [
+       {
+        "zh": "这些",
+        "py": "zhèxiē",
+        "gl": "these"
+       },
+       {
+        "zh": "内容",
+        "py": "nèiróng",
+        "gl": "content"
+       },
+       {
+        "zh": "大多",
+        "py": "dàduō",
+        "gl": "mostly"
+       },
+       {
+        "zh": "延续",
+        "py": "yánxù",
+        "gl": "continue"
+       },
+       {
+        "zh": "已有",
+        "py": "yǐyǒu",
+        "gl": "existing"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 174.82,
+      "end": 177.56
+     },
+     {
+      "zh": "同一天，国家发展改革委的工作会议提出，要推进109个重大项目，并激活民间投资，让投资止跌回稳。",
+      "en": "On the same day, the work conference of the National Development and Reform Commission called for advancing 109 major projects and reviving private investment, so that investment stops falling and stabilizes.",
+      "segments": [
+       {
+        "zh": "同一天",
+        "py": "tóng yī tiān",
+        "gl": "the same day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "国家发展改革委",
+        "py": "Guójiā Fāzhǎn Gǎigé Wěi",
+        "gl": "National Development and Reform Commission"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "工作",
+        "py": "gōngzuò",
+        "gl": "work"
+       },
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "conference"
+       },
+       {
+        "zh": "提出",
+        "py": "tíchū",
+        "gl": "put forward"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "要",
+        "py": "yào",
+        "gl": "should"
+       },
+       {
+        "zh": "推进",
+        "py": "tuījìn",
+        "gl": "advance"
+       },
+       {
+        "zh": "109"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "(measure word)"
+       },
+       {
+        "zh": "重大",
+        "py": "zhòngdà",
+        "gl": "major"
+       },
+       {
+        "zh": "项目",
+        "py": "xiàngmù",
+        "gl": "project"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "并",
+        "py": "bìng",
+        "gl": "and also"
+       },
+       {
+        "zh": "激活",
+        "py": "jīhuó",
+        "gl": "revive"
+       },
+       {
+        "zh": "民间",
+        "py": "mínjiān",
+        "gl": "private"
+       },
+       {
+        "zh": "投资",
+        "py": "tóuzī",
+        "gl": "investment"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "让",
+        "py": "ràng",
+        "gl": "make"
+       },
+       {
+        "zh": "投资",
+        "py": "tóuzī",
+        "gl": "investment"
+       },
+       {
+        "zh": "止跌回稳",
+        "py": "zhǐ diē huí wěn",
+        "gl": "stop falling and stabilize"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 178.28,
+      "end": 189.6
+     }
+    ],
+    [
+     {
+      "zh": "第四，国务院常务会议。",
+      "en": "Fourth, the State Council executive meeting.",
+      "segments": [
+       {
+        "zh": "第四",
+        "py": "dìsì",
+        "gl": "fourth"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "国务院",
+        "py": "Guówùyuàn",
+        "gl": "State Council"
+       },
+       {
+        "zh": "常务",
+        "py": "chángwù",
+        "gl": "executive"
+       },
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 190.19,
+      "end": 192.65
+     },
+     {
+      "zh": "12月11日，国务院总理李强主持会议，安排落实中央经济工作会议的决定。",
+      "en": "On December 11, Premier Li Qiang of the State Council chaired the meeting and arranged the implementation of the decisions of the Central Economic Work Conference.",
+      "segments": [
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "国务院",
+        "py": "Guówùyuàn",
+        "gl": "State Council"
+       },
+       {
+        "zh": "总理",
+        "py": "zǒnglǐ",
+        "gl": "premier"
+       },
+       {
+        "zh": "李强",
+        "py": "Lǐ Qiáng",
+        "gl": "Li Qiang (Premier)"
+       },
+       {
+        "zh": "主持",
+        "py": "zhǔchí",
+        "gl": "chair"
+       },
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "安排",
+        "py": "ānpái",
+        "gl": "arrange"
+       },
+       {
+        "zh": "落实",
+        "py": "luòshí",
+        "gl": "implement"
+       },
+       {
+        "zh": "中央经济工作会议",
+        "py": "zhōngyāng jīngjì gōngzuò huìyì",
+        "gl": "Central Economic Work Conference"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "决定",
+        "py": "juédìng",
+        "gl": "decisions"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 193.39,
+      "end": 200.91
+     },
+     {
+      "zh": "会议要求政策靠前发力，换句话说，能早做的事情要尽早做，年底前后的政策也要顺利衔接。",
+      "en": "The meeting called for policies to be front-loaded; in other words, what can be done early should be done as early as possible, and policies around the year-end should also connect smoothly.",
+      "segments": [
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "要求",
+        "py": "yāoqiú",
+        "gl": "call for"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "靠前",
+        "py": "kàoqián",
+        "gl": "early, front-loaded"
+       },
+       {
+        "zh": "发力",
+        "py": "fālì",
+        "gl": "exert force"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "换句话说",
+        "py": "huàn jù huà shuō",
+        "gl": "in other words"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "能",
+        "py": "néng",
+        "gl": "can"
+       },
+       {
+        "zh": "早",
+        "py": "zǎo",
+        "gl": "early"
+       },
+       {
+        "zh": "做",
+        "py": "zuò",
+        "gl": "do"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "事情",
+        "py": "shìqing",
+        "gl": "things"
+       },
+       {
+        "zh": "要",
+        "py": "yào",
+        "gl": "should"
+       },
+       {
+        "zh": "尽早",
+        "py": "jǐnzǎo",
+        "gl": "as early as possible"
+       },
+       {
+        "zh": "做",
+        "py": "zuò",
+        "gl": "do"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "年底",
+        "py": "niándǐ",
+        "gl": "year-end"
+       },
+       {
+        "zh": "前后",
+        "py": "qiánhòu",
+        "gl": "before and after"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policies"
+       },
+       {
+        "zh": "也",
+        "py": "yě",
+        "gl": "also"
+       },
+       {
+        "zh": "要",
+        "py": "yào",
+        "gl": "should"
+       },
+       {
+        "zh": "顺利",
+        "py": "shùnlì",
+        "gl": "smoothly"
+       },
+       {
+        "zh": "衔接",
+        "py": "xiánjiē",
+        "gl": "connect"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 201.65,
+      "end": 211.19
+     },
+     {
+      "zh": "会议还听取了要素市场化配置综合改革试点的汇报，也就是让土地、劳动力、资本、技术和数据由市场来配置。",
+      "en": "The meeting also heard a report on the pilot programs for comprehensive reform of market-based allocation of production factors, that is, letting the market allocate land, labor, capital, technology and data.",
+      "segments": [
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "还",
+        "py": "hái",
+        "gl": "also"
+       },
+       {
+        "zh": "听取",
+        "py": "tīngqǔ",
+        "gl": "hear"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "(completed action)"
+       },
+       {
+        "zh": "要素市场化配置",
+        "py": "yàosù shìchǎnghuà pèizhì",
+        "gl": "market-based allocation of production factors"
+       },
+       {
+        "zh": "综合",
+        "py": "zōnghé",
+        "gl": "comprehensive"
+       },
+       {
+        "zh": "改革",
+        "py": "gǎigé",
+        "gl": "reform"
+       },
+       {
+        "zh": "试点",
+        "py": "shìdiǎn",
+        "gl": "pilot"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "汇报",
+        "py": "huìbào",
+        "gl": "report"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "也就是",
+        "py": "yě jiùshì",
+        "gl": "that is"
+       },
+       {
+        "zh": "让",
+        "py": "ràng",
+        "gl": "let"
+       },
+       {
+        "zh": "土地",
+        "py": "tǔdì",
+        "gl": "land"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "劳动力",
+        "py": "láodònglì",
+        "gl": "labor"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "资本",
+        "py": "zīběn",
+        "gl": "capital"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "技术",
+        "py": "jìshù",
+        "gl": "technology"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "由",
+        "py": "yóu",
+        "gl": "by"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "the market"
+       },
+       {
+        "zh": "来",
+        "py": "lái",
+        "gl": "(to do)"
+       },
+       {
+        "zh": "配置",
+        "py": "pèizhì",
+        "gl": "allocate"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 211.93,
+      "end": 222.93
+     },
+     {
+      "zh": "会议没有给出新的数字目标，也没有提到新增支出。",
+      "en": "The meeting did not give any new numerical targets, nor did it mention new spending.",
+      "segments": [
+       {
+        "zh": "会议",
+        "py": "huìyì",
+        "gl": "meeting"
+       },
+       {
+        "zh": "没有",
+        "py": "méiyǒu",
+        "gl": "did not"
+       },
+       {
+        "zh": "给出",
+        "py": "gěichū",
+        "gl": "give"
+       },
+       {
+        "zh": "新",
+        "py": "xīn",
+        "gl": "new"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "数字",
+        "py": "shùzì",
+        "gl": "numerical"
+       },
+       {
+        "zh": "目标",
+        "py": "mùbiāo",
+        "gl": "target"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "也",
+        "py": "yě",
+        "gl": "nor, also"
+       },
+       {
+        "zh": "没有",
+        "py": "méiyǒu",
+        "gl": "did not"
+       },
+       {
+        "zh": "提到",
+        "py": "tídào",
+        "gl": "mention"
+       },
+       {
+        "zh": "新增",
+        "py": "xīnzēng",
+        "gl": "newly added"
+       },
+       {
+        "zh": "支出",
+        "py": "zhīchū",
+        "gl": "spending"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 223.69,
+      "end": 228.67
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "市场一周",
+   "paragraphs": [
+    "沪深300指数本周从4006点降到3990点，下跌0.4%，变化不大。宏观数据方面，10月狭义货币增速是4.4%，广义货币增速是7.1%，两者的差是负2.7个百分点。这个差距叫剪刀差，为负通常表示活期资金的增长比整体货币慢。12月11日，10年期国债收益率是1.52%。收益率低，通常表示借钱的成本低，也常和经济增长偏弱一起出现。10月新增人民币贷款是负5846亿元，也就是贷款余额减少了，这通常说明信贷需求偏弱。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "沪深300指数本周从4006点降到3990点，下跌0.4%，变化不大。",
+      "en": "The CSI 300 Index fell this week from 4006 points to 3990 points, down 0.4%, not much of a change.",
+      "segments": [
+       {
+        "zh": "沪深",
+        "py": "hùshēn",
+        "gl": "Shanghai and Shenzhen (stock markets)"
+       },
+       {
+        "zh": "300"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "本周",
+        "py": "běnzhōu",
+        "gl": "this week"
+       },
+       {
+        "zh": "从",
+        "py": "cóng",
+        "gl": "from"
+       },
+       {
+        "zh": "4006"
+       },
+       {
+        "zh": "点",
+        "py": "diǎn",
+        "gl": "points"
+       },
+       {
+        "zh": "降到",
+        "py": "jiàngdào",
+        "gl": "fell to"
+       },
+       {
+        "zh": "3990"
+       },
+       {
+        "zh": "点",
+        "py": "diǎn",
+        "gl": "points"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "下跌",
+        "py": "xiàdiē",
+        "gl": "to fall (in price)"
+       },
+       {
+        "zh": "0.4%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "变化",
+        "py": "biànhuà",
+        "gl": "change"
+       },
+       {
+        "zh": "不大",
+        "py": "búdà",
+        "gl": "not big"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 229.66,
+      "end": 238.74
+     },
+     {
+      "zh": "宏观数据方面，10月狭义货币增速是4.4%，广义货币增速是7.1%，两者的差是负2.7个百分点。",
+      "en": "In terms of macro data, in October the growth rate of narrow money was 4.4% and the growth rate of broad money was 7.1%; the difference between the two was negative 2.7 percentage points.",
+      "segments": [
+       {
+        "zh": "宏观",
+        "py": "hóngguān",
+        "gl": "macro"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "方面",
+        "py": "fāngmiàn",
+        "gl": "aspect, regarding"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "10"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "狭义货币",
+        "py": "xiáyì huòbì",
+        "gl": "narrow money (M1)"
+       },
+       {
+        "zh": "增速",
+        "py": "zēngsù",
+        "gl": "growth rate"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is, was"
+       },
+       {
+        "zh": "4.4%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "广义货币",
+        "py": "guǎngyì huòbì",
+        "gl": "broad money (M2)"
+       },
+       {
+        "zh": "增速",
+        "py": "zēngsù",
+        "gl": "growth rate"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is, was"
+       },
+       {
+        "zh": "7.1%"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "两者",
+        "py": "liǎngzhě",
+        "gl": "the two"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "差",
+        "py": "chā",
+        "gl": "difference"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is, was"
+       },
+       {
+        "zh": "负",
+        "py": "fù",
+        "gl": "negative"
+       },
+       {
+        "zh": "2.7"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "(measure word)"
+       },
+       {
+        "zh": "百分点",
+        "py": "bǎifēndiǎn",
+        "gl": "percentage points"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 239.52,
+      "end": 250.98
+     },
+     {
+      "zh": "这个差距叫剪刀差，为负通常表示活期资金的增长比整体货币慢。",
+      "en": "This gap is called the scissors gap; when it is negative, it usually means that demand-type funds are growing more slowly than money overall.",
+      "segments": [
+       {
+        "zh": "这个",
+        "py": "zhège",
+        "gl": "this"
+       },
+       {
+        "zh": "差距",
+        "py": "chājù",
+        "gl": "gap"
+       },
+       {
+        "zh": "叫",
+        "py": "jiào",
+        "gl": "is called"
+       },
+       {
+        "zh": "剪刀差",
+        "py": "jiǎndāochā",
+        "gl": "scissors gap"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "为",
+        "py": "wéi",
+        "gl": "to be"
+       },
+       {
+        "zh": "负",
+        "py": "fù",
+        "gl": "negative"
+       },
+       {
+        "zh": "通常",
+        "py": "tōngcháng",
+        "gl": "usually"
+       },
+       {
+        "zh": "表示",
+        "py": "biǎoshì",
+        "gl": "to indicate"
+       },
+       {
+        "zh": "活期",
+        "py": "huóqī",
+        "gl": "demand (deposit), current"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "growth"
+       },
+       {
+        "zh": "比",
+        "py": "bǐ",
+        "gl": "than"
+       },
+       {
+        "zh": "整体",
+        "py": "zhěngtǐ",
+        "gl": "overall"
+       },
+       {
+        "zh": "货币",
+        "py": "huòbì",
+        "gl": "money"
+       },
+       {
+        "zh": "慢",
+        "py": "màn",
+        "gl": "slow"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 251.72,
+      "end": 258.52
+     },
+     {
+      "zh": "12月11日，10年期国债收益率是1.52%。",
+      "en": "On December 11, the yield on 10-year government bonds was 1.52%.",
+      "segments": [
+       {
+        "zh": "12"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "11"
+       },
+       {
+        "zh": "日",
+        "py": "rì",
+        "gl": "day"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "10"
+       },
+       {
+        "zh": "年期",
+        "py": "niánqī",
+        "gl": "-year term"
+       },
+       {
+        "zh": "国债",
+        "py": "guózhài",
+        "gl": "government bond"
+       },
+       {
+        "zh": "收益率",
+        "py": "shōuyìlǜ",
+        "gl": "yield"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is, was"
+       },
+       {
+        "zh": "1.52%"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 259.28,
+      "end": 264.44
+     },
+     {
+      "zh": "收益率低，通常表示借钱的成本低，也常和经济增长偏弱一起出现。",
+      "en": "A low yield usually means the cost of borrowing money is low, and it also often appears together with weak economic growth.",
+      "segments": [
+       {
+        "zh": "收益率",
+        "py": "shōuyìlǜ",
+        "gl": "yield"
+       },
+       {
+        "zh": "低",
+        "py": "dī",
+        "gl": "low"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "通常",
+        "py": "tōngcháng",
+        "gl": "usually"
+       },
+       {
+        "zh": "表示",
+        "py": "biǎoshì",
+        "gl": "to indicate"
+       },
+       {
+        "zh": "借钱",
+        "py": "jièqián",
+        "gl": "to borrow money"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "of"
+       },
+       {
+        "zh": "成本",
+        "py": "chéngběn",
+        "gl": "cost"
+       },
+       {
+        "zh": "低",
+        "py": "dī",
+        "gl": "low"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "也",
+        "py": "yě",
+        "gl": "also"
+       },
+       {
+        "zh": "常",
+        "py": "cháng",
+        "gl": "often"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "with"
+       },
+       {
+        "zh": "经济",
+        "py": "jīngjì",
+        "gl": "economy"
+       },
+       {
+        "zh": "增长",
+        "py": "zēngzhǎng",
+        "gl": "growth"
+       },
+       {
+        "zh": "偏弱",
+        "py": "piānruò",
+        "gl": "somewhat weak"
+       },
+       {
+        "zh": "一起",
+        "py": "yìqǐ",
+        "gl": "together"
+       },
+       {
+        "zh": "出现",
+        "py": "chūxiàn",
+        "gl": "to appear"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 265.18,
+      "end": 271.94
+     },
+     {
+      "zh": "10月新增人民币贷款是负5846亿元，也就是贷款余额减少了，这通常说明信贷需求偏弱。",
+      "en": "New yuan loans in October were negative 584.6 billion yuan, which means the outstanding loan balance decreased; this usually shows that credit demand is weak.",
+      "segments": [
+       {
+        "zh": "10"
+       },
+       {
+        "zh": "月",
+        "py": "yuè",
+        "gl": "month"
+       },
+       {
+        "zh": "新增",
+        "py": "xīnzēng",
+        "gl": "newly added"
+       },
+       {
+        "zh": "人民币",
+        "py": "rénmínbì",
+        "gl": "renminbi (yuan)"
+       },
+       {
+        "zh": "贷款",
+        "py": "dàikuǎn",
+        "gl": "loans"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is, was"
+       },
+       {
+        "zh": "负",
+        "py": "fù",
+        "gl": "negative"
+       },
+       {
+        "zh": "5846"
+       },
+       {
+        "zh": "亿元",
+        "py": "yìyuán",
+        "gl": "hundred million yuan"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "也就是",
+        "py": "yějiùshì",
+        "gl": "that is to say"
+       },
+       {
+        "zh": "贷款",
+        "py": "dàikuǎn",
+        "gl": "loans"
+       },
+       {
+        "zh": "余额",
+        "py": "yú'é",
+        "gl": "outstanding balance"
+       },
+       {
+        "zh": "减少",
+        "py": "jiǎnshǎo",
+        "gl": "to decrease"
+       },
+       {
+        "zh": "了",
+        "py": "le",
+        "gl": "(completed action)"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "这",
+        "py": "zhè",
+        "gl": "this"
+       },
+       {
+        "zh": "通常",
+        "py": "tōngcháng",
+        "gl": "usually"
+       },
+       {
+        "zh": "说明",
+        "py": "shuōmíng",
+        "gl": "to show"
+       },
+       {
+        "zh": "信贷",
+        "py": "xìndài",
+        "gl": "credit"
+       },
+       {
+        "zh": "需求",
+        "py": "xūqiú",
+        "gl": "demand"
+       },
+       {
+        "zh": "偏弱",
+        "py": "piānruò",
+        "gl": "somewhat weak"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 272.68,
+      "end": 283.06
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "本周词语",
+   "paragraphs": [
+    "最后回顾六个词。适度宽松的货币政策，指的是让市场资金保持充裕的政策。降准，是降低银行必须存在央行的资金比例。内卷式竞争，是企业之间的过度竞争。工业生产者出厂价格指数，是工厂出售产品的价格指数。要素市场化配置，是让土地、劳动力、资本、技术和数据由市场来分配。剪刀差，是狭义货币和广义货币增速的差距。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "最后回顾六个词。",
+      "en": "Finally, let's review six terms.",
+      "segments": [
+       {
+        "zh": "最后",
+        "py": "zuìhòu",
+        "gl": "finally"
+       },
+       {
+        "zh": "回顾",
+        "py": "huígù",
+        "gl": "review"
+       },
+       {
+        "zh": "六",
+        "py": "liù",
+        "gl": "six"
+       },
+       {
+        "zh": "个",
+        "py": "gè",
+        "gl": "measure word"
+       },
+       {
+        "zh": "词",
+        "py": "cí",
+        "gl": "terms, words"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 284.06,
+      "end": 285.82
+     },
+     {
+      "zh": "适度宽松的货币政策，指的是让市场资金保持充裕的政策。",
+      "en": "A moderately loose monetary policy refers to a policy that keeps funds in the market ample.",
+      "segments": [
+       {
+        "zh": "适度宽松的货币政策",
+        "py": "shìdùkuānsōngdehuòbìzhèngcè",
+        "gl": "moderately loose monetary policy"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "指的是",
+        "py": "zhǐdeshì",
+        "gl": "refers to"
+       },
+       {
+        "zh": "让",
+        "py": "ràng",
+        "gl": "make, let"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "保持",
+        "py": "bǎochí",
+        "gl": "keep, maintain"
+       },
+       {
+        "zh": "充裕",
+        "py": "chōngyù",
+        "gl": "ample"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "政策",
+        "py": "zhèngcè",
+        "gl": "policy"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 286.54,
+      "end": 292.22
+     },
+     {
+      "zh": "降准，是降低银行必须存在央行的资金比例。",
+      "en": "A reserve requirement cut (RRR cut) means lowering the proportion of funds that banks must deposit with the central bank.",
+      "segments": [
+       {
+        "zh": "降准",
+        "py": "jiàngzhǔn",
+        "gl": "reserve requirement cut"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "降低",
+        "py": "jiàngdī",
+        "gl": "lower, reduce"
+       },
+       {
+        "zh": "银行",
+        "py": "yínháng",
+        "gl": "bank"
+       },
+       {
+        "zh": "必须",
+        "py": "bìxū",
+        "gl": "must"
+       },
+       {
+        "zh": "存",
+        "py": "cún",
+        "gl": "deposit"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "at, with"
+       },
+       {
+        "zh": "央行",
+        "py": "yāngháng",
+        "gl": "central bank"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "资金",
+        "py": "zījīn",
+        "gl": "funds"
+       },
+       {
+        "zh": "比例",
+        "py": "bǐlì",
+        "gl": "proportion"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 292.96,
+      "end": 297.28
+     },
+     {
+      "zh": "内卷式竞争，是企业之间的过度竞争。",
+      "en": "Involutionary competition is excessive competition among companies.",
+      "segments": [
+       {
+        "zh": "内卷式竞争",
+        "py": "nèijuǎnshìjìngzhēng",
+        "gl": "involutionary competition"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "企业",
+        "py": "qǐyè",
+        "gl": "enterprise"
+       },
+       {
+        "zh": "之间",
+        "py": "zhījiān",
+        "gl": "between"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "过度",
+        "py": "guòdù",
+        "gl": "excessive"
+       },
+       {
+        "zh": "竞争",
+        "py": "jìngzhēng",
+        "gl": "competition"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 298.02,
+      "end": 301.48
+     },
+     {
+      "zh": "工业生产者出厂价格指数，是工厂出售产品的价格指数。",
+      "en": "The Producer Price Index (PPI) is an index of the prices at which factories sell their products.",
+      "segments": [
+       {
+        "zh": "工业生产者出厂价格指数",
+        "py": "gōngyèshēngchǎnzhěchūchǎngjiàgézhǐshù",
+        "gl": "Producer Price Index (PPI)"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "工厂",
+        "py": "gōngchǎng",
+        "gl": "factory"
+       },
+       {
+        "zh": "出售",
+        "py": "chūshòu",
+        "gl": "sell"
+       },
+       {
+        "zh": "产品",
+        "py": "chǎnpǐn",
+        "gl": "products"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "价格",
+        "py": "jiàgé",
+        "gl": "price"
+       },
+       {
+        "zh": "指数",
+        "py": "zhǐshù",
+        "gl": "index"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 302.2,
+      "end": 307.72
+     },
+     {
+      "zh": "要素市场化配置，是让土地、劳动力、资本、技术和数据由市场来分配。",
+      "en": "Market-based allocation of production factors means letting the market allocate land, labor, capital, technology and data.",
+      "segments": [
+       {
+        "zh": "要素市场化配置",
+        "py": "yàosùshìchǎnghuàpèizhì",
+        "gl": "market-based allocation of production factors"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "让",
+        "py": "ràng",
+        "gl": "let"
+       },
+       {
+        "zh": "土地",
+        "py": "tǔdì",
+        "gl": "land"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "劳动力",
+        "py": "láodònglì",
+        "gl": "labor force"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "资本",
+        "py": "zīběn",
+        "gl": "capital"
+       },
+       {
+        "zh": "、"
+       },
+       {
+        "zh": "技术",
+        "py": "jìshù",
+        "gl": "technology"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "数据",
+        "py": "shùjù",
+        "gl": "data"
+       },
+       {
+        "zh": "由",
+        "py": "yóu",
+        "gl": "by"
+       },
+       {
+        "zh": "市场",
+        "py": "shìchǎng",
+        "gl": "market"
+       },
+       {
+        "zh": "来",
+        "py": "lái",
+        "gl": "(to do so)"
+       },
+       {
+        "zh": "分配",
+        "py": "fēnpèi",
+        "gl": "allocate"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 308.5,
+      "end": 315.86
+     },
+     {
+      "zh": "剪刀差，是狭义货币和广义货币增速的差距。",
+      "en": "The scissors gap is the difference between the growth rates of narrow money and broad money.",
+      "segments": [
+       {
+        "zh": "剪刀差",
+        "py": "jiǎndāochā",
+        "gl": "scissors gap"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "是",
+        "py": "shì",
+        "gl": "is"
+       },
+       {
+        "zh": "狭义货币",
+        "py": "xiáyìhuòbì",
+        "gl": "narrow money (M1)"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "广义货币",
+        "py": "guǎngyìhuòbì",
+        "gl": "broad money (M2)"
+       },
+       {
+        "zh": "增速",
+        "py": "zēngsù",
+        "gl": "growth rate"
+       },
+       {
+        "zh": "的",
+        "py": "de",
+        "gl": "(particle)"
+       },
+       {
+        "zh": "差距",
+        "py": "chājù",
+        "gl": "gap"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 316.6,
+      "end": 321.74
+     }
+    ]
+   ]
+  },
+  {
+   "heading": "结尾",
+   "paragraphs": [
+    "完整文稿和词汇表都在政策观察周报网站上。本节目只用于学习，不构成投资建议。感谢收听，我们下周再见。"
+   ],
+   "sentences": [
+    [
+     {
+      "zh": "完整文稿和词汇表都在政策观察周报网站上。",
+      "en": "The full script and the vocabulary list are both on the Policy Watch Weekly website.",
+      "segments": [
+       {
+        "zh": "完整",
+        "py": "wánzhěng",
+        "gl": "complete"
+       },
+       {
+        "zh": "文稿",
+        "py": "wéngǎo",
+        "gl": "script, manuscript"
+       },
+       {
+        "zh": "和",
+        "py": "hé",
+        "gl": "and"
+       },
+       {
+        "zh": "词汇表",
+        "py": "cíhuìbiǎo",
+        "gl": "vocabulary list"
+       },
+       {
+        "zh": "都",
+        "py": "dōu",
+        "gl": "both, all"
+       },
+       {
+        "zh": "在",
+        "py": "zài",
+        "gl": "is located at"
+       },
+       {
+        "zh": "政策观察周报",
+        "py": "zhèngcè guānchá zhōubào",
+        "gl": "Policy Watch Weekly (name of the newsletter)"
+       },
+       {
+        "zh": "网站",
+        "py": "wǎngzhàn",
+        "gl": "website"
+       },
+       {
+        "zh": "上",
+        "py": "shàng",
+        "gl": "on"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 322.74,
+      "end": 327.18
+     },
+     {
+      "zh": "本节目只用于学习，不构成投资建议。",
+      "en": "This program is for learning only and does not constitute investment advice.",
+      "segments": [
+       {
+        "zh": "本",
+        "py": "běn",
+        "gl": "this"
+       },
+       {
+        "zh": "节目",
+        "py": "jiémù",
+        "gl": "program, show"
+       },
+       {
+        "zh": "只",
+        "py": "zhǐ",
+        "gl": "only"
+       },
+       {
+        "zh": "用于",
+        "py": "yòngyú",
+        "gl": "to be used for"
+       },
+       {
+        "zh": "学习",
+        "py": "xuéxí",
+        "gl": "learning, study"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "不",
+        "py": "bù",
+        "gl": "not"
+       },
+       {
+        "zh": "构成",
+        "py": "gòuchéng",
+        "gl": "to constitute"
+       },
+       {
+        "zh": "投资",
+        "py": "tóuzī",
+        "gl": "investment"
+       },
+       {
+        "zh": "建议",
+        "py": "jiànyì",
+        "gl": "advice"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 327.94,
+      "end": 331.48
+     },
+     {
+      "zh": "感谢收听，我们下周再见。",
+      "en": "Thank you for listening, and we'll see you again next week.",
+      "segments": [
+       {
+        "zh": "感谢",
+        "py": "gǎnxiè",
+        "gl": "to thank"
+       },
+       {
+        "zh": "收听",
+        "py": "shōutīng",
+        "gl": "to listen (to a broadcast)"
+       },
+       {
+        "zh": "，"
+       },
+       {
+        "zh": "我们",
+        "py": "wǒmen",
+        "gl": "we"
+       },
+       {
+        "zh": "下周",
+        "py": "xiàzhōu",
+        "gl": "next week"
+       },
+       {
+        "zh": "再见",
+        "py": "zàijiàn",
+        "gl": "see you again, goodbye"
+       },
+       {
+        "zh": "。"
+       }
+      ],
+      "start": 332.2,
+      "end": 335.26
+     }
+    ]
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "zh": "更加积极有效的财政政策",
+   "pinyin": "gèng jiā jī jí yǒu xiào de cái zhèng zhèng cè",
+   "en": "more proactive and effective fiscal policy",
+   "explain_zh": "意思是赤字、债务规模和支出力度要安排得合适，并增加对地方的转移支付。"
+  },
+  {
+   "zh": "适度宽松的货币政策",
+   "pinyin": "shì dù kuān sōng de huò bì zhèng cè",
+   "en": "moderately loose monetary policy",
+   "explain_zh": "就是让市场资金保持充裕。"
+  },
+  {
+   "zh": "降准",
+   "pinyin": "jiàng zhǔn",
+   "en": "reserve requirement ratio cut",
+   "explain_zh": "中国人民银行要求银行少放一些钱在央行，银行就能多放贷款。"
+  },
+  {
+   "zh": "内卷式竞争",
+   "pinyin": "nèi juǎn shì jìng zhēng",
+   "en": "involution-style competition",
+   "explain_zh": "企业之间的过度竞争。"
+  },
+  {
+   "zh": "资本市场稳市机制",
+   "pinyin": "zī běn shì chǎng wěn shì jī zhì",
+   "en": "capital market stabilization mechanism",
+   "explain_zh": "市场大幅波动时用来稳定市场的安排。"
+  },
+  {
+   "zh": "工业生产者出厂价格指数",
+   "pinyin": "gōng yè shēng chǎn zhě chū chǎng jià gé zhǐ shù",
+   "en": "Producer Price Index (PPI)",
+   "explain_zh": "工厂卖出产品的价格指数。"
+  },
+  {
+   "zh": "居民消费价格指数",
+   "pinyin": "jū mín xiāo fèi jià gé zhǐ shù",
+   "en": "Consumer Price Index (CPI)",
+   "explain_zh": "可以理解为老百姓买东西的价格水平。"
+  },
+  {
+   "zh": "爆雷",
+   "pinyin": "bào léi",
+   "en": "blow-up (sudden default)",
+   "explain_zh": "企业或金融产品突然出现违约。"
+  },
+  {
+   "zh": "靠前发力",
+   "pinyin": "kào qián fā lì",
+   "en": "front-loading efforts",
+   "explain_zh": "能早做的事情要尽早做。"
+  },
+  {
+   "zh": "要素市场化配置",
+   "pinyin": "yào sù shì chǎng huà pèi zhì",
+   "en": "market-based allocation of factors of production",
+   "explain_zh": "让土地、劳动力、资本、技术和数据由市场来分配。"
+  },
+  {
+   "zh": "剪刀差",
+   "pinyin": "jiǎn dāo chā",
+   "en": "M1–M2 scissors gap",
+   "explain_zh": "狭义货币和广义货币增速的差距，为负通常表示活期资金的增长比整体货币慢。"
+  }
+ ],
+ "id": "2026-12-13",
+ "start": "2026-12-07",
+ "end": "2026-12-13",
+ "by": "claude",
+ "chars": 1309,
+ "items": [
+  "e6e56b39c2ee",
+  "4ac74ebfdc99",
+  "5b6907501917",
+  "fa57734e653b",
+  "befb2e4b46b3",
+  "b31f63b98163",
+  "279c8423d678",
+  "cfd8a920e722",
+  "e98bd8298306",
+  "07ed296a9b04",
+  "732ef6330525",
+  "dba02a973aaf"
+ ],
+ "made": "2026-12-14T11:28",
+ "audio": "podcast/2026-12-13.mp3",
+ "seconds": 335,
+ "bytes": 2682582,
+ "voice": "晓晓 Xiaoxiao"
+}
