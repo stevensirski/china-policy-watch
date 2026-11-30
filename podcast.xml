@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel>
+<title>政策观察周报 China Policy Watch</title><link>https://stevensirski.github.io/china-policy-watch/</link><language>zh-cn</language>
+<description>每周用简单的中文讲解中国政策新闻和A股市场，保留真正的政策术语并解释清楚。Weekly China policy news in simple Chinese (about HSK 4.5), with the full script and glossary on the site. For learning, not investment advice.</description>
+<itunes:author>China Policy Watch</itunes:author><itunes:image href="https://stevensirski.github.io/china-policy-watch/podcast/cover.jpg"/>
+<itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
+<itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+<item><title>政策观察周报：中国资本市场改革与新一代通信网布局</title><description>2026-11-23 至 2026-11-29 的中国政策新闻，用简单的中文讲解。本期词语：增量政策、平准基金、新一代通信网、低轨卫星互联网、逆周期调节、地方政府融资平台、规模以上工业企业。完整文稿和词汇表：https://stevensirski.github.io/china-policy-watch/#podcast</description><link>https://stevensirski.github.io/china-policy-watch/#podcast</link><guid isPermaLink="false">cpw-2026-11-29</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate><enclosure url="https://stevensirski.github.io/china-policy-watch/podcast/2026-11-29.mp3" length="3975902" type="audio/mpeg"/><itunes:duration>497</itunes:duration><itunes:explicit>false</itunes:explicit></item>
+</channel></rss>
